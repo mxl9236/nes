@@ -1,0 +1,5267 @@
+[
+  {
+    "name": "(0001)3D大作战",
+    "thumb": "nes/images/cart_front/JJ (Japan) (Famicom 3D System).jpg",
+    "rom": "nes/roms/JJ (Japan) (Famicom 3D System).nes"
+  },
+  {
+    "name": "(0002)10倍职业棒球",
+    "thumb": "nes/images/cart_front/Emoyan no 10 Bai Pro Yakyuu (Japan).jpg",
+    "rom": "nes/roms/Emoyan no 10 Bai Pro Yakyuu (Japan).nes"
+  },
+  {
+    "name": "(0003)89电脑占星术",
+    "thumb": "nes/images/cart_front/'89 Dennou Kyuusei Uranai (Japan).jpg",
+    "rom": "nes/roms/'89 Dennou Kyuusei Uranai (Japan).nes"
+  },
+  {
+    "name": "(0004)1942",
+    "thumb": "nes/images/cart_front/1942 (Japan, USA) (En).jpg",
+    "rom": "nes/roms/1942 (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0005)1943 中途岛海战",
+    "thumb": "nes/images/cart_front/1943 - The Battle of Valhalla (Japan).jpg",
+    "rom": "nes/roms/1943 - The Battle of Valhalla (Japan).nes"
+  },
+  {
+    "name": "(0006)1999世纪末",
+    "thumb": "nes/images/cart_front/1999 - Hore, Mitakotoka! Seikimatsu (Japan).jpg",
+    "rom": "nes/roms/1999 - Hore, Mitakotoka! Seikimatsu (Japan).nes"
+  },
+  {
+    "name": "(0007)2100大冒险",
+    "thumb": "nes/images/cart_front/Miracle Ropit's - 2100 Nen no Daibouken (Japan).jpg",
+    "rom": "nes/roms/Miracle Ropit's - 2100 Nen no Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0008)阿基拉",
+    "thumb": "nes/images/cart_front/Akira (Japan).jpg",
+    "rom": "nes/roms/Akira (Japan).nes"
+  },
+  {
+    "name": "(0009)阿拉伯之梦",
+    "thumb": "nes/images/cart_front/Arabian Dream Scheherazade (Japan).jpg",
+    "rom": "nes/roms/Arabian Dream Scheherazade (Japan).nes"
+  },
+  {
+    "name": "(0010)阿武的战国风云儿",
+    "thumb": "nes/images/cart_front/Takeshi no Sengoku Fuuunji (Japan).jpg",
+    "rom": "nes/roms/Takeshi no Sengoku Fuuunji (Japan).nes"
+  },
+  {
+    "name": "(0011)阿兹米克君",
+    "thumb": "nes/images/cart_front/Asmik-kun Land (Japan).jpg",
+    "rom": "nes/roms/Asmik-kun Land (Japan).nes"
+  },
+  {
+    "name": "(0012)埃及历险记",
+    "thumb": "nes/images/cart_front/Egypt (Japan).jpg",
+    "rom": "nes/roms/Egypt (Japan).nes"
+  },
+  {
+    "name": "(0013)艾鲁那财宝",
+    "thumb": "nes/images/cart_front/Elnark no Zaihou (Japan).jpg",
+    "rom": "nes/roms/Elnark no Zaihou (Japan).nes"
+  },
+  {
+    "name": "(0014)爱的传说：奥林帕斯的传说",
+    "thumb": "nes/images/cart_front/Olympus no Tatakai (Japan).jpg",
+    "rom": "nes/roms/Olympus no Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0015)爱先生",
+    "thumb": "nes/images/cart_front/Ai Sensei no Oshiete - Watashi no Hoshi (Japan).jpg",
+    "rom": "nes/roms/Ai Sensei no Oshiete - Watashi no Hoshi (Japan).nes"
+  },
+  {
+    "name": "(0016)暗黑神的挑战",
+    "thumb": "nes/images/cart_front/Chester Field - Ankoku Shin e no Chousen (Japan).jpg",
+    "rom": "nes/roms/Chester Field - Ankoku Shin e no Chousen (Japan).nes"
+  },
+  {
+    "name": "(0017)暗影之门",
+    "thumb": "nes/images/cart_front/Shadowgate (Japan).jpg",
+    "rom": "nes/roms/Shadowgate (Japan).nes"
+  },
+  {
+    "name": "(0018)八眼宝石",
+    "thumb": "nes/images/cart_front/8 Eyes (Japan).jpg",
+    "rom": "nes/roms/8 Eyes (Japan).nes"
+  },
+  {
+    "name": "(0019)巴比伦塔",
+    "thumb": "nes/images/cart_front/Babel no Tou (Japan).jpg",
+    "rom": "nes/roms/Babel no Tou (Japan).nes"
+  },
+  {
+    "name": "(0020)巴黎达喀尔拉力赛",
+    "thumb": "nes/images/cart_front/Paris-Dakar Rally Special (Japan).jpg",
+    "rom": "nes/roms/Paris-Dakar Rally Special (Japan).nes"
+  },
+  {
+    "name": "(0021)巴塞罗那奥运92",
+    "thumb": "nes/images/cart_front/Capcom Barcelona '92 (Japan).jpg",
+    "rom": "nes/roms/Capcom Barcelona '92 (Japan).nes"
+  },
+  {
+    "name": "(0022)巴特龙战机",
+    "thumb": "nes/images/cart_front/Baltron (Japan).jpg",
+    "rom": "nes/roms/Baltron (Japan).nes"
+  },
+  {
+    "name": "(0023)霸邪封印",
+    "thumb": "nes/images/cart_front/Haja no Fuuin (Japan).jpg",
+    "rom": "nes/roms/Haja no Fuuin (Japan).nes"
+  },
+  {
+    "name": "(0024)白狮子传说",
+    "thumb": "nes/images/cart_front/White Lion Densetsu - Pyramid no Kanata ni (Japan).jpg",
+    "rom": "nes/roms/White Lion Densetsu - Pyramid no Kanata ni (Japan).nes"
+  },
+  {
+    "name": "(0025)白熊历险记",
+    "thumb": "nes/images/cart_front/Famicom Doubutsu Seitai Zukan! - Katte ni Shirokuma - Mori o Sukue no Maki! (Japan).jpg",
+    "rom": "nes/roms/Famicom Doubutsu Seitai Zukan! - Katte ni Shirokuma - Mori o Sukue no Maki! (Japan).nes"
+  },
+  {
+    "name": "(0026)百鬼夜行",
+    "thumb": "nes/images/cart_front/Hyakkiyagyou (Japan).jpg",
+    "rom": "nes/roms/Hyakkiyagyou (Japan).nes"
+  },
+  {
+    "name": "(0027)百世界的故事",
+    "thumb": "nes/images/cart_front/Hyaku no Sekai no Monogatari - The Tales on a Watery Wilderness (Japan).jpg",
+    "rom": "nes/roms/Hyaku no Sekai no Monogatari - The Tales on a Watery Wilderness (Japan).nes"
+  },
+  {
+    "name": "(0028)百万小子：梦幻的帝王编",
+    "thumb": "nes/images/cart_front/100 Man Dollar Kid - Maboroshi no Teiou Hen (Japan).jpg",
+    "rom": "nes/roms/100 Man Dollar Kid - Maboroshi no Teiou Hen (Japan).nes"
+  },
+  {
+    "name": "(0029)百眼巨神",
+    "thumb": "nes/images/cart_front/Argus (Japan).jpg",
+    "rom": "nes/roms/Argus (Japan).nes"
+  },
+  {
+    "name": "(0030)百战大出击",
+    "thumb": "nes/images/cart_front/Tokoro-san no Mamoru mo Semeru mo (Japan).jpg",
+    "rom": "nes/roms/Tokoro-san no Mamoru mo Semeru mo (Japan).nes"
+  },
+  {
+    "name": "(0031)柏青哥大作战",
+    "thumb": "nes/images/cart_front/Pachinko Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Pachinko Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0032)柏青哥大作战2",
+    "thumb": "nes/images/cart_front/Pachinko Daisakusen 2 (Japan).jpg",
+    "rom": "nes/roms/Pachinko Daisakusen 2 (Japan).nes"
+  },
+  {
+    "name": "(0033)半熟英雄",
+    "thumb": "nes/images/cart_front/Hanjuku Hero (Japan).jpg",
+    "rom": "nes/roms/Hanjuku Hero (Japan).nes"
+  },
+  {
+    "name": "(0034)棒球",
+    "thumb": "nes/images/cart_front/Baseball (Japan) (En).jpg",
+    "rom": "nes/roms/Baseball (Japan) (En).nes"
+  },
+  {
+    "name": "(0035)棒球斗士",
+    "thumb": "nes/images/cart_front/Baseball Fighter (Japan).jpg",
+    "rom": "nes/roms/Baseball Fighter (Japan).nes"
+  },
+  {
+    "name": "(0036)棒球锦标赛",
+    "thumb": "nes/images/cart_front/Ganbare Pennant Race! (Japan).jpg",
+    "rom": "nes/roms/Ganbare Pennant Race! (Japan).nes"
+  },
+  {
+    "name": "(0037)保龄球",
+    "thumb": "nes/images/cart_front/Dynamite Bowl (Japan).jpg",
+    "rom": "nes/roms/Dynamite Bowl (Japan).nes"
+  },
+  {
+    "name": "(0038)暴坊天狗",
+    "thumb": "nes/images/cart_front/Abarenbou Tengu (Japan).jpg",
+    "rom": "nes/roms/Abarenbou Tengu (Japan).nes"
+  },
+  {
+    "name": "(0039)爆笑爱剧场",
+    "thumb": "nes/images/cart_front/Bakushou!! Ai no Gekijou (Japan).jpg",
+    "rom": "nes/roms/Bakushou!! Ai no Gekijou (Japan).nes"
+  },
+  {
+    "name": "(0040)爆笑人生剧场",
+    "thumb": "nes/images/cart_front/Bakushou!! Jinsei Gekijou (Japan).jpg",
+    "rom": "nes/roms/Bakushou!! Jinsei Gekijou (Japan).nes"
+  },
+  {
+    "name": "(0041)爆笑人生剧场2",
+    "thumb": "nes/images/cart_front/Bakushou!! Jinsei Gekijou 2 (Japan).jpg",
+    "rom": "nes/roms/Bakushou!! Jinsei Gekijou 2 (Japan).nes"
+  },
+  {
+    "name": "(0042)爆笑人生剧场3",
+    "thumb": "nes/images/cart_front/Bakushou!! Jinsei Gekijou 3 (Japan).jpg",
+    "rom": "nes/roms/Bakushou!! Jinsei Gekijou 3 (Japan).nes"
+  },
+  {
+    "name": "(0043)爆笑四天王",
+    "thumb": "nes/images/cart_front/Bakushou! Star Monomane Shitennou (Japan).jpg",
+    "rom": "nes/roms/Bakushou! Star Monomane Shitennou (Japan).nes"
+  },
+  {
+    "name": "(0044)北斗神拳",
+    "thumb": "nes/images/cart_front/Hokuto no Ken (Japan).jpg",
+    "rom": "nes/roms/Hokuto no Ken (Japan).nes"
+  },
+  {
+    "name": "(0045)北斗神拳2 世纪末救世主传说",
+    "thumb": "nes/images/cart_front/Hokuto no Ken 2 (Japan).jpg",
+    "rom": "nes/roms/Hokuto no Ken 2 (Japan).nes"
+  },
+  {
+    "name": "(0046)北斗神拳3：新世纪创造-凄拳列传",
+    "thumb": "nes/images/cart_front/Hokuto no Ken 3 - Shin Seiki Souzou Seiken Retsuden (Japan).jpg",
+    "rom": "nes/roms/Hokuto no Ken 3 - Shin Seiki Souzou Seiken Retsuden (Japan).nes"
+  },
+  {
+    "name": "(0047)北斗神拳4：七星霸拳传-北斗神拳的那方",
+    "thumb": "nes/images/cart_front/Hokuto no Ken 4 - Shichisei Haken Den - Hokuto Shinken no Kanata e (Japan).jpg",
+    "rom": "nes/roms/Hokuto no Ken 4 - Shichisei Haken Den - Hokuto Shinken no Kanata e (Japan).nes"
+  },
+  {
+    "name": "(0048)北海道连续杀人事件",
+    "thumb": "nes/images/cart_front/Hokkaidou Rensa Satsujin - Okhotsk ni Kiyu (Japan).jpg",
+    "rom": "nes/roms/Hokkaidou Rensa Satsujin - Okhotsk ni Kiyu (Japan).nes"
+  },
+  {
+    "name": "(0049)北极星",
+    "thumb": "nes/images/cart_front/Arctic (Japan).jpg",
+    "rom": "nes/roms/Arctic (Japan).nes"
+  },
+  {
+    "name": "(0050)北野武的挑战状",
+    "thumb": "nes/images/cart_front/Takeshi no Chousenjou (Japan).jpg",
+    "rom": "nes/roms/Takeshi no Chousenjou (Japan).nes"
+  },
+  {
+    "name": "(0051)贝兽物语",
+    "thumb": "nes/images/cart_front/Kaijuu Monogatari (Japan).jpg",
+    "rom": "nes/roms/Kaijuu Monogatari (Japan).nes"
+  },
+  {
+    "name": "(0052)本将棋 内藤九段将棋秘传",
+    "thumb": "nes/images/cart_front/Honshougi - Naitou 9 Dan Shougi Hiden (Japan).jpg",
+    "rom": "nes/roms/Honshougi - Naitou 9 Dan Shougi Hiden (Japan).nes"
+  },
+  {
+    "name": "(0053)本命赛马",
+    "thumb": "nes/images/cart_front/Keiba Simulation - Honmei (Japan).jpg",
+    "rom": "nes/roms/Keiba Simulation - Honmei (Japan).nes"
+  },
+  {
+    "name": "(0054)笨王子闯天关",
+    "thumb": "nes/images/cart_front/Tsuru Pika Hagemaru - Mezase! Tsuru Seko no Akashi (Japan).jpg",
+    "rom": "nes/roms/Tsuru Pika Hagemaru - Mezase! Tsuru Seko no Akashi (Japan).nes"
+  },
+  {
+    "name": "(0055)笨王子大冒险",
+    "thumb": "nes/images/cart_front/Parasol Henbee (Japan).jpg",
+    "rom": "nes/roms/Parasol Henbee (Japan).nes"
+  },
+  {
+    "name": "(0056)必杀道场",
+    "thumb": "nes/images/cart_front/Hissatsu Doujou Yaburi (Japan).jpg",
+    "rom": "nes/roms/Hissatsu Doujou Yaburi (Japan).nes"
+  },
+  {
+    "name": "(0057)必杀仕事",
+    "thumb": "nes/images/cart_front/Hissatsu Shigoto Nin (Japan).jpg",
+    "rom": "nes/roms/Hissatsu Shigoto Nin (Japan).nes"
+  },
+  {
+    "name": "(0058)蝙蝠侠",
+    "thumb": "nes/images/cart_front/Batman (Japan).jpg",
+    "rom": "nes/roms/Batman (Japan).nes"
+  },
+  {
+    "name": "(0059)变身博士/彷魔之刻",
+    "thumb": "nes/images/cart_front/Jekyll Hakase no Houma ga Toki (Japan).jpg",
+    "rom": "nes/roms/Jekyll Hakase no Houma ga Toki (Japan).nes"
+  },
+  {
+    "name": "(0060)变形金刚",
+    "thumb": "nes/images/cart_front/Tatakae! Chou Robot Seimeitai Transformers - Convoy no Nazo (Japan).jpg",
+    "rom": "nes/roms/Tatakae! Chou Robot Seimeitai Transformers - Convoy no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0061)变形战机/火鸟战机",
+    "thumb": "nes/images/cart_front/Thexder (Japan).jpg",
+    "rom": "nes/roms/Thexder (Japan).nes"
+  },
+  {
+    "name": "(0062)变形战机Z",
+    "thumb": "nes/images/cart_front/Formation Z (Japan).jpg",
+    "rom": "nes/roms/Formation Z (Japan).nes"
+  },
+  {
+    "name": "(0063)变月传说",
+    "thumb": "nes/images/cart_front/Double Moon Densetsu (Japan).jpg",
+    "rom": "nes/roms/Double Moon Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0064)冰城传奇：未知的故事",
+    "thumb": "nes/images/cart_front/Bard's Tale, The (Japan).jpg",
+    "rom": "nes/roms/Bard's Tale, The (Japan).nes"
+  },
+  {
+    "name": "(0065)冰城传奇2：命运骑士",
+    "thumb": "nes/images/cart_front/Bard's Tale II, The - The Destiny Knight (Japan).jpg",
+    "rom": "nes/roms/Bard's Tale II, The - The Destiny Knight (Japan).nes"
+  },
+  {
+    "name": "(0066)冰上曲棍球",
+    "thumb": "nes/images/cart_front/Stick Hunter - Exciting Ice Hockey (Japan).jpg",
+    "rom": "nes/roms/Stick Hunter - Exciting Ice Hockey (Japan).nes"
+  },
+  {
+    "name": "(0067)兵蜂",
+    "thumb": "nes/images/cart_front/TwinBee (Japan).jpg",
+    "rom": "nes/roms/TwinBee (Japan).nes"
+  },
+  {
+    "name": "(0068)兵蜂2：拯救西那蒙博士",
+    "thumb": "nes/images/cart_front/Moero TwinBee - Cinnamon Hakase o Sukue! (Japan).jpg",
+    "rom": "nes/roms/Moero TwinBee - Cinnamon Hakase o Sukue! (Japan).nes"
+  },
+  {
+    "name": "(0069)兵蜂3 波克波克大魔王",
+    "thumb": "nes/images/cart_front/TwinBee 3 - Poko Poko Daimaou (Japan).jpg",
+    "rom": "nes/roms/TwinBee 3 - Poko Poko Daimaou (Japan).nes"
+  },
+  {
+    "name": "(0070)不动明王传",
+    "thumb": "nes/images/cart_front/Fudou Myouou Den (Japan).jpg",
+    "rom": "nes/roms/Fudou Myouou Den (Japan).nes"
+  },
+  {
+    "name": "(0071)不如归",
+    "thumb": "nes/images/cart_front/Hototogisu (Japan).jpg",
+    "rom": "nes/roms/Hototogisu (Japan).nes"
+  },
+  {
+    "name": "(0072)布洛蒂亚之地-解谜任务",
+    "thumb": "nes/images/cart_front/Blodia Land - Puzzle Quest (Japan).jpg",
+    "rom": "nes/roms/Blodia Land - Puzzle Quest (Japan).nes"
+  },
+  {
+    "name": "(0073)猜谜项目Q",
+    "thumb": "nes/images/cart_front/Project Q (Japan).jpg",
+    "rom": "nes/roms/Project Q (Japan).nes"
+  },
+  {
+    "name": "(0074)彩虹岛",
+    "thumb": "nes/images/cart_front/Rainbow Islands - The Story of Bubble Bobble 2 (Japan).jpg",
+    "rom": "nes/roms/Rainbow Islands - The Story of Bubble Bobble 2 (Japan).nes"
+  },
+  {
+    "name": "(0075)彩虹丝路",
+    "thumb": "nes/images/cart_front/Niji no Silk Road (Japan).jpg",
+    "rom": "nes/roms/Niji no Silk Road (Japan).nes"
+  },
+  {
+    "name": "(0076)苍狼与白鹿 成吉思汗",
+    "thumb": "nes/images/cart_front/Aoki Ookami to Shiroki Mejika - Genghis Khan (Japan).jpg",
+    "rom": "nes/roms/Aoki Ookami to Shiroki Mejika - Genghis Khan (Japan).nes"
+  },
+  {
+    "name": "(0077)苍狼与白鹿 元朝秘史",
+    "thumb": "nes/images/cart_front/Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan).jpg",
+    "rom": "nes/roms/Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan).nes"
+  },
+  {
+    "name": "(0078)茶茶丸大冒险",
+    "thumb": "nes/images/cart_front/Jajamaru no Daibouken (Japan).jpg",
+    "rom": "nes/roms/Jajamaru no Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0079)茶茶丸击魔传：梦幻的金魔城",
+    "thumb": "nes/images/cart_front/Jajamaru Gekimaden - Maboroshi no Kinmajou (Japan).jpg",
+    "rom": "nes/roms/Jajamaru Gekimaden - Maboroshi no Kinmajou (Japan).nes"
+  },
+  {
+    "name": "(0080)茶茶丸忍法帐",
+    "thumb": "nes/images/cart_front/Jajamaru Ninpou Chou (Japan).jpg",
+    "rom": "nes/roms/Jajamaru Ninpou Chou (Japan).nes"
+  },
+  {
+    "name": "(0081)拆屋工/玛丽工人",
+    "thumb": "nes/images/cart_front/Wrecking Crew (World).jpg",
+    "rom": "nes/roms/Wrecking Crew (World).nes"
+  },
+  {
+    "name": "(0082)超编时空物语/十兵卫大冒险",
+    "thumb": "nes/images/cart_front/Juvei Quest (Japan).jpg",
+    "rom": "nes/roms/Juvei Quest (Japan).nes"
+  },
+  {
+    "name": "(0083)超浮游要塞",
+    "thumb": "nes/images/cart_front/Chou Fuyuu Yousai - Exed Exes (Japan).jpg",
+    "rom": "nes/roms/Chou Fuyuu Yousai - Exed Exes (Japan).nes"
+  },
+  {
+    "name": "(0084)超惑星战记",
+    "thumb": "nes/images/cart_front/Chou-Wakusei Senki - MetaFight (Japan).jpg",
+    "rom": "nes/roms/Chou-Wakusei Senki - MetaFight (Japan).nes"
+  },
+  {
+    "name": "(0085)超级阿拉伯大冒险/辛巴达",
+    "thumb": "nes/images/cart_front/Super Arabian (Japan).jpg",
+    "rom": "nes/roms/Super Arabian (Japan).nes"
+  },
+  {
+    "name": "(0086)超级冲刺赛",
+    "thumb": "nes/images/cart_front/Super Sprint (Japan) (En).jpg",
+    "rom": "nes/roms/Super Sprint (Japan) (En).nes"
+  },
+  {
+    "name": "(0087)超级弹珠柜",
+    "thumb": "nes/images/cart_front/Super Pinball (Japan).jpg",
+    "rom": "nes/roms/Super Pinball (Japan).nes"
+  },
+  {
+    "name": "(0088)超级弹珠柜",
+    "thumb": "nes/images/cart_front/Rollerball (Japan).jpg",
+    "rom": "nes/roms/Rollerball (Japan).nes"
+  },
+  {
+    "name": "(0089)超级橄榄球",
+    "thumb": "nes/images/cart_front/Super Rugby (Japan).jpg",
+    "rom": "nes/roms/Super Rugby (Japan).nes"
+  },
+  {
+    "name": "(0090)超级黑石传说",
+    "thumb": "nes/images/cart_front/Super Black Onyx (Japan).jpg",
+    "rom": "nes/roms/Super Black Onyx (Japan).nes"
+  },
+  {
+    "name": "(0091)超级魂斗罗",
+    "thumb": "nes/images/cart_front/Super Contra (Japan).jpg",
+    "rom": "nes/roms/Super Contra (Japan).nes"
+  },
+  {
+    "name": "(0092)超级马力欧兄弟",
+    "thumb": "nes/images/cart_front/Super Mario Bros. (World).jpg",
+    "rom": "nes/roms/Super Mario Bros. (World).nes"
+  },
+  {
+    "name": "(0093)超级马力欧兄弟3",
+    "thumb": "nes/images/cart_front/Super Mario Bros. 3 (Japan).jpg",
+    "rom": "nes/roms/Super Mario Bros. 3 (Japan).nes"
+  },
+  {
+    "name": "(0094)超级马力欧兄弟USA",
+    "thumb": "nes/images/cart_front/Super Mario USA (Japan) (En).jpg",
+    "rom": "nes/roms/Super Mario USA (Japan) (En).nes"
+  },
+  {
+    "name": "(0095)超级实战棒球88版",
+    "thumb": "nes/images/cart_front/Super Real Baseball '88 (Japan).jpg",
+    "rom": "nes/roms/Super Real Baseball '88 (Japan).nes"
+  },
+  {
+    "name": "(0096)超级桃太郎电铁",
+    "thumb": "nes/images/cart_front/Super Momotarou Dentetsu (Japan).jpg",
+    "rom": "nes/roms/Super Momotarou Dentetsu (Japan).nes"
+  },
+  {
+    "name": "(0097)超级铁板阵 加索布之谜",
+    "thumb": "nes/images/cart_front/Super Xevious - Gump no Nazo (Japan).jpg",
+    "rom": "nes/roms/Super Xevious - Gump no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0098)超级围棋",
+    "thumb": "nes/images/cart_front/Hayauchi Super Igo (Japan).jpg",
+    "rom": "nes/roms/Hayauchi Super Igo (Japan).nes"
+  },
+  {
+    "name": "(0099)超级陷阱",
+    "thumb": "nes/images/cart_front/Super Pitfall (Japan).jpg",
+    "rom": "nes/roms/Super Pitfall (Japan).nes"
+  },
+  {
+    "name": "(0100)超级星际力量 时空历的秘密",
+    "thumb": "nes/images/cart_front/Super Star Force (Japan).jpg",
+    "rom": "nes/roms/Super Star Force (Japan).nes"
+  },
+  {
+    "name": "(0101)超级羽毛球",
+    "thumb": "nes/images/cart_front/Super Dyna'mix Badminton (Japan).jpg",
+    "rom": "nes/roms/Super Dyna'mix Badminton (Japan).nes"
+  },
+  {
+    "name": "(0102)超级运动会/金牌运动会",
+    "thumb": "nes/images/cart_front/Hyper Sports (Japan).jpg",
+    "rom": "nes/roms/Hyper Sports (Japan).nes"
+  },
+  {
+    "name": "(0103)超级职业摔角",
+    "thumb": "nes/images/cart_front/Superstar Pro Wrestling (Japan).jpg",
+    "rom": "nes/roms/Superstar Pro Wrestling (Japan).nes"
+  },
+  {
+    "name": "(0104)超级中国人",
+    "thumb": "nes/images/cart_front/Super Chinese (Japan).jpg",
+    "rom": "nes/roms/Super Chinese (Japan).nes"
+  },
+  {
+    "name": "(0105)超级中国人2：龙孩儿",
+    "thumb": "nes/images/cart_front/Super Chinese 2 - Dragon Kid (Japan).jpg",
+    "rom": "nes/roms/Super Chinese 2 - Dragon Kid (Japan).nes"
+  },
+  {
+    "name": "(0106)超级中国人3",
+    "thumb": "nes/images/cart_front/Super Chinese 3 (Japan).jpg",
+    "rom": "nes/roms/Super Chinese 3 (Japan).nes"
+  },
+  {
+    "name": "(0107)超能力冒险队：魔王的城寨",
+    "thumb": "nes/images/cart_front/Esper Bouken Tai (Japan).jpg",
+    "rom": "nes/roms/Esper Bouken Tai (Japan).nes"
+  },
+  {
+    "name": "(0108)超能力行者",
+    "thumb": "nes/images/cart_front/Mindseeker (Japan).jpg",
+    "rom": "nes/roms/Mindseeker (Japan).nes"
+  },
+  {
+    "name": "(0109)超人",
+    "thumb": "nes/images/cart_front/Superman (Japan).jpg",
+    "rom": "nes/roms/Superman (Japan).nes"
+  },
+  {
+    "name": "(0110)超人棒球",
+    "thumb": "nes/images/cart_front/Choujin - Ultra Baseball (Japan).jpg",
+    "rom": "nes/roms/Choujin - Ultra Baseball (Japan).nes"
+  },
+  {
+    "name": "(0111)超人迪瓦",
+    "thumb": "nes/images/cart_front/Daiva - Imperial of Nirsartia (Japan).jpg",
+    "rom": "nes/roms/Daiva - Imperial of Nirsartia (Japan).nes"
+  },
+  {
+    "name": "(0112)超人狼战记：战狼",
+    "thumb": "nes/images/cart_front/Choujinrou Senki - Warwolf (Japan).jpg",
+    "rom": "nes/roms/Choujinrou Senki - Warwolf (Japan).nes"
+  },
+  {
+    "name": "(0113)超时空要塞",
+    "thumb": "nes/images/cart_front/Choujikuu Yousai - Macross (Japan).jpg",
+    "rom": "nes/roms/Choujikuu Yousai - Macross (Japan).nes"
+  },
+  {
+    "name": "(0114)超音速机车赛",
+    "thumb": "nes/images/cart_front/Mach Rider (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Mach Rider (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0115)成龙踢馆",
+    "thumb": "nes/images/cart_front/Spartan X (Japan) (En).jpg",
+    "rom": "nes/roms/Spartan X (Japan) (En).nes"
+  },
+  {
+    "name": "(0116)成龙踢馆2",
+    "thumb": "nes/images/cart_front/Spartan X 2 (Japan).jpg",
+    "rom": "nes/roms/Spartan X 2 (Japan).nes"
+  },
+  {
+    "name": "(0117)成龙之龙",
+    "thumb": "nes/images/cart_front/Jackie Chan (Japan).jpg",
+    "rom": "nes/roms/Jackie Chan (Japan).nes"
+  },
+  {
+    "name": "(0118)吃豆人",
+    "thumb": "nes/images/cart_front/Pac-Man (Japan) (En).jpg",
+    "rom": "nes/roms/Pac-Man (Japan) (En).nes"
+  },
+  {
+    "name": "(0119)吃豆人世界/小精灵世界",
+    "thumb": "nes/images/cart_front/Pac-Land (Japan).jpg",
+    "rom": "nes/roms/Pac-Land (Japan).nes"
+  },
+  {
+    "name": "(0120)赤龙王",
+    "thumb": "nes/images/cart_front/Sekiryuuou (Japan).jpg",
+    "rom": "nes/roms/Sekiryuuou (Japan).nes"
+  },
+  {
+    "name": "(0121)赤影战士",
+    "thumb": "nes/images/cart_front/Yami no Shigotonin Kage (Japan).jpg",
+    "rom": "nes/roms/Yami no Shigotonin Kage (Japan).nes"
+  },
+  {
+    "name": "(0122)冲锋飞车",
+    "thumb": "nes/images/cart_front/Astro Fang - Super Machine (Japan).jpg",
+    "rom": "nes/roms/Astro Fang - Super Machine (Japan).nes"
+  },
+  {
+    "name": "(0123)冲破火网",
+    "thumb": "nes/images/cart_front/After Burner (Japan).jpg",
+    "rom": "nes/roms/After Burner (Japan).nes"
+  },
+  {
+    "name": "(0124)穿山甲小子",
+    "thumb": "nes/images/cart_front/Armadillo (Japan).jpg",
+    "rom": "nes/roms/Armadillo (Japan).nes"
+  },
+  {
+    "name": "(0125)传染总动员",
+    "thumb": "nes/images/cart_front/Utsurun Desu. - Kawauso Hawaii e Iku (Japan).jpg",
+    "rom": "nes/roms/Utsurun Desu. - Kawauso Hawaii e Iku (Japan).nes"
+  },
+  {
+    "name": "(0126)传说骑士：艾尔洛德",
+    "thumb": "nes/images/cart_front/Densetsu no Kishi - Elrond (Japan).jpg",
+    "rom": "nes/roms/Densetsu no Kishi - Elrond (Japan).nes"
+  },
+  {
+    "name": "(0127)舛添要一",
+    "thumb": "nes/images/cart_front/Masuzoe Youichi - Asa Made Famicom (Japan).jpg",
+    "rom": "nes/roms/Masuzoe Youichi - Asa Made Famicom (Japan).nes"
+  },
+  {
+    "name": "(0128)创世纪III：出埃及记",
+    "thumb": "nes/images/cart_front/Ultima - Kyoufu no Exodus (Japan).jpg",
+    "rom": "nes/roms/Ultima - Kyoufu no Exodus (Japan).nes"
+  },
+  {
+    "name": "(0129)创世纪IV：圣者传奇",
+    "thumb": "nes/images/cart_front/Ultima - Seija e no Michi (Japan).jpg",
+    "rom": "nes/roms/Ultima - Seija e no Michi (Japan).nes"
+  },
+  {
+    "name": "(0130)创业人生",
+    "thumb": "nes/images/cart_front/Itadaki Street - Watashi no Omise ni Yottette (Japan).jpg",
+    "rom": "nes/roms/Itadaki Street - Watashi no Omise ni Yottette (Japan).nes"
+  },
+  {
+    "name": "(0131)刺激赛车",
+    "thumb": "nes/images/cart_front/Exciting Rally - World Rally Championship (Japan).jpg",
+    "rom": "nes/roms/Exciting Rally - World Rally Championship (Japan).nes"
+  },
+  {
+    "name": "(0132)打地鼠",
+    "thumb": "nes/images/cart_front/Super Mogura Tataki!! - Pokkun Mogurar (Japan).jpg",
+    "rom": "nes/roms/Super Mogura Tataki!! - Pokkun Mogurar (Japan).nes"
+  },
+  {
+    "name": "(0133)打空气",
+    "thumb": "nes/images/cart_front/Dig Dug (Japan).jpg",
+    "rom": "nes/roms/Dig Dug (Japan).nes"
+  },
+  {
+    "name": "(0134)打空气II",
+    "thumb": "nes/images/cart_front/Dig Dug II (Japan).jpg",
+    "rom": "nes/roms/Dig Dug II (Japan).nes"
+  },
+  {
+    "name": "(0135)打鸭子（光线枪）",
+    "thumb": "nes/images/cart_front/Duck Hunt (World).jpg",
+    "rom": "nes/roms/Duck Hunt (World).nes"
+  },
+  {
+    "name": "(0136)大盗五佑卫门",
+    "thumb": "nes/images/cart_front/Ganbare Goemon! - Karakuri Douchuu (Japan).jpg",
+    "rom": "nes/roms/Ganbare Goemon! - Karakuri Douchuu (Japan).nes"
+  },
+  {
+    "name": "(0137)大盗伍佑卫门2",
+    "thumb": "nes/images/cart_front/Ganbare Goemon 2 (Japan).jpg",
+    "rom": "nes/roms/Ganbare Goemon 2 (Japan).nes"
+  },
+  {
+    "name": "(0138)大盗伍佑卫门外传：消失的黄金烟斗",
+    "thumb": "nes/images/cart_front/Ganbare Goemon Gaiden - Kieta Ougon Kiseru (Japan).jpg",
+    "rom": "nes/roms/Ganbare Goemon Gaiden - Kieta Ougon Kiseru (Japan).nes"
+  },
+  {
+    "name": "(0139)大盗伍佑卫门外传2：天下的财宝",
+    "thumb": "nes/images/cart_front/Ganbare Goemon Gaiden 2 - Tenka no Zaihou (Japan).jpg",
+    "rom": "nes/roms/Ganbare Goemon Gaiden 2 - Tenka no Zaihou (Japan).nes"
+  },
+  {
+    "name": "(0140)大富翁",
+    "thumb": "nes/images/cart_front/Monopoly (Japan).jpg",
+    "rom": "nes/roms/Monopoly (Japan).nes"
+  },
+  {
+    "name": "(0141)大怪兽得普拉斯",
+    "thumb": "nes/images/cart_front/Daikaijuu Deburas (Japan).jpg",
+    "rom": "nes/roms/Daikaijuu Deburas (Japan).nes"
+  },
+  {
+    "name": "(0142)大海军战",
+    "thumb": "nes/images/cart_front/Navy Blue (Japan).jpg",
+    "rom": "nes/roms/Navy Blue (Japan).nes"
+  },
+  {
+    "name": "(0143)大海战",
+    "thumb": "nes/images/cart_front/Battle Fleet (Japan).jpg",
+    "rom": "nes/roms/Battle Fleet (Japan).nes"
+  },
+  {
+    "name": "(0144)大航海时代",
+    "thumb": "nes/images/cart_front/Daikoukai Jidai (Japan).jpg",
+    "rom": "nes/roms/Daikoukai Jidai (Japan).nes"
+  },
+  {
+    "name": "(0145)大家一起连连看",
+    "thumb": "nes/images/cart_front/Minna no Taabou no Nakayoshi Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Minna no Taabou no Nakayoshi Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0146)大金刚",
+    "thumb": "nes/images/cart_front/Donkey Kong (Japan).jpg",
+    "rom": "nes/roms/Donkey Kong (Japan).nes"
+  },
+  {
+    "name": "(0147)大金刚3",
+    "thumb": "nes/images/cart_front/Donkey Kong 3 (World).jpg",
+    "rom": "nes/roms/Donkey Kong 3 (World).nes"
+  },
+  {
+    "name": "(0148)大金刚Jr.",
+    "thumb": "nes/images/cart_front/Donkey Kong Jr. (Japan).jpg",
+    "rom": "nes/roms/Donkey Kong Jr. (Japan).nes"
+  },
+  {
+    "name": "(0149)大力工头",
+    "thumb": "nes/images/cart_front/Daiku no Gen-san (Japan).jpg",
+    "rom": "nes/roms/Daiku no Gen-san (Japan).nes"
+  },
+  {
+    "name": "(0150)大力工头2：红毛丹的反击",
+    "thumb": "nes/images/cart_front/Daiku no Gen-san 2 - Akage no Dan no Gyakushuu (Japan).jpg",
+    "rom": "nes/roms/Daiku no Gen-san 2 - Akage no Dan no Gyakushuu (Japan).nes"
+  },
+  {
+    "name": "(0151)大力士的光荣2：泰坦的灭亡/斗人魔境传2",
+    "thumb": "nes/images/cart_front/Heracles no Eikou II - Titan no Metsubou (Japan).jpg",
+    "rom": "nes/roms/Heracles no Eikou II - Titan no Metsubou (Japan).nes"
+  },
+  {
+    "name": "(0152)大力水手",
+    "thumb": "nes/images/cart_front/Popeye (Japan).jpg",
+    "rom": "nes/roms/Popeye (Japan).nes"
+  },
+  {
+    "name": "(0153)大力水手学英语",
+    "thumb": "nes/images/cart_front/Popeye no Eigo Asobi (Japan).jpg",
+    "rom": "nes/roms/Popeye no Eigo Asobi (Japan).nes"
+  },
+  {
+    "name": "(0154)大迷路",
+    "thumb": "nes/images/cart_front/Meikyuu no Tatsujin - Daimeiro (Japan).jpg",
+    "rom": "nes/roms/Meikyuu no Tatsujin - Daimeiro (Japan).nes"
+  },
+  {
+    "name": "(0155)大迷路",
+    "thumb": "nes/images/cart_front/Pyokotan no Daimeiro (Japan).jpg",
+    "rom": "nes/roms/Pyokotan no Daimeiro (Japan).nes"
+  },
+  {
+    "name": "(0156)大蜜蜂",
+    "thumb": "nes/images/cart_front/Galaga (Japan).jpg",
+    "rom": "nes/roms/Galaga (Japan).nes"
+  },
+  {
+    "name": "(0157)大坦克",
+    "thumb": "nes/images/cart_front/Great Tank (Japan).jpg",
+    "rom": "nes/roms/Great Tank (Japan).nes"
+  },
+  {
+    "name": "(0158)大相扑",
+    "thumb": "nes/images/cart_front/Tsuppari Oozumou (Japan).jpg",
+    "rom": "nes/roms/Tsuppari Oozumou (Japan).nes"
+  },
+  {
+    "name": "(0159)大战略",
+    "thumb": "nes/images/cart_front/Daisenryaku (Japan).jpg",
+    "rom": "nes/roms/Daisenryaku (Japan).nes"
+  },
+  {
+    "name": "(0160)大嘴鸟乐园",
+    "thumb": "nes/images/cart_front/Kyoro-chan Land (Japan).jpg",
+    "rom": "nes/roms/Kyoro-chan Land (Japan).nes"
+  },
+  {
+    "name": "(0161)单车王",
+    "thumb": "nes/images/cart_front/Cycle Race - Road Man (Japan).jpg",
+    "rom": "nes/roms/Cycle Race - Road Man (Japan).nes"
+  },
+  {
+    "name": "(0162)弹力足球",
+    "thumb": "nes/images/cart_front/Power Soccer (Japan).jpg",
+    "rom": "nes/roms/Power Soccer (Japan).nes"
+  },
+  {
+    "name": "(0163)弹珠柜高手",
+    "thumb": "nes/images/cart_front/Pinball Quest (Japan).jpg",
+    "rom": "nes/roms/Pinball Quest (Japan).nes"
+  },
+  {
+    "name": "(0164)弹珠机/帕青哥",
+    "thumb": "nes/images/cart_front/Pachicom (Japan).jpg",
+    "rom": "nes/roms/Pachicom (Japan).nes"
+  },
+  {
+    "name": "(0165)弹珠台",
+    "thumb": "nes/images/cart_front/Pinball (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Pinball (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0166)蛋王子",
+    "thumb": "nes/images/cart_front/Adventures of Lolo (Japan).jpg",
+    "rom": "nes/roms/Adventures of Lolo (Japan).nes"
+  },
+  {
+    "name": "(0167)蛋王子：迷宫复活",
+    "thumb": "nes/images/cart_front/Eggerland - Meikyuu no Fukkatsu (Japan).jpg",
+    "rom": "nes/roms/Eggerland - Meikyuu no Fukkatsu (Japan).nes"
+  },
+  {
+    "name": "(0168)蛋王子2",
+    "thumb": "nes/images/cart_front/Adventures of Lolo II (Japan).jpg",
+    "rom": "nes/roms/Adventures of Lolo II (Japan).nes"
+  },
+  {
+    "name": "(0169)道",
+    "thumb": "nes/images/cart_front/Tao (Japan).jpg",
+    "rom": "nes/roms/Tao (Japan).nes"
+  },
+  {
+    "name": "(0170)德贝赛马全国版",
+    "thumb": "nes/images/cart_front/Derby Stallion - Zenkoku Ban (Japan).jpg",
+    "rom": "nes/roms/Derby Stallion - Zenkoku Ban (Japan).nes"
+  },
+  {
+    "name": "(0171)地底大作战",
+    "thumb": "nes/images/cart_front/Chitei Senkuu Vazolder (Japan).jpg",
+    "rom": "nes/roms/Chitei Senkuu Vazolder (Japan).nes"
+  },
+  {
+    "name": "(0172)地底探险",
+    "thumb": "nes/images/cart_front/Hottarman no Chitei Tanken (Japan).jpg",
+    "rom": "nes/roms/Hottarman no Chitei Tanken (Japan).nes"
+  },
+  {
+    "name": "(0173)地球冒险",
+    "thumb": "nes/images/cart_front/Mother (Japan).jpg",
+    "rom": "nes/roms/Mother (Japan).nes"
+  },
+  {
+    "name": "(0174)地下冒险",
+    "thumb": "nes/images/cart_front/Spelunker (Japan).jpg",
+    "rom": "nes/roms/Spelunker (Japan).nes"
+  },
+  {
+    "name": "(0175)地下冒险2：勇者的挑战",
+    "thumb": "nes/images/cart_front/Spelunker II - Yuusha e no Chousen (Japan).jpg",
+    "rom": "nes/roms/Spelunker II - Yuusha e no Chousen (Japan).nes"
+  },
+  {
+    "name": "(0176)地狱极乐丸",
+    "thumb": "nes/images/cart_front/Jigoku Gokuraku Maru (Japan).jpg",
+    "rom": "nes/roms/Jigoku Gokuraku Maru (Japan).nes"
+  },
+  {
+    "name": "(0177)迪克火枪",
+    "thumb": "nes/images/cart_front/Gun-Dec (Japan).jpg",
+    "rom": "nes/roms/Gun-Dec (Japan).nes"
+  },
+  {
+    "name": "(0178)第2次超级机器人大战",
+    "thumb": "nes/images/cart_front/Dai-2-ji Super Robot Taisen (Japan).jpg",
+    "rom": "nes/roms/Dai-2-ji Super Robot Taisen (Japan).nes"
+  },
+  {
+    "name": "(0179)第三野球部",
+    "thumb": "nes/images/cart_front/Meimon! Daisan Yakyuubu (Japan).jpg",
+    "rom": "nes/roms/Meimon! Daisan Yakyuubu (Japan).nes"
+  },
+  {
+    "name": "(0180)点子精灵",
+    "thumb": "nes/images/cart_front/Spot (Japan).jpg",
+    "rom": "nes/roms/Spot (Japan).nes"
+  },
+  {
+    "name": "(0181)电击超人",
+    "thumb": "nes/images/cart_front/Dengeki - Big Bang! (Japan).jpg",
+    "rom": "nes/roms/Dengeki - Big Bang! (Japan).nes"
+  },
+  {
+    "name": "(0182)电梯迷宫",
+    "thumb": "nes/images/cart_front/Elevator Action (Japan).jpg",
+    "rom": "nes/roms/Elevator Action (Japan).nes"
+  },
+  {
+    "name": "(0183)钓鱼模拟游戏：海钓王",
+    "thumb": "nes/images/cart_front/Blue Marlin, The (Japan).jpg",
+    "rom": "nes/roms/Blue Marlin, The (Japan).nes"
+  },
+  {
+    "name": "(0184)钓鱼模拟游戏：黑巴斯2",
+    "thumb": "nes/images/cart_front/Black Bass II, The (Japan).jpg",
+    "rom": "nes/roms/Black Bass II, The (Japan).nes"
+  },
+  {
+    "name": "(0185)钓鱼太郎",
+    "thumb": "nes/images/cart_front/Kawa no Nushi Tsuri (Japan).jpg",
+    "rom": "nes/roms/Kawa no Nushi Tsuri (Japan).nes"
+  },
+  {
+    "name": "(0186)谍对谍",
+    "thumb": "nes/images/cart_front/Spy vs Spy (Japan).jpg",
+    "rom": "nes/roms/Spy vs Spy (Japan).nes"
+  },
+  {
+    "name": "(0187)谍对谍：南国指令",
+    "thumb": "nes/images/cart_front/Nangoku Shirei!! - Spy vs Spy (Japan).jpg",
+    "rom": "nes/roms/Nangoku Shirei!! - Spy vs Spy (Japan).nes"
+  },
+  {
+    "name": "(0188)谍杀俱乐部",
+    "thumb": "nes/images/cart_front/Murder Club - Honkaku Mystery Adventure (Japan).jpg",
+    "rom": "nes/roms/Murder Club - Honkaku Mystery Adventure (Japan).nes"
+  },
+  {
+    "name": "(0189)叮当超人/小超人帕门",
+    "thumb": "nes/images/cart_front/Perman (Japan).jpg",
+    "rom": "nes/roms/Perman (Japan).nes"
+  },
+  {
+    "name": "(0190)叮当超人2/小超人帕斗2",
+    "thumb": "nes/images/cart_front/Perman Part 2 - Himitsu Kessha Madoodan o Taose! (Japan).jpg",
+    "rom": "nes/roms/Perman Part 2 - Himitsu Kessha Madoodan o Taose! (Japan).nes"
+  },
+  {
+    "name": "(0191)顶级赛车",
+    "thumb": "nes/images/cart_front/Top Rider (Japan).jpg",
+    "rom": "nes/roms/Top Rider (Japan).nes"
+  },
+  {
+    "name": "(0192)顶级足球员",
+    "thumb": "nes/images/cart_front/Top Striker (Japan).jpg",
+    "rom": "nes/roms/Top Striker (Japan).nes"
+  },
+  {
+    "name": "(0193)东方见文录",
+    "thumb": "nes/images/cart_front/Touhou Kenbun Roku (Japan).jpg",
+    "rom": "nes/roms/Touhou Kenbun Roku (Japan).nes"
+  },
+  {
+    "name": "(0194)东海道五十三次",
+    "thumb": "nes/images/cart_front/Kanshakudama Nage Kantarou no Toukaidou Gojuusan Tsugi (Japan).jpg",
+    "rom": "nes/roms/Kanshakudama Nage Kantarou no Toukaidou Gojuusan Tsugi (Japan).nes"
+  },
+  {
+    "name": "(0195)东京帕青哥大冒险",
+    "thumb": "nes/images/cart_front/Toukyou Pachi-Slot Adventure (Japan).jpg",
+    "rom": "nes/roms/Toukyou Pachi-Slot Adventure (Japan).nes"
+  },
+  {
+    "name": "(0196)动物方块/三立鸥嘉年华会",
+    "thumb": "nes/images/cart_front/Sanrio Carnival (Japan).jpg",
+    "rom": "nes/roms/Sanrio Carnival (Japan).nes"
+  },
+  {
+    "name": "(0197)动物方块2/三立鸥嘉年华会2",
+    "thumb": "nes/images/cart_front/Sanrio Carnival 2 (Japan).jpg",
+    "rom": "nes/roms/Sanrio Carnival 2 (Japan).nes"
+  },
+  {
+    "name": "(0198)动物排球赛/三立鸥杯排球赛",
+    "thumb": "nes/images/cart_front/Sanrio Cup - Pon Pon Volley (Japan).jpg",
+    "rom": "nes/roms/Sanrio Cup - Pon Pon Volley (Japan).nes"
+  },
+  {
+    "name": "(0199)动物学园",
+    "thumb": "nes/images/cart_front/Attack Animal Gakuen (Japan) (Famicom 3D System).jpg",
+    "rom": "nes/roms/Attack Animal Gakuen (Japan) (Famicom 3D System).nes"
+  },
+  {
+    "name": "(0200)斗魂俱乐部",
+    "thumb": "nes/images/cart_front/Toukon Club (Japan).jpg",
+    "rom": "nes/roms/Toukon Club (Japan).nes"
+  },
+  {
+    "name": "(0201)斗将拉面男：炸裂超人102艺",
+    "thumb": "nes/images/cart_front/Tatakae!! Rahmen Man - Sakuretsu Choujin 102 Gei (Japan).jpg",
+    "rom": "nes/roms/Tatakae!! Rahmen Man - Sakuretsu Choujin 102 Gei (Japan).nes"
+  },
+  {
+    "name": "(0202)斗者的挽歌",
+    "thumb": "nes/images/cart_front/Tatakai no Banka (Japan).jpg",
+    "rom": "nes/roms/Tatakai no Banka (Japan).nes"
+  },
+  {
+    "name": "(0203)豆豆迷宫",
+    "thumb": "nes/images/cart_front/Lot Lot (Japan).jpg",
+    "rom": "nes/roms/Lot Lot (Japan).nes"
+  },
+  {
+    "name": "(0204)独眼龙政宗",
+    "thumb": "nes/images/cart_front/Dokuganryuu Masamune (Japan).jpg",
+    "rom": "nes/roms/Dokuganryuu Masamune (Japan).nes"
+  },
+  {
+    "name": "(0205)读卡机系列：超人俱乐部",
+    "thumb": "nes/images/cart_front/Ultraman Club - Supokon Fight! (Japan) (Datach).jpg",
+    "rom": "nes/roms/Ultraman Club - Supokon Fight! (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0206)读卡机系列：机器人大战",
+    "thumb": "nes/images/cart_front/Battle Rush - Build Up Robot Tournament (Japan) (Datach).jpg",
+    "rom": "nes/roms/Battle Rush - Build Up Robot Tournament (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0207)读卡机系列：蜡笔小新",
+    "thumb": "nes/images/cart_front/Crayon Shin-chan - Ora to Poi Poi (Japan) (Datach).jpg",
+    "rom": "nes/roms/Crayon Shin-chan - Ora to Poi Poi (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0208)读卡机系列：七龙珠Z-天下武道会",
+    "thumb": "nes/images/cart_front/Dragon Ball Z - Gekitou Tenkaichi Budoukai (Japan) (Datach).jpg",
+    "rom": "nes/roms/Dragon Ball Z - Gekitou Tenkaichi Budoukai (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0209)读卡机系列：幽游白书爆斗暗黑武术会",
+    "thumb": "nes/images/cart_front/Yu Yu Hakusho - Bakutou Ankoku Bujutsukai (Japan) (Datach).jpg",
+    "rom": "nes/roms/Yu Yu Hakusho - Bakutou Ankoku Bujutsukai (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0210)读卡机系列：J联盟足球",
+    "thumb": "nes/images/cart_front/J.League Super Top Players (Japan) (Datach).jpg",
+    "rom": "nes/roms/J.League Super Top Players (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0211)读卡机系列：SD钢弹-钢弹大战",
+    "thumb": "nes/images/cart_front/SD Gundam - Gundam Wars (Japan) (Datach).jpg",
+    "rom": "nes/roms/SD Gundam - Gundam Wars (Japan) (Datach).nes"
+  },
+  {
+    "name": "(0212)赌城拉斯维加斯",
+    "thumb": "nes/images/cart_front/Viva! Las Vegas (Japan).jpg",
+    "rom": "nes/roms/Viva! Las Vegas (Japan).nes"
+  },
+  {
+    "name": "(0213)多古西加油团/硬派六人众",
+    "thumb": "nes/images/cart_front/Meimon! Takonishi Ouendan - Kouha 6 Nin Shuu (Japan).jpg",
+    "rom": "nes/roms/Meimon! Takonishi Ouendan - Kouha 6 Nin Shuu (Japan).nes"
+  },
+  {
+    "name": "(0214)哆啦A梦",
+    "thumb": "nes/images/cart_front/Doraemon (Japan).jpg",
+    "rom": "nes/roms/Doraemon (Japan).nes"
+  },
+  {
+    "name": "(0215)俄罗斯方块",
+    "thumb": "nes/images/cart_front/Tetris (Bulletproof) (Japan).jpg",
+    "rom": "nes/roms/Tetris (Bulletproof) (Japan).nes"
+  },
+  {
+    "name": "(0216)俄罗斯方块2",
+    "thumb": "nes/images/cart_front/Tetris 2 + Bombliss (Japan).jpg",
+    "rom": "nes/roms/Tetris 2 + Bombliss (Japan).nes"
+  },
+  {
+    "name": "(0217)俄罗斯方块Flash",
+    "thumb": "nes/images/cart_front/Tetris Flash (Japan).jpg",
+    "rom": "nes/roms/Tetris Flash (Japan).nes"
+  },
+  {
+    "name": "(0218)恶魔城传说",
+    "thumb": "nes/images/cart_front/Akumajou Densetsu (Japan).jpg",
+    "rom": "nes/roms/Akumajou Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0219)恶魔城外传 少年德古拉君",
+    "thumb": "nes/images/cart_front/Akumajou Special - Boku Dracula-kun (Japan).jpg",
+    "rom": "nes/roms/Akumajou Special - Boku Dracula-kun (Japan).nes"
+  },
+  {
+    "name": "(0220)恶魔城ROM复刻版",
+    "thumb": "nes/images/cart_front/Akumajou Dracula (Japan).jpg",
+    "rom": "nes/roms/Akumajou Dracula (Japan).nes"
+  },
+  {
+    "name": "(0221)恶魔君：魔界的陷阱",
+    "thumb": "nes/images/cart_front/Akuma-kun - Makai no Wana (Japan).jpg",
+    "rom": "nes/roms/Akuma-kun - Makai no Wana (Japan).nes"
+  },
+  {
+    "name": "(0222)恶魔人",
+    "thumb": "nes/images/cart_front/Devil Man (Japan).jpg",
+    "rom": "nes/roms/Devil Man (Japan).nes"
+  },
+  {
+    "name": "(0223)恶魔世界",
+    "thumb": "nes/images/cart_front/Devil World (Japan).jpg",
+    "rom": "nes/roms/Devil World (Japan).nes"
+  },
+  {
+    "name": "(0224)恶魔招待状",
+    "thumb": "nes/images/cart_front/Akuma no Shoutaijou (Japan).jpg",
+    "rom": "nes/roms/Akuma no Shoutaijou (Japan).nes"
+  },
+  {
+    "name": "(0225)鳄鱼先生",
+    "thumb": "nes/images/cart_front/Mad City (Japan).jpg",
+    "rom": "nes/roms/Mad City (Japan).nes"
+  },
+  {
+    "name": "(0226)法拉利大赛车",
+    "thumb": "nes/images/cart_front/Ferrari (Japan).jpg",
+    "rom": "nes/roms/Ferrari (Japan).nes"
+  },
+  {
+    "name": "(0227)番茄公主",
+    "thumb": "nes/images/cart_front/Salad no Kuni no Tomato Hime (Japan).jpg",
+    "rom": "nes/roms/Salad no Kuni no Tomato Hime (Japan).nes"
+  },
+  {
+    "name": "(0228)方程序战斗赛车",
+    "thumb": "nes/images/cart_front/Battle Formula (Japan).jpg",
+    "rom": "nes/roms/Battle Formula (Japan).nes"
+  },
+  {
+    "name": "(0229)飞镖大赛",
+    "thumb": "nes/images/cart_front/Magic Darts (Japan).jpg",
+    "rom": "nes/roms/Magic Darts (Japan).nes"
+  },
+  {
+    "name": "(0230)飞狼",
+    "thumb": "nes/images/cart_front/Airwolf (Japan) (Kyugo).jpg",
+    "rom": "nes/roms/Airwolf (Japan) (Kyugo).nes"
+  },
+  {
+    "name": "(0231)飞龙之拳 奥义之书",
+    "thumb": "nes/images/cart_front/Hiryuu no Ken - Ougi no Sho (Japan).jpg",
+    "rom": "nes/roms/Hiryuu no Ken - Ougi no Sho (Japan).nes"
+  },
+  {
+    "name": "(0232)飞龙之拳3：5人的龙战士",
+    "thumb": "nes/images/cart_front/Hiryuu no Ken III - 5 Nin no Dragon (Japan).jpg",
+    "rom": "nes/roms/Hiryuu no Ken III - 5 Nin no Dragon (Japan).nes"
+  },
+  {
+    "name": "(0233)飞龙之拳特别版：格斗大战",
+    "thumb": "nes/images/cart_front/Hiryuu no Ken Special - Fighting Wars (Japan).jpg",
+    "rom": "nes/roms/Hiryuu no Ken Special - Fighting Wars (Japan).nes"
+  },
+  {
+    "name": "(0234)飞龙之拳II 飞龙之翼",
+    "thumb": "nes/images/cart_front/Hiryuu no Ken II - Dragon no Tsubasa (Japan).jpg",
+    "rom": "nes/roms/Hiryuu no Ken II - Dragon no Tsubasa (Japan).nes"
+  },
+  {
+    "name": "(0235)飞越地平线",
+    "thumb": "nes/images/cart_front/Over Horizon (Japan).jpg",
+    "rom": "nes/roms/Over Horizon (Japan).nes"
+  },
+  {
+    "name": "(0236)封印之剑",
+    "thumb": "nes/images/cart_front/Faria - Fuuin no Tsurugi (Japan).jpg",
+    "rom": "nes/roms/Faria - Fuuin no Tsurugi (Japan).nes"
+  },
+  {
+    "name": "(0237)疯狂大楼/狂气之馆",
+    "thumb": "nes/images/cart_front/Maniac Mansion (Japan).jpg",
+    "rom": "nes/roms/Maniac Mansion (Japan).nes"
+  },
+  {
+    "name": "(0238)疯狂大赛车",
+    "thumb": "nes/images/cart_front/Chiki Chiki Machine Mou Race (Japan).jpg",
+    "rom": "nes/roms/Chiki Chiki Machine Mou Race (Japan).nes"
+  },
+  {
+    "name": "(0239)疯狂大射击",
+    "thumb": "nes/images/cart_front/Parodius Da! (Japan).jpg",
+    "rom": "nes/roms/Parodius Da! (Japan).nes"
+  },
+  {
+    "name": "(0240)疯狂老哥",
+    "thumb": "nes/images/cart_front/Moeru! Oniisan (Japan).jpg",
+    "rom": "nes/roms/Moeru! Oniisan (Japan).nes"
+  },
+  {
+    "name": "(0241)疯狂攀登者",
+    "thumb": "nes/images/cart_front/Crazy Climber (Japan).jpg",
+    "rom": "nes/roms/Crazy Climber (Japan).nes"
+  },
+  {
+    "name": "(0242)疯狂赛车",
+    "thumb": "nes/images/cart_front/Zippy Race (Japan).jpg",
+    "rom": "nes/roms/Zippy Race (Japan).nes"
+  },
+  {
+    "name": "(0243)浮球大赛",
+    "thumb": "nes/images/cart_front/Shufflepuck Cafe (Japan).jpg",
+    "rom": "nes/roms/Shufflepuck Cafe (Japan).nes"
+  },
+  {
+    "name": "(0244)福尔摩斯 伯爵令媛诱拐事件",
+    "thumb": "nes/images/cart_front/Sherlock Holmes - Hakushaku Reijou Yuukai Jiken (Japan).jpg",
+    "rom": "nes/roms/Sherlock Holmes - Hakushaku Reijou Yuukai Jiken (Japan).nes"
+  },
+  {
+    "name": "(0245)福星小子",
+    "thumb": "nes/images/cart_front/Urusei Yatsura - Lum no Wedding Bell (Japan).jpg",
+    "rom": "nes/roms/Urusei Yatsura - Lum no Wedding Bell (Japan).nes"
+  },
+  {
+    "name": "(0246)港口镇连续杀人事件",
+    "thumb": "nes/images/cart_front/Portopia Renzoku Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Portopia Renzoku Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0247)高尔夫",
+    "thumb": "nes/images/cart_front/Golf (Japan) (En).jpg",
+    "rom": "nes/roms/Golf (Japan) (En).nes"
+  },
+  {
+    "name": "(0248)高尔夫92",
+    "thumb": "nes/images/cart_front/Golf '92, The (Japan).jpg",
+    "rom": "nes/roms/Golf '92, The (Japan).nes"
+  },
+  {
+    "name": "(0249)高尔夫公开赛",
+    "thumb": "nes/images/cart_front/Golfkko Open (Japan).jpg",
+    "rom": "nes/roms/Golfkko Open (Japan).nes"
+  },
+  {
+    "name": "(0250)高尔夫锦标赛",
+    "thumb": "nes/images/cart_front/Golf Grand Slam (Japan).jpg",
+    "rom": "nes/roms/Golf Grand Slam (Japan).nes"
+  },
+  {
+    "name": "(0251)高机动战斗II",
+    "thumb": "nes/images/cart_front/Volguard II (Japan) (En).jpg",
+    "rom": "nes/roms/Volguard II (Japan) (En).nes"
+  },
+  {
+    "name": "(0252)高桥名人冒险岛外传",
+    "thumb": "nes/images/cart_front/Takahashi Meijin no Bugutte Honey (Japan).jpg",
+    "rom": "nes/roms/Takahashi Meijin no Bugutte Honey (Japan).nes"
+  },
+  {
+    "name": "(0253)高桥名人之冒险岛",
+    "thumb": "nes/images/cart_front/Takahashi Meijin no Bouken-jima (Japan).jpg",
+    "rom": "nes/roms/Takahashi Meijin no Bouken-jima (Japan).nes"
+  },
+  {
+    "name": "(0254)高桥名人之冒险岛II",
+    "thumb": "nes/images/cart_front/Takahashi Meijin no Bouken-jima II (Japan).jpg",
+    "rom": "nes/roms/Takahashi Meijin no Bouken-jima II (Japan).nes"
+  },
+  {
+    "name": "(0255)高桥名人之冒险岛III",
+    "thumb": "nes/images/cart_front/Takahashi Meijin no Bouken-jima III (Japan).jpg",
+    "rom": "nes/roms/Takahashi Meijin no Bouken-jima III (Japan).nes"
+  },
+  {
+    "name": "(0256)高桥名人之冒险岛IV",
+    "thumb": "nes/images/cart_front/Takahashi Meijin no Bouken-jima IV (Japan).jpg",
+    "rom": "nes/roms/Takahashi Meijin no Bouken-jima IV (Japan).nes"
+  },
+  {
+    "name": "(0257)高球锦标赛",
+    "thumb": "nes/images/cart_front/Golf Club - Birdy Rush (Japan).jpg",
+    "rom": "nes/roms/Golf Club - Birdy Rush (Japan).nes"
+  },
+  {
+    "name": "(0258)高校生极乐传说",
+    "thumb": "nes/images/cart_front/Be-Bop-Highschool - Koukousei Gokuraku Densetsu (Japan).jpg",
+    "rom": "nes/roms/Be-Bop-Highschool - Koukousei Gokuraku Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0259)哥伦布传：黄金的拂晓",
+    "thumb": "nes/images/cart_front/Columbus - Ougon no Yoake (Japan).jpg",
+    "rom": "nes/roms/Columbus - Ougon no Yoake (Japan).nes"
+  },
+  {
+    "name": "(0260)哥斯拉/酷斯拉",
+    "thumb": "nes/images/cart_front/Gojira (Japan).jpg",
+    "rom": "nes/roms/Gojira (Japan).nes"
+  },
+  {
+    "name": "(0261)公路战士/马路英雄",
+    "thumb": "nes/images/cart_front/Road Fighter (Japan).jpg",
+    "rom": "nes/roms/Road Fighter (Japan).nes"
+  },
+  {
+    "name": "(0262)公路之星",
+    "thumb": "nes/images/cart_front/Highway Star (Japan) (Famicom 3D System).jpg",
+    "rom": "nes/roms/Highway Star (Japan) (Famicom 3D System).nes"
+  },
+  {
+    "name": "(0263)公路追击16",
+    "thumb": "nes/images/cart_front/Route-16 Turbo (Japan).jpg",
+    "rom": "nes/roms/Route-16 Turbo (Japan).nes"
+  },
+  {
+    "name": "(0264)功夫",
+    "thumb": "nes/images/cart_front/Yie Ar Kung-Fu (Japan) (Rev 1.4).jpg",
+    "rom": "nes/roms/Yie Ar Kung-Fu (Japan) (Rev 1.4).nes"
+  },
+  {
+    "name": "(0265)古巴战士/革命英雄",
+    "thumb": "nes/images/cart_front/Guevara (Japan).jpg",
+    "rom": "nes/roms/Guevara (Japan).nes"
+  },
+  {
+    "name": "(0266)古代预言/艾吉娜的寓言",
+    "thumb": "nes/images/cart_front/Aigina no Yogen - Balubalouk no Densetsu Yori (Japan).jpg",
+    "rom": "nes/roms/Aigina no Yogen - Balubalouk no Densetsu Yori (Japan).nes"
+  },
+  {
+    "name": "(0267)古文明之战",
+    "thumb": "nes/images/cart_front/Hector '87 (Japan).jpg",
+    "rom": "nes/roms/Hector '87 (Japan).nes"
+  },
+  {
+    "name": "(0268)怪兽超人俱乐部：怪兽大决战",
+    "thumb": "nes/images/cart_front/Ultraman Club - Kaijuu Daikessen!! (Japan).jpg",
+    "rom": "nes/roms/Ultraman Club - Kaijuu Daikessen!! (Japan).nes"
+  },
+  {
+    "name": "(0269)怪兽超人俱乐部2：归来吧怪兽超人俱乐部",
+    "thumb": "nes/images/cart_front/Ultraman Club 2 - Kaettekita Ultraman Club (Japan).jpg",
+    "rom": "nes/roms/Ultraman Club 2 - Kaettekita Ultraman Club (Japan).nes"
+  },
+  {
+    "name": "(0270)怪兽超人俱乐部3：再次出击！超人兄弟",
+    "thumb": "nes/images/cart_front/Ultraman Club 3 - Matamata Shutsugeki!! Ultra Kyoudai (Japan).jpg",
+    "rom": "nes/roms/Ultraman Club 3 - Matamata Shutsugeki!! Ultra Kyoudai (Japan).nes"
+  },
+  {
+    "name": "(0271)怪兽制造场：七个大密宝",
+    "thumb": "nes/images/cart_front/Monster Maker - 7 Tsu no Hihou (Japan).jpg",
+    "rom": "nes/roms/Monster Maker - 7 Tsu no Hihou (Japan).nes"
+  },
+  {
+    "name": "(0272)观星人",
+    "thumb": "nes/images/cart_front/Hoshi o Miru Hito (Japan).jpg",
+    "rom": "nes/roms/Hoshi o Miru Hito (Japan).nes"
+  },
+  {
+    "name": "(0273)冠军杯保龄球",
+    "thumb": "nes/images/cart_front/Championship Bowling (Japan).jpg",
+    "rom": "nes/roms/Championship Bowling (Japan).nes"
+  },
+  {
+    "name": "(0274)冠军淘金者",
+    "thumb": "nes/images/cart_front/Championship Lode Runner (Japan).jpg",
+    "rom": "nes/roms/Championship Lode Runner (Japan).nes"
+  },
+  {
+    "name": "(0275)光荣大赛车",
+    "thumb": "nes/images/cart_front/Taito Grand Prix - Eikou e no License (Japan).jpg",
+    "rom": "nes/roms/Taito Grand Prix - Eikou e no License (Japan).nes"
+  },
+  {
+    "name": "(0276)光荣圣战",
+    "thumb": "nes/images/cart_front/Just Breed (Japan).jpg",
+    "rom": "nes/roms/Just Breed (Japan).nes"
+  },
+  {
+    "name": "(0277)光战士",
+    "thumb": "nes/images/cart_front/Hikari no Senshi Foton - The Ultimate Game on Planet Earth (Japan).jpg",
+    "rom": "nes/roms/Hikari no Senshi Foton - The Ultimate Game on Planet Earth (Japan).nes"
+  },
+  {
+    "name": "(0278)光之器",
+    "thumb": "nes/images/cart_front/Indora no Hikari (Japan).jpg",
+    "rom": "nes/roms/Indora no Hikari (Japan).nes"
+  },
+  {
+    "name": "(0279)鬼太郎 妖怪大魔境",
+    "thumb": "nes/images/cart_front/Gegege no Kitarou - Youkai Daimakyou (Japan).jpg",
+    "rom": "nes/roms/Gegege no Kitarou - Youkai Daimakyou (Japan).nes"
+  },
+  {
+    "name": "(0280)鬼太郎2：怪兽军团的挑战",
+    "thumb": "nes/images/cart_front/Gegege no Kitarou 2 - Youkai Gundan no Chousen (Japan).jpg",
+    "rom": "nes/roms/Gegege no Kitarou 2 - Youkai Gundan no Chousen (Japan).nes"
+  },
+  {
+    "name": "(0281)鬼屋历险",
+    "thumb": "nes/images/cart_front/Splatterhouse - Wanpaku Graffiti (Japan).jpg",
+    "rom": "nes/roms/Splatterhouse - Wanpaku Graffiti (Japan).nes"
+  },
+  {
+    "name": "(0282)滚球大战",
+    "thumb": "nes/images/cart_front/Ballblazer (Japan).jpg",
+    "rom": "nes/roms/Ballblazer (Japan).nes"
+  },
+  {
+    "name": "(0283)国王骑士",
+    "thumb": "nes/images/cart_front/King's Knight (Japan).jpg",
+    "rom": "nes/roms/King's Knight (Japan).nes"
+  },
+  {
+    "name": "(0284)哈得森之鹰",
+    "thumb": "nes/images/cart_front/Hudson Hawk (Japan).jpg",
+    "rom": "nes/roms/Hudson Hawk (Japan).nes"
+  },
+  {
+    "name": "(0285)海格力斯的荣光 斗人魔境传",
+    "thumb": "nes/images/cart_front/Heracles no Eikou - Toujin Makyou Den (Japan).jpg",
+    "rom": "nes/roms/Heracles no Eikou - Toujin Makyou Den (Japan).nes"
+  },
+  {
+    "name": "(0286)海滩排球",
+    "thumb": "nes/images/cart_front/U.S. Championship V'Ball (Japan).jpg",
+    "rom": "nes/roms/U.S. Championship V'Ball (Japan).nes"
+  },
+  {
+    "name": "(0287)海战指挥官",
+    "thumb": "nes/images/cart_front/Fleet Commander (Japan).jpg",
+    "rom": "nes/roms/Fleet Commander (Japan).nes"
+  },
+  {
+    "name": "(0288)汉堡世界",
+    "thumb": "nes/images/cart_front/BurgerTime (Japan).jpg",
+    "rom": "nes/roms/BurgerTime (Japan).nes"
+  },
+  {
+    "name": "(0289)捍卫战士/凌云壮志",
+    "thumb": "nes/images/cart_front/Top Gun (Japan).jpg",
+    "rom": "nes/roms/Top Gun (Japan).nes"
+  },
+  {
+    "name": "(0290)捍卫战士2/凌云壮志2",
+    "thumb": "nes/images/cart_front/Top Gun - Dual Fighters (Japan).jpg",
+    "rom": "nes/roms/Top Gun - Dual Fighters (Japan).nes"
+  },
+  {
+    "name": "(0291)合金装备/燃烧坦克",
+    "thumb": "nes/images/cart_front/Metal Gear (Japan).jpg",
+    "rom": "nes/roms/Metal Gear (Japan).nes"
+  },
+  {
+    "name": "(0292)和月野兔在一起",
+    "thumb": "nes/images/cart_front/Nakayoshi to Issho (Japan).jpg",
+    "rom": "nes/roms/Nakayoshi to Issho (Japan).nes"
+  },
+  {
+    "name": "(0293)黑暗骑士",
+    "thumb": "nes/images/cart_front/Dark Lord (Japan).jpg",
+    "rom": "nes/roms/Dark Lord (Japan).nes"
+  },
+  {
+    "name": "(0294)黑暗神话：日本武尊传说",
+    "thumb": "nes/images/cart_front/Ankoku Shinwa - Yamato Takeru Densetsu (Japan).jpg",
+    "rom": "nes/roms/Ankoku Shinwa - Yamato Takeru Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0295)黑巴斯",
+    "thumb": "nes/images/cart_front/Black Bass, The (Japan).jpg",
+    "rom": "nes/roms/Black Bass, The (Japan).nes"
+  },
+  {
+    "name": "(0296)黑白棋",
+    "thumb": "nes/images/cart_front/Othello (Japan).jpg",
+    "rom": "nes/roms/Othello (Japan).nes"
+  },
+  {
+    "name": "(0297)横贯美国大猜谜",
+    "thumb": "nes/images/cart_front/America Oudan Ultra Quiz - Shijou Saidai no Tatakai (Japan).jpg",
+    "rom": "nes/roms/America Oudan Ultra Quiz - Shijou Saidai no Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0298)轰炸之王",
+    "thumb": "nes/images/cart_front/Bomber King (Japan).jpg",
+    "rom": "nes/roms/Bomber King (Japan).nes"
+  },
+  {
+    "name": "(0299)红巾特攻队",
+    "thumb": "nes/images/cart_front/Sky Destroyer (Japan).jpg",
+    "rom": "nes/roms/Sky Destroyer (Japan).nes"
+  },
+  {
+    "name": "(0300)红魔克II/魔界村外传",
+    "thumb": "nes/images/cart_front/Red Arremer II (Japan).jpg",
+    "rom": "nes/roms/Red Arremer II (Japan).nes"
+  },
+  {
+    "name": "(0301)葫芦岛之旅",
+    "thumb": "nes/images/cart_front/Hyokkori Hyoutan-jima - Nazo no Kaizokusen (Japan).jpg",
+    "rom": "nes/roms/Hyokkori Hyoutan-jima - Nazo no Kaizokusen (Japan).nes"
+  },
+  {
+    "name": "(0302)虎克船长",
+    "thumb": "nes/images/cart_front/Hook (Japan).jpg",
+    "rom": "nes/roms/Hook (Japan).nes"
+  },
+  {
+    "name": "(0303)虎式直升机",
+    "thumb": "nes/images/cart_front/Tiger-Heli (Japan).jpg",
+    "rom": "nes/roms/Tiger-Heli (Japan).nes"
+  },
+  {
+    "name": "(0304)花式台球",
+    "thumb": "nes/images/cart_front/Side Pocket (Japan).jpg",
+    "rom": "nes/roms/Side Pocket (Japan).nes"
+  },
+  {
+    "name": "(0305)幻想空间",
+    "thumb": "nes/images/cart_front/Fantasy Zone (Japan) (Sunsoft).jpg",
+    "rom": "nes/roms/Fantasy Zone (Japan) (Sunsoft).nes"
+  },
+  {
+    "name": "(0306)幻想空间2：欧巴欧巴的眼泪",
+    "thumb": "nes/images/cart_front/Fantasy Zone II - Opa-Opa no Namida (Japan).jpg",
+    "rom": "nes/roms/Fantasy Zone II - Opa-Opa no Namida (Japan).nes"
+  },
+  {
+    "name": "(0307)荒野枪手（光线枪）",
+    "thumb": "nes/images/cart_front/Wild Gunman (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Wild Gunman (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0308)绘描卫门",
+    "thumb": "nes/images/cart_front/Game Designer Yousei Soft - Dezaemon (Japan).jpg",
+    "rom": "nes/roms/Game Designer Yousei Soft - Dezaemon (Japan).nes"
+  },
+  {
+    "name": "(0309)魂斗罗",
+    "thumb": "nes/images/cart_front/Contra (Japan).jpg",
+    "rom": "nes/roms/Contra (Japan).nes"
+  },
+  {
+    "name": "(0310)混沌世界",
+    "thumb": "nes/images/cart_front/Chaos World (Japan).jpg",
+    "rom": "nes/roms/Chaos World (Japan).nes"
+  },
+  {
+    "name": "(0311)火爆拳击",
+    "thumb": "nes/images/cart_front/Family Boxing (Japan).jpg",
+    "rom": "nes/roms/Family Boxing (Japan).nes"
+  },
+  {
+    "name": "(0312)火凤凰/长生鸟",
+    "thumb": "nes/images/cart_front/Exerion (Japan) (En).jpg",
+    "rom": "nes/roms/Exerion (Japan) (En).nes"
+  },
+  {
+    "name": "(0313)火炎斗球儿-弹平2",
+    "thumb": "nes/images/cart_front/Honoo no Toukyuuji - Dodge Danpei 2 (Japan).jpg",
+    "rom": "nes/roms/Honoo no Toukyuuji - Dodge Danpei 2 (Japan).nes"
+  },
+  {
+    "name": "(0314)火炎斗球儿弹平",
+    "thumb": "nes/images/cart_front/Honoo no Toukyuuji - Dodge Danpei (Japan).jpg",
+    "rom": "nes/roms/Honoo no Toukyuuji - Dodge Danpei (Japan).nes"
+  },
+  {
+    "name": "(0315)火焰之纹章 暗黑龙与光之剑",
+    "thumb": "nes/images/cart_front/Fire Emblem - Ankoku Ryuu to Hikari no Tsurugi (Japan).jpg",
+    "rom": "nes/roms/Fire Emblem - Ankoku Ryuu to Hikari no Tsurugi (Japan).nes"
+  },
+  {
+    "name": "(0316)火焰之纹章外传",
+    "thumb": "nes/images/cart_front/Fire Emblem Gaiden (Japan).jpg",
+    "rom": "nes/roms/Fire Emblem Gaiden (Japan).nes"
+  },
+  {
+    "name": "(0317)火之鸟 凤凰篇 我王的冒险",
+    "thumb": "nes/images/cart_front/Hi no Tori - Houou Hen - Gaou no Bouken (Japan).jpg",
+    "rom": "nes/roms/Hi no Tori - Houou Hen - Gaou no Bouken (Japan).nes"
+  },
+  {
+    "name": "(0318)机动战士Z 高达：HOT SCRAMBLE",
+    "thumb": "nes/images/cart_front/Kidou Senshi Z Gundam - Hot Scramble (Japan).jpg",
+    "rom": "nes/roms/Kidou Senshi Z Gundam - Hot Scramble (Japan).nes"
+  },
+  {
+    "name": "(0319)机甲战士：新的战役",
+    "thumb": "nes/images/cart_front/Gunhed - Aratanaru Tatakai (Japan).jpg",
+    "rom": "nes/roms/Gunhed - Aratanaru Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0320)机器人弹珠柜",
+    "thumb": "nes/images/cart_front/Plasma Ball (Japan).jpg",
+    "rom": "nes/roms/Plasma Ball (Japan).nes"
+  },
+  {
+    "name": "(0321)机器人引导赛",
+    "thumb": "nes/images/cart_front/Peepar Time (Japan).jpg",
+    "rom": "nes/roms/Peepar Time (Japan).nes"
+  },
+  {
+    "name": "(0322)机器人战斗",
+    "thumb": "nes/images/cart_front/Joy Mech Fight (Japan).jpg",
+    "rom": "nes/roms/Joy Mech Fight (Japan).nes"
+  },
+  {
+    "name": "(0323)机器人组合套件",
+    "thumb": "nes/images/cart_front/Stack-Up (World).jpg",
+    "rom": "nes/roms/Stack-Up (World).nes"
+  },
+  {
+    "name": "(0324)机器人组件",
+    "thumb": "nes/images/cart_front/Gyromite (World).jpg",
+    "rom": "nes/roms/Gyromite (World).nes"
+  },
+  {
+    "name": "(0325)机器神童",
+    "thumb": "nes/images/cart_front/Robocco Wars (Japan).jpg",
+    "rom": "nes/roms/Robocco Wars (Japan).nes"
+  },
+  {
+    "name": "(0326)机器战警",
+    "thumb": "nes/images/cart_front/RoboCop (Japan).jpg",
+    "rom": "nes/roms/RoboCop (Japan).nes"
+  },
+  {
+    "name": "(0327)机器战警2",
+    "thumb": "nes/images/cart_front/RoboCop 2 (Japan).jpg",
+    "rom": "nes/roms/RoboCop 2 (Japan).nes"
+  },
+  {
+    "name": "(0328)激斗棒球",
+    "thumb": "nes/images/cart_front/Gekitou Stadium!! (Japan).jpg",
+    "rom": "nes/roms/Gekitou Stadium!! (Japan).nes"
+  },
+  {
+    "name": "(0329)激斗圣战士",
+    "thumb": "nes/images/cart_front/Bikkuriman World - Gekitou Sei Senshi (Japan).jpg",
+    "rom": "nes/roms/Bikkuriman World - Gekitou Sei Senshi (Japan).nes"
+  },
+  {
+    "name": "(0330)激斗摔角",
+    "thumb": "nes/images/cart_front/Gekitou Pro Wrestling!! - Toukon Densetsu (Japan).jpg",
+    "rom": "nes/roms/Gekitou Pro Wrestling!! - Toukon Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0331)激龟忍者传/忍者神龟",
+    "thumb": "nes/images/cart_front/Gekikame Ninja Den (Japan).jpg",
+    "rom": "nes/roms/Gekikame Ninja Den (Japan).nes"
+  },
+  {
+    "name": "(0332)激突四驱车",
+    "thumb": "nes/images/cart_front/Gekitotsu Yonku Battle (Japan).jpg",
+    "rom": "nes/roms/Gekitotsu Yonku Battle (Japan).nes"
+  },
+  {
+    "name": "(0333)吉米克！",
+    "thumb": "nes/images/cart_front/Gimmick! (Japan).jpg",
+    "rom": "nes/roms/Gimmick! (Japan).nes"
+  },
+  {
+    "name": "(0334)加菲猫",
+    "thumb": "nes/images/cart_front/Garfield no Isshukan (Japan) (En).jpg",
+    "rom": "nes/roms/Garfield no Isshukan (Japan) (En).nes"
+  },
+  {
+    "name": "(0335)加纳战机",
+    "thumb": "nes/images/cart_front/Gun Nac (Japan).jpg",
+    "rom": "nes/roms/Gun Nac (Japan).nes"
+  },
+  {
+    "name": "(0336)家庭弹珠台",
+    "thumb": "nes/images/cart_front/Family Pinball (Japan).jpg",
+    "rom": "nes/roms/Family Pinball (Japan).nes"
+  },
+  {
+    "name": "(0337)家庭竞马",
+    "thumb": "nes/images/cart_front/Family Jockey (Japan).jpg",
+    "rom": "nes/roms/Family Jockey (Japan).nes"
+  },
+  {
+    "name": "(0338)家庭麻将",
+    "thumb": "nes/images/cart_front/Family Mahjong (Japan).jpg",
+    "rom": "nes/roms/Family Mahjong (Japan).nes"
+  },
+  {
+    "name": "(0339)家庭麻将：上海之道",
+    "thumb": "nes/images/cart_front/Family Mahjong II - Shanghai e no Michi (Japan).jpg",
+    "rom": "nes/roms/Family Mahjong II - Shanghai e no Michi (Japan).nes"
+  },
+  {
+    "name": "(0340)家庭网球",
+    "thumb": "nes/images/cart_front/Family Tennis (Japan).jpg",
+    "rom": "nes/roms/Family Tennis (Japan).nes"
+  },
+  {
+    "name": "(0341)家庭砖块/雷公弹",
+    "thumb": "nes/images/cart_front/Family Block (Japan).jpg",
+    "rom": "nes/roms/Family Block (Japan).nes"
+  },
+  {
+    "name": "(0342)嘉蒂外传",
+    "thumb": "nes/images/cart_front/Guardic Gaiden (Japan).jpg",
+    "rom": "nes/roms/Guardic Gaiden (Japan).nes"
+  },
+  {
+    "name": "(0343)甲龙传说外传",
+    "thumb": "nes/images/cart_front/Kouryuu Densetsu Villgust Gaiden (Japan).jpg",
+    "rom": "nes/roms/Kouryuu Densetsu Villgust Gaiden (Japan).nes"
+  },
+  {
+    "name": "(0344)甲子园",
+    "thumb": "nes/images/cart_front/Koushien (Japan).jpg",
+    "rom": "nes/roms/Koushien (Japan).nes"
+  },
+  {
+    "name": "(0345)假面俱乐部",
+    "thumb": "nes/images/cart_front/Kamen Rider Club (Japan).jpg",
+    "rom": "nes/roms/Kamen Rider Club (Japan).nes"
+  },
+  {
+    "name": "(0346)假面忍者赤影",
+    "thumb": "nes/images/cart_front/Kamen no Ninja - Akakage (Japan).jpg",
+    "rom": "nes/roms/Kamen no Ninja - Akakage (Japan).nes"
+  },
+  {
+    "name": "(0347)假面忍者花丸",
+    "thumb": "nes/images/cart_front/Kamen no Ninja - Hanamaru (Japan).jpg",
+    "rom": "nes/roms/Kamen no Ninja - Hanamaru (Japan).nes"
+  },
+  {
+    "name": "(0348)剑之达人",
+    "thumb": "nes/images/cart_front/Sword Master (Japan).jpg",
+    "rom": "nes/roms/Sword Master (Japan).nes"
+  },
+  {
+    "name": "(0349)将军",
+    "thumb": "nes/images/cart_front/Shogun (Japan).jpg",
+    "rom": "nes/roms/Shogun (Japan).nes"
+  },
+  {
+    "name": "(0350)将棋龙王赛",
+    "thumb": "nes/images/cart_front/Famicom Shougi - Ryuuousen (Japan).jpg",
+    "rom": "nes/roms/Famicom Shougi - Ryuuousen (Japan).nes"
+  },
+  {
+    "name": "(0351)将棋名鉴92",
+    "thumb": "nes/images/cart_front/Shougi Meikan '92 (Japan).jpg",
+    "rom": "nes/roms/Shougi Meikan '92 (Japan).nes"
+  },
+  {
+    "name": "(0352)将棋名鉴93",
+    "thumb": "nes/images/cart_front/Shougi Meikan '93 (Japan).jpg",
+    "rom": "nes/roms/Shougi Meikan '93 (Japan).nes"
+  },
+  {
+    "name": "(0353)将棋指南2：称为名人的道路",
+    "thumb": "nes/images/cart_front/Tanigawa Kouji no Shougi Shinan II (Japan).jpg",
+    "rom": "nes/roms/Tanigawa Kouji no Shougi Shinan II (Japan).nes"
+  },
+  {
+    "name": "(0354)将棋指南3",
+    "thumb": "nes/images/cart_front/Tanigawa Kouji no Shougi Shinan III (Japan).jpg",
+    "rom": "nes/roms/Tanigawa Kouji no Shougi Shinan III (Japan).nes"
+  },
+  {
+    "name": "(0355)僵尸猎人",
+    "thumb": "nes/images/cart_front/Zombie Hunter (Japan).jpg",
+    "rom": "nes/roms/Zombie Hunter (Japan).nes"
+  },
+  {
+    "name": "(0356)僵尸小子2",
+    "thumb": "nes/images/cart_front/Kyonshiizu 2 (Japan).jpg",
+    "rom": "nes/roms/Kyonshiizu 2 (Japan).nes"
+  },
+  {
+    "name": "(0357)教育软体：面包超人的结束写背",
+    "thumb": "nes/images/cart_front/Oeka Kids - Anpanman to Oekaki Shiyou!! (Japan).jpg",
+    "rom": "nes/roms/Oeka Kids - Anpanman to Oekaki Shiyou!! (Japan).nes"
+  },
+  {
+    "name": "(0358)街头快打2010",
+    "thumb": "nes/images/cart_front/2010 Street Fighter (Japan).jpg",
+    "rom": "nes/roms/2010 Street Fighter (Japan).nes"
+  },
+  {
+    "name": "(0359)街头小子",
+    "thumb": "nes/images/cart_front/Urban Champion (World).jpg",
+    "rom": "nes/roms/Urban Champion (World).nes"
+  },
+  {
+    "name": "(0360)杰克与魔豆",
+    "thumb": "nes/images/cart_front/Jumpin' Kid - Jack to Mame no Ki Monogatari (Japan).jpg",
+    "rom": "nes/roms/Jumpin' Kid - Jack to Mame no Ki Monogatari (Japan).nes"
+  },
+  {
+    "name": "(0361)杰森一家",
+    "thumb": "nes/images/cart_front/Jetsons, The - Cogswell's Caper (Japan).jpg",
+    "rom": "nes/roms/Jetsons, The - Cogswell's Caper (Japan).nes"
+  },
+  {
+    "name": "(0362)解谜大作战",
+    "thumb": "nes/images/cart_front/Quinty (Japan).jpg",
+    "rom": "nes/roms/Quinty (Japan).nes"
+  },
+  {
+    "name": "(0363)金刚2 愤怒的百万吨拳头",
+    "thumb": "nes/images/cart_front/King Kong 2 - Ikari no Megaton Punch (Japan).jpg",
+    "rom": "nes/roms/King Kong 2 - Ikari no Megaton Punch (Japan).nes"
+  },
+  {
+    "name": "(0364)金龟跳车",
+    "thumb": "nes/images/cart_front/Buggy Popper (Japan).jpg",
+    "rom": "nes/roms/Buggy Popper (Japan).nes"
+  },
+  {
+    "name": "(0365)金牌奥运会",
+    "thumb": "nes/images/cart_front/Hyper Olympic (Japan).jpg",
+    "rom": "nes/roms/Hyper Olympic (Japan).nes"
+  },
+  {
+    "name": "(0366)金钱游戏",
+    "thumb": "nes/images/cart_front/Money Game, The (Japan).jpg",
+    "rom": "nes/roms/Money Game, The (Japan).nes"
+  },
+  {
+    "name": "(0367)金钱游戏2",
+    "thumb": "nes/images/cart_front/Money Game II, The - Kabutochou no Kiseki (Japan).jpg",
+    "rom": "nes/roms/Money Game II, The - Kabutochou no Kiseki (Japan).nes"
+  },
+  {
+    "name": "(0368)金属之光/金属荣耀",
+    "thumb": "nes/images/cart_front/Metal Slader Glory (Japan).jpg",
+    "rom": "nes/roms/Metal Slader Glory (Japan).nes"
+  },
+  {
+    "name": "(0369)金属装甲",
+    "thumb": "nes/images/cart_front/Metal Flame - Psy Buster (Japan).jpg",
+    "rom": "nes/roms/Metal Flame - Psy Buster (Japan).nes"
+  },
+  {
+    "name": "(0370)金星战记",
+    "thumb": "nes/images/cart_front/Venus Senki - Back the City (Japan).jpg",
+    "rom": "nes/roms/Venus Senki - Back the City (Japan).nes"
+  },
+  {
+    "name": "(0371)筋肉人摔角大赛",
+    "thumb": "nes/images/cart_front/Kinnikuman - Muscle Tag Match (Japan).jpg",
+    "rom": "nes/roms/Kinnikuman - Muscle Tag Match (Japan).nes"
+  },
+  {
+    "name": "(0372)经营者的选择",
+    "thumb": "nes/images/cart_front/President no Sentaku (Japan).jpg",
+    "rom": "nes/roms/President no Sentaku (Japan).nes"
+  },
+  {
+    "name": "(0373)井出洋介名人的实战麻将",
+    "thumb": "nes/images/cart_front/Ide Yousuke Meijin no Jissen Mahjong (Japan).jpg",
+    "rom": "nes/roms/Ide Yousuke Meijin no Jissen Mahjong (Japan).nes"
+  },
+  {
+    "name": "(0374)井出洋介名人的实战麻雀2",
+    "thumb": "nes/images/cart_front/Ide Yousuke Meijin no Jissen Mahjong II (Japan).jpg",
+    "rom": "nes/roms/Ide Yousuke Meijin no Jissen Mahjong II (Japan).nes"
+  },
+  {
+    "name": "(0375)警技射击（光线枪）",
+    "thumb": "nes/images/cart_front/Hogan's Alley (World).jpg",
+    "rom": "nes/roms/Hogan's Alley (World).nes"
+  },
+  {
+    "name": "(0376)竞马必胜学",
+    "thumb": "nes/images/cart_front/Isaki Shuugorou no Keiba Hisshou Gaku (Japan).jpg",
+    "rom": "nes/roms/Isaki Shuugorou no Keiba Hisshou Gaku (Japan).nes"
+  },
+  {
+    "name": "(0377)竞马大赛场",
+    "thumb": "nes/images/cart_front/Casino Derby (Japan).jpg",
+    "rom": "nes/roms/Casino Derby (Japan).nes"
+  },
+  {
+    "name": "(0378)究极棒球",
+    "thumb": "nes/images/cart_front/Kyuukyoku Harikiri Stadium (Japan).jpg",
+    "rom": "nes/roms/Kyuukyoku Harikiri Stadium (Japan).nes"
+  },
+  {
+    "name": "(0379)究极棒球3",
+    "thumb": "nes/images/cart_front/Kyuukyoku Harikiri Stadium III (Japan).jpg",
+    "rom": "nes/roms/Kyuukyoku Harikiri Stadium III (Japan).nes"
+  },
+  {
+    "name": "(0380)究极棒球88年版",
+    "thumb": "nes/images/cart_front/Kyuukyoku Harikiri Stadium - '88 Senshu Shin Data Version (Japan).jpg",
+    "rom": "nes/roms/Kyuukyoku Harikiri Stadium - '88 Senshu Shin Data Version (Japan).nes"
+  },
+  {
+    "name": "(0381)究极棒球平成元年版",
+    "thumb": "nes/images/cart_front/Kyuukyoku Harikiri Stadium - Heisei Gannen Ban (Japan).jpg",
+    "rom": "nes/roms/Kyuukyoku Harikiri Stadium - Heisei Gannen Ban (Japan).nes"
+  },
+  {
+    "name": "(0382)究极虎",
+    "thumb": "nes/images/cart_front/Kyuukyoku Tiger (Japan).jpg",
+    "rom": "nes/roms/Kyuukyoku Tiger (Japan).nes"
+  },
+  {
+    "name": "(0383)究极甲子园",
+    "thumb": "nes/images/cart_front/Kyuukyoku Harikiri Koushien (Japan).jpg",
+    "rom": "nes/roms/Kyuukyoku Harikiri Koushien (Japan).nes"
+  },
+  {
+    "name": "(0384)九路围棋",
+    "thumb": "nes/images/cart_front/Igo - Kyuu Roban Taikyoku (Japan).jpg",
+    "rom": "nes/roms/Igo - Kyuu Roban Taikyoku (Japan).nes"
+  },
+  {
+    "name": "(0385)救火英雄",
+    "thumb": "nes/images/cart_front/Flying Hero (Japan).jpg",
+    "rom": "nes/roms/Flying Hero (Japan).nes"
+  },
+  {
+    "name": "(0386)救难直升机",
+    "thumb": "nes/images/cart_front/Raid on Bungeling Bay (Japan).jpg",
+    "rom": "nes/roms/Raid on Bungeling Bay (Japan).nes"
+  },
+  {
+    "name": "(0387)救援任务",
+    "thumb": "nes/images/cart_front/Gun Sight (Japan).jpg",
+    "rom": "nes/roms/Gun Sight (Japan).nes"
+  },
+  {
+    "name": "(0388)救援直升机",
+    "thumb": "nes/images/cart_front/Choplifter (Japan) (En).jpg",
+    "rom": "nes/roms/Choplifter (Japan) (En).nes"
+  },
+  {
+    "name": "(0389)救助上尉",
+    "thumb": "nes/images/cart_front/Captain Saver (Japan).jpg",
+    "rom": "nes/roms/Captain Saver (Japan).nes"
+  },
+  {
+    "name": "(0390)狙击13：第二章-伊卡尔斯之谜",
+    "thumb": "nes/images/cart_front/Golgo 13 - Dainishou - Icarus no Nazo (Japan).jpg",
+    "rom": "nes/roms/Golgo 13 - Dainishou - Icarus no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0391)狙击13：第一章-诸神的黄昏",
+    "thumb": "nes/images/cart_front/Golgo 13 - Daiisshou - Kamigami no Tasogare (Japan).jpg",
+    "rom": "nes/roms/Golgo 13 - Daiisshou - Kamigami no Tasogare (Japan).nes"
+  },
+  {
+    "name": "(0392)决战富士山/空手道",
+    "thumb": "nes/images/cart_front/Karateka (Japan).jpg",
+    "rom": "nes/roms/Karateka (Japan).nes"
+  },
+  {
+    "name": "(0393)绝对合体",
+    "thumb": "nes/images/cart_front/Abadox (Japan).jpg",
+    "rom": "nes/roms/Abadox (Japan).nes"
+  },
+  {
+    "name": "(0394)军人将棋",
+    "thumb": "nes/images/cart_front/Kaettekita! Gunjin Shougi - Nanya Sore! (Japan).jpg",
+    "rom": "nes/roms/Kaettekita! Gunjin Shougi - Nanya Sore! (Japan).nes"
+  },
+  {
+    "name": "(0395)卡啦OK",
+    "thumb": "nes/images/cart_front/Karaoke Studio (Japan).jpg",
+    "rom": "nes/roms/Karaoke Studio (Japan).nes"
+  },
+  {
+    "name": "(0396)卡啦OK专用带1",
+    "thumb": "nes/images/cart_front/Karaoke Studio Senyou Cassette - Top Hit 20 Vol. 1 (Japan).jpg",
+    "rom": "nes/roms/Karaoke Studio Senyou Cassette - Top Hit 20 Vol. 1 (Japan).nes"
+  },
+  {
+    "name": "(0397)卡啦OK专用带2",
+    "thumb": "nes/images/cart_front/Karaoke Studio Senyou Cassette - Top Hit 20 Vol. 2 (Japan).jpg",
+    "rom": "nes/roms/Karaoke Studio Senyou Cassette - Top Hit 20 Vol. 2 (Japan).nes"
+  },
+  {
+    "name": "(0398)卡诺夫",
+    "thumb": "nes/images/cart_front/Karnov (Japan).jpg",
+    "rom": "nes/roms/Karnov (Japan).nes"
+  },
+  {
+    "name": "(0399)凯迪拉克",
+    "thumb": "nes/images/cart_front/Cadillac (Japan).jpg",
+    "rom": "nes/roms/Cadillac (Japan).nes"
+  },
+  {
+    "name": "(0400)凯蒂猫的花园",
+    "thumb": "nes/images/cart_front/Hello Kitty no Ohanabatake (Japan).jpg",
+    "rom": "nes/roms/Hello Kitty no Ohanabatake (Japan).nes"
+  },
+  {
+    "name": "(0401)凯蒂猫世界",
+    "thumb": "nes/images/cart_front/Hello Kitty World (Japan).jpg",
+    "rom": "nes/roms/Hello Kitty World (Japan).nes"
+  },
+  {
+    "name": "(0402)凯伊历险记",
+    "thumb": "nes/images/cart_front/Ki no Bouken - The Quest of Ki (Japan).jpg",
+    "rom": "nes/roms/Ki no Bouken - The Quest of Ki (Japan).nes"
+  },
+  {
+    "name": "(0403)科乐美拳击",
+    "thumb": "nes/images/cart_front/Exciting Boxing (Japan).jpg",
+    "rom": "nes/roms/Exciting Boxing (Japan).nes"
+  },
+  {
+    "name": "(0404)科乐美世界",
+    "thumb": "nes/images/cart_front/Konami Wai Wai World (Japan).jpg",
+    "rom": "nes/roms/Konami Wai Wai World (Japan).nes"
+  },
+  {
+    "name": "(0405)科乐美世界2",
+    "thumb": "nes/images/cart_front/Wai Wai World 2 - SOS!! Parsley Jou (Japan).jpg",
+    "rom": "nes/roms/Wai Wai World 2 - SOS!! Parsley Jou (Japan).nes"
+  },
+  {
+    "name": "(0406)科乐美首尔奥运会",
+    "thumb": "nes/images/cart_front/Konamic Sports in Seoul (Japan).jpg",
+    "rom": "nes/roms/Konamic Sports in Seoul (Japan).nes"
+  },
+  {
+    "name": "(0407)空中要塞",
+    "thumb": "nes/images/cart_front/Air Fortress (Japan).jpg",
+    "rom": "nes/roms/Air Fortress (Japan).nes"
+  },
+  {
+    "name": "(0408)孔雀王",
+    "thumb": "nes/images/cart_front/Kujaku Ou (Japan).jpg",
+    "rom": "nes/roms/Kujaku Ou (Japan).nes"
+  },
+  {
+    "name": "(0409)孔雀王2",
+    "thumb": "nes/images/cart_front/Kujaku Ou II (Japan).jpg",
+    "rom": "nes/roms/Kujaku Ou II (Japan).nes"
+  },
+  {
+    "name": "(0410)恐龙战队",
+    "thumb": "nes/images/cart_front/Kyouryuu Sentai Zyuranger (Japan).jpg",
+    "rom": "nes/roms/Kyouryuu Sentai Zyuranger (Japan).nes"
+  },
+  {
+    "name": "(0411)快打砖块",
+    "thumb": "nes/images/cart_front/Arkanoid (Japan) (En).jpg",
+    "rom": "nes/roms/Arkanoid (Japan) (En).nes"
+  },
+  {
+    "name": "(0412)快打砖块II：DOH的复仇",
+    "thumb": "nes/images/cart_front/Arkanoid II (Japan) (En).jpg",
+    "rom": "nes/roms/Arkanoid II (Japan) (En).nes"
+  },
+  {
+    "name": "(0413)快杰洋枪",
+    "thumb": "nes/images/cart_front/Kaiketsu Yanchamaru (Japan).jpg",
+    "rom": "nes/roms/Kaiketsu Yanchamaru (Japan).nes"
+  },
+  {
+    "name": "(0414)快杰洋枪2",
+    "thumb": "nes/images/cart_front/Kaiketsu Yanchamaru 2 - Karakuri Land (Japan).jpg",
+    "rom": "nes/roms/Kaiketsu Yanchamaru 2 - Karakuri Land (Japan).nes"
+  },
+  {
+    "name": "(0415)快杰洋枪3",
+    "thumb": "nes/images/cart_front/Kaiketsu Yanchamaru 3 - Taiketsu! Zouringen (Japan).jpg",
+    "rom": "nes/roms/Kaiketsu Yanchamaru 3 - Taiketsu! Zouringen (Japan).nes"
+  },
+  {
+    "name": "(0416)魁男塾：疾风一号生",
+    "thumb": "nes/images/cart_front/Sakigake!! Otoko Juku - Shippuu Ichi Gou Sei (Japan).jpg",
+    "rom": "nes/roms/Sakigake!! Otoko Juku - Shippuu Ichi Gou Sei (Japan).nes"
+  },
+  {
+    "name": "(0417)昆虫大战",
+    "thumb": "nes/images/cart_front/Insector X (Japan).jpg",
+    "rom": "nes/roms/Insector X (Japan).nes"
+  },
+  {
+    "name": "(0418)拉迪亚战记：黎明篇",
+    "thumb": "nes/images/cart_front/Radia Senki - Reimei Hen (Japan).jpg",
+    "rom": "nes/roms/Radia Senki - Reimei Hen (Japan).nes"
+  },
+  {
+    "name": "(0419)拉格朗日点",
+    "thumb": "nes/images/cart_front/Lagrange Point (Japan).jpg",
+    "rom": "nes/roms/Lagrange Point (Japan).nes"
+  },
+  {
+    "name": "(0420)拉斯维加斯-我爱赌城",
+    "thumb": "nes/images/cart_front/Vegas Connection - Casino kara Ai o Komete (Japan).jpg",
+    "rom": "nes/roms/Vegas Connection - Casino kara Ai o Komete (Japan).nes"
+  },
+  {
+    "name": "(0421)蜡笔小新",
+    "thumb": "nes/images/cart_front/Crayon Shin-chan - Ora to Poi Poi (Japan).jpg",
+    "rom": "nes/roms/Crayon Shin-chan - Ora to Poi Poi (Japan).nes"
+  },
+  {
+    "name": "(0422)蓝波",
+    "thumb": "nes/images/cart_front/Rambo (Japan).jpg",
+    "rom": "nes/roms/Rambo (Japan).nes"
+  },
+  {
+    "name": "(0423)浪花乃爆破娘：知惠",
+    "thumb": "nes/images/cart_front/Jarinko Chie - Bakudan Musume no Shiawase Sagashi (Japan).jpg",
+    "rom": "nes/roms/Jarinko Chie - Bakudan Musume no Shiawase Sagashi (Japan).nes"
+  },
+  {
+    "name": "(0424)老鼠小子",
+    "thumb": "nes/images/cart_front/Mappy Kids (Japan).jpg",
+    "rom": "nes/roms/Mappy Kids (Japan).nes"
+  },
+  {
+    "name": "(0425)雷鸟号",
+    "thumb": "nes/images/cart_front/Thunderbirds (Japan).jpg",
+    "rom": "nes/roms/Thunderbirds (Japan).nes"
+  },
+  {
+    "name": "(0426)垒球天国",
+    "thumb": "nes/images/cart_front/Softball Tengoku (Japan).jpg",
+    "rom": "nes/roms/Softball Tengoku (Japan).nes"
+  },
+  {
+    "name": "(0427)里见八犬传",
+    "thumb": "nes/images/cart_front/Satomi Hakkenden (Japan).jpg",
+    "rom": "nes/roms/Satomi Hakkenden (Japan).nes"
+  },
+  {
+    "name": "(0428)立体方块",
+    "thumb": "nes/images/cart_front/Klax (Japan).jpg",
+    "rom": "nes/roms/Klax (Japan).nes"
+  },
+  {
+    "name": "(0429)立体方块",
+    "thumb": "nes/images/cart_front/De-Block (Japan).jpg",
+    "rom": "nes/roms/De-Block (Japan).nes"
+  },
+  {
+    "name": "(0430)列车寻宝/挑战者",
+    "thumb": "nes/images/cart_front/Challenger (Japan).jpg",
+    "rom": "nes/roms/Challenger (Japan).nes"
+  },
+  {
+    "name": "(0431)邻家女孩",
+    "thumb": "nes/images/cart_front/City Adventure Touch - Mystery of Triangle (Japan).jpg",
+    "rom": "nes/roms/City Adventure Touch - Mystery of Triangle (Japan).nes"
+  },
+  {
+    "name": "(0432)灵幻道士",
+    "thumb": "nes/images/cart_front/Reigen Doushi (Japan).jpg",
+    "rom": "nes/roms/Reigen Doushi (Japan).nes"
+  },
+  {
+    "name": "(0433)领国战役/领土大战",
+    "thumb": "nes/images/cart_front/Rampart (Japan) (Konami).jpg",
+    "rom": "nes/roms/Rampart (Japan) (Konami).nes"
+  },
+  {
+    "name": "(0434)六三四之剑",
+    "thumb": "nes/images/cart_front/Musashi no Ken - Tadaima Shugyou Chuu (Japan).jpg",
+    "rom": "nes/roms/Musashi no Ken - Tadaima Shugyou Chuu (Japan).nes"
+  },
+  {
+    "name": "(0435)龙魂：新的传说",
+    "thumb": "nes/images/cart_front/Dragon Spirit - Aratanaru Densetsu (Japan).jpg",
+    "rom": "nes/roms/Dragon Spirit - Aratanaru Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0436)龙穴历险记",
+    "thumb": "nes/images/cart_front/Dragon's Lair (Japan).jpg",
+    "rom": "nes/roms/Dragon's Lair (Japan).nes"
+  },
+  {
+    "name": "(0437)龙与地下城：光芒之池",
+    "thumb": "nes/images/cart_front/Advanced Dungeons & Dragons - Pool of Radiance (Japan).jpg",
+    "rom": "nes/roms/Advanced Dungeons & Dragons - Pool of Radiance (Japan).nes"
+  },
+  {
+    "name": "(0438)龙与地下城：神龙之谜",
+    "thumb": "nes/images/cart_front/Advanced Dungeons & Dragons - Dragons of Flame (Japan).jpg",
+    "rom": "nes/roms/Advanced Dungeons & Dragons - Dragons of Flame (Japan).nes"
+  },
+  {
+    "name": "(0439)龙与地下城：幽城宝藏",
+    "thumb": "nes/images/cart_front/Advanced Dungeons & Dragons - Hillsfar (Japan).jpg",
+    "rom": "nes/roms/Advanced Dungeons & Dragons - Hillsfar (Japan).nes"
+  },
+  {
+    "name": "(0440)龙与地下城：长枪英雄",
+    "thumb": "nes/images/cart_front/Advanced Dungeons & Dragons - Heroes of the Lance (Japan).jpg",
+    "rom": "nes/roms/Advanced Dungeons & Dragons - Heroes of the Lance (Japan).nes"
+  },
+  {
+    "name": "(0441)龙之斗士",
+    "thumb": "nes/images/cart_front/Dragon Fighter (Japan).jpg",
+    "rom": "nes/roms/Dragon Fighter (Japan).nes"
+  },
+  {
+    "name": "(0442)龙之忍者",
+    "thumb": "nes/images/cart_front/Dragon Ninja (Japan).jpg",
+    "rom": "nes/roms/Dragon Ninja (Japan).nes"
+  },
+  {
+    "name": "(0443)龙之战争",
+    "thumb": "nes/images/cart_front/Dragon Wars (Japan).jpg",
+    "rom": "nes/roms/Dragon Wars (Japan).nes"
+  },
+  {
+    "name": "(0444)鲁邦三世：潘多拉的遗产",
+    "thumb": "nes/images/cart_front/Lupin Sansei - Pandora no Isan (Japan).jpg",
+    "rom": "nes/roms/Lupin Sansei - Pandora no Isan (Japan).nes"
+  },
+  {
+    "name": "(0445)罗曼西亚",
+    "thumb": "nes/images/cart_front/Romancia (Japan).jpg",
+    "rom": "nes/roms/Romancia (Japan).nes"
+  },
+  {
+    "name": "(0446)洛克人",
+    "thumb": "nes/images/cart_front/Rockman (Japan) (En).jpg",
+    "rom": "nes/roms/Rockman (Japan) (En).nes"
+  },
+  {
+    "name": "(0447)洛克人2 威利博士之谜",
+    "thumb": "nes/images/cart_front/Rockman 2 - Dr. Wily no Nazo (Japan).jpg",
+    "rom": "nes/roms/Rockman 2 - Dr. Wily no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0448)洛克人3 威利博士的末期！？",
+    "thumb": "nes/images/cart_front/Rockman 3 - Dr. Wily no Saigo! (Japan).jpg",
+    "rom": "nes/roms/Rockman 3 - Dr. Wily no Saigo! (Japan).nes"
+  },
+  {
+    "name": "(0449)洛克人4 新的野心！！",
+    "thumb": "nes/images/cart_front/Rockman 4 - Aratanaru Yabou!! (Japan).jpg",
+    "rom": "nes/roms/Rockman 4 - Aratanaru Yabou!! (Japan).nes"
+  },
+  {
+    "name": "(0450)洛克人5 布鲁斯的陷阱！？",
+    "thumb": "nes/images/cart_front/Rockman 5 - Blues no Wana! (Japan).jpg",
+    "rom": "nes/roms/Rockman 5 - Blues no Wana! (Japan).nes"
+  },
+  {
+    "name": "(0451)洛克人6 史上最大战争！！",
+    "thumb": "nes/images/cart_front/Rockman 6 - Shijou Saidai no Tatakai!! (Japan).jpg",
+    "rom": "nes/roms/Rockman 6 - Shijou Saidai no Tatakai!! (Japan).nes"
+  },
+  {
+    "name": "(0452)洛克人大富翁",
+    "thumb": "nes/images/cart_front/Wily & Right no Rockboard - That's Paradise (Japan).jpg",
+    "rom": "nes/roms/Wily & Right no Rockboard - That's Paradise (Japan).nes"
+  },
+  {
+    "name": "(0453)洛依德：中央大陆之战",
+    "thumb": "nes/images/cart_front/Zoids - Chuuou Tairiku no Tatakai (Japan).jpg",
+    "rom": "nes/roms/Zoids - Chuuou Tairiku no Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0454)洛依德2：捷尼巴斯的反击",
+    "thumb": "nes/images/cart_front/Zoids 2 - Zenebas no Gyakushuu (Japan).jpg",
+    "rom": "nes/roms/Zoids 2 - Zenebas no Gyakushuu (Japan).nes"
+  },
+  {
+    "name": "(0455)洛依德默示录",
+    "thumb": "nes/images/cart_front/Zoids Mokushiroku (Japan).jpg",
+    "rom": "nes/roms/Zoids Mokushiroku (Japan).nes"
+  },
+  {
+    "name": "(0456)麻将",
+    "thumb": "nes/images/cart_front/Mahjong (Japan).jpg",
+    "rom": "nes/roms/Mahjong (Japan).nes"
+  },
+  {
+    "name": "(0457)麻将大战",
+    "thumb": "nes/images/cart_front/Mahjong Taisen (Japan).jpg",
+    "rom": "nes/roms/Mahjong Taisen (Japan).nes"
+  },
+  {
+    "name": "(0458)麻将俱乐部永田町：总裁战",
+    "thumb": "nes/images/cart_front/Mahjong Club Nagatachou - Sousaisen (Japan).jpg",
+    "rom": "nes/roms/Mahjong Club Nagatachou - Sousaisen (Japan).nes"
+  },
+  {
+    "name": "(0459)麻将战记",
+    "thumb": "nes/images/cart_front/Majaventure - Mahjong Senki (Japan).jpg",
+    "rom": "nes/roms/Majaventure - Mahjong Senki (Japan).nes"
+  },
+  {
+    "name": "(0460)麻雀大会",
+    "thumb": "nes/images/cart_front/Mahjong Taikai (Japan).jpg",
+    "rom": "nes/roms/Mahjong Taikai (Japan).nes"
+  },
+  {
+    "name": "(0461)马力欧高尔夫公开赛",
+    "thumb": "nes/images/cart_front/Mario Open Golf (Japan).jpg",
+    "rom": "nes/roms/Mario Open Golf (Japan).nes"
+  },
+  {
+    "name": "(0462)马力欧兄弟/水管马力欧",
+    "thumb": "nes/images/cart_front/Mario Bros. (World).jpg",
+    "rom": "nes/roms/Mario Bros. (World).nes"
+  },
+  {
+    "name": "(0463)马力欧医生",
+    "thumb": "nes/images/cart_front/Dr. Mario (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Dr. Mario (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0464)马券必胜学",
+    "thumb": "nes/images/cart_front/Baken Hisshou Gaku - Gate In (Japan).jpg",
+    "rom": "nes/roms/Baken Hisshou Gaku - Gate In (Japan).nes"
+  },
+  {
+    "name": "(0465)马戏团",
+    "thumb": "nes/images/cart_front/Circus Charlie (Japan).jpg",
+    "rom": "nes/roms/Circus Charlie (Japan).nes"
+  },
+  {
+    "name": "(0466)玛多拉之翼",
+    "thumb": "nes/images/cart_front/Madoola no Tsubasa (Japan).jpg",
+    "rom": "nes/roms/Madoola no Tsubasa (Japan).nes"
+  },
+  {
+    "name": "(0467)玛尔莎之女",
+    "thumb": "nes/images/cart_front/Marusa no Onna (Japan).jpg",
+    "rom": "nes/roms/Marusa no Onna (Japan).nes"
+  },
+  {
+    "name": "(0468)麦当劳大进击",
+    "thumb": "nes/images/cart_front/Donald Land (Japan).jpg",
+    "rom": "nes/roms/Donald Land (Japan).nes"
+  },
+  {
+    "name": "(0469)猫党忍者传/忍者猫",
+    "thumb": "nes/images/cart_front/Cat Ninden Teyandee (Japan).jpg",
+    "rom": "nes/roms/Cat Ninden Teyandee (Japan).nes"
+  },
+  {
+    "name": "(0470)猫咪小镇",
+    "thumb": "nes/images/cart_front/Onyanko Town (Japan).jpg",
+    "rom": "nes/roms/Onyanko Town (Japan).nes"
+  },
+  {
+    "name": "(0471)猫捉老鼠",
+    "thumb": "nes/images/cart_front/Mappy (Japan).jpg",
+    "rom": "nes/roms/Mappy (Japan).nes"
+  },
+  {
+    "name": "(0472)猫捉老鼠2",
+    "thumb": "nes/images/cart_front/Mappy-Land (Japan).jpg",
+    "rom": "nes/roms/Mappy-Land (Japan).nes"
+  },
+  {
+    "name": "(0473)冒险少女娜汀亚/海底两万里",
+    "thumb": "nes/images/cart_front/Fushigi no Umi no Nadia (Japan).jpg",
+    "rom": "nes/roms/Fushigi no Umi no Nadia (Japan).nes"
+  },
+  {
+    "name": "(0474)帽子方块",
+    "thumb": "nes/images/cart_front/Hatris (Japan).jpg",
+    "rom": "nes/roms/Hatris (Japan).nes"
+  },
+  {
+    "name": "(0475)美国大兵",
+    "thumb": "nes/images/cart_front/Dough Boy (Japan).jpg",
+    "rom": "nes/roms/Dough Boy (Japan).nes"
+  },
+  {
+    "name": "(0476)美国之梦",
+    "thumb": "nes/images/cart_front/American Dream (Japan).jpg",
+    "rom": "nes/roms/American Dream (Japan).nes"
+  },
+  {
+    "name": "(0477)美国总统大选",
+    "thumb": "nes/images/cart_front/America Daitouryou Senkyo (Japan).jpg",
+    "rom": "nes/roms/America Daitouryou Senkyo (Japan).nes"
+  },
+  {
+    "name": "(0478)美鲁拜尔之炎",
+    "thumb": "nes/images/cart_front/Moulin Rouge Senki - Melville no Honoo (Japan).jpg",
+    "rom": "nes/roms/Moulin Rouge Senki - Melville no Honoo (Japan).nes"
+  },
+  {
+    "name": "(0479)美式橄榄球",
+    "thumb": "nes/images/cart_front/American Football - Touchdown Fever (Japan).jpg",
+    "rom": "nes/roms/American Football - Touchdown Fever (Japan).nes"
+  },
+  {
+    "name": "(0480)美式橄榄球四分位",
+    "thumb": "nes/images/cart_front/Quarter Back Scramble (Japan).jpg",
+    "rom": "nes/roms/Quarter Back Scramble (Japan).nes"
+  },
+  {
+    "name": "(0481)美式曲棍球",
+    "thumb": "nes/images/cart_front/USA Ice Hockey in FC (Japan).jpg",
+    "rom": "nes/roms/USA Ice Hockey in FC (Japan).nes"
+  },
+  {
+    "name": "(0482)美味之旅：究极菜单三本胜负",
+    "thumb": "nes/images/cart_front/Oishinbo - Kyuukyoku no Menu Sanbon Shoubu (Japan).jpg",
+    "rom": "nes/roms/Oishinbo - Kyuukyoku no Menu Sanbon Shoubu (Japan).nes"
+  },
+  {
+    "name": "(0483)魅影智慧",
+    "thumb": "nes/images/cart_front/Shadow Brain (Japan).jpg",
+    "rom": "nes/roms/Shadow Brain (Japan).nes"
+  },
+  {
+    "name": "(0484)门门冒险",
+    "thumb": "nes/images/cart_front/Door Door (Japan).jpg",
+    "rom": "nes/roms/Door Door (Japan).nes"
+  },
+  {
+    "name": "(0485)梦幻岛物语",
+    "thumb": "nes/images/cart_front/Ripple Island (Japan).jpg",
+    "rom": "nes/roms/Ripple Island (Japan).nes"
+  },
+  {
+    "name": "(0486)梦幻仙境",
+    "thumb": "nes/images/cart_front/Hydlide Special (Japan).jpg",
+    "rom": "nes/roms/Hydlide Special (Japan).nes"
+  },
+  {
+    "name": "(0487)梦幻仙境3：来自黑暗的访问者",
+    "thumb": "nes/images/cart_front/Hydlide 3 - Yami kara no Houmonsha (Japan).jpg",
+    "rom": "nes/roms/Hydlide 3 - Yami kara no Houmonsha (Japan).nes"
+  },
+  {
+    "name": "(0488)梦幻战机",
+    "thumb": "nes/images/cart_front/ImageFight (Japan).jpg",
+    "rom": "nes/roms/ImageFight (Japan).nes"
+  },
+  {
+    "name": "(0489)梦幻战士",
+    "thumb": "nes/images/cart_front/Mugen Senshi Valis (Japan).jpg",
+    "rom": "nes/roms/Mugen Senshi Valis (Japan).nes"
+  },
+  {
+    "name": "(0490)梦境之王",
+    "thumb": "nes/images/cart_front/Namco Prism Zone - Dream Master (Japan).jpg",
+    "rom": "nes/roms/Namco Prism Zone - Dream Master (Japan).nes"
+  },
+  {
+    "name": "(0491)梦之勇士/睡衣英雄",
+    "thumb": "nes/images/cart_front/Pajama Hero - Nemo (Japan).jpg",
+    "rom": "nes/roms/Pajama Hero - Nemo (Japan).nes"
+  },
+  {
+    "name": "(0492)弥次喜多珍道中",
+    "thumb": "nes/images/cart_front/Gozonji - Yaji Kita Chin Douchuu (Japan).jpg",
+    "rom": "nes/roms/Gozonji - Yaji Kita Chin Douchuu (Japan).nes"
+  },
+  {
+    "name": "(0493)迷宫岛",
+    "thumb": "nes/images/cart_front/Meikyuu-jima (Japan).jpg",
+    "rom": "nes/roms/Meikyuu-jima (Japan).nes"
+  },
+  {
+    "name": "(0494)迷宫塔",
+    "thumb": "nes/images/cart_front/Druaga no Tou (Japan).jpg",
+    "rom": "nes/roms/Druaga no Tou (Japan).nes"
+  },
+  {
+    "name": "(0495)迷宫小子",
+    "thumb": "nes/images/cart_front/Dungeon Kid (Japan).jpg",
+    "rom": "nes/roms/Dungeon Kid (Japan).nes"
+  },
+  {
+    "name": "(0496)迷宫组曲 米龙的大冒险",
+    "thumb": "nes/images/cart_front/Meikyuu Kumikyoku - Milon no Daibouken (Japan).jpg",
+    "rom": "nes/roms/Meikyuu Kumikyoku - Milon no Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0497)迷糊蛋",
+    "thumb": "nes/images/cart_front/Hebereke (Japan).jpg",
+    "rom": "nes/roms/Hebereke (Japan).nes"
+  },
+  {
+    "name": "(0498)迷你高尔夫",
+    "thumb": "nes/images/cart_front/Mini-Putt (Japan).jpg",
+    "rom": "nes/roms/Mini-Putt (Japan).nes"
+  },
+  {
+    "name": "(0499)米老鼠 不可思议之国的大冒险",
+    "thumb": "nes/images/cart_front/Mickey Mouse - Fushigi no Kuni no Daibouken (Japan) (En).jpg",
+    "rom": "nes/roms/Mickey Mouse - Fushigi no Kuni no Daibouken (Japan) (En).nes"
+  },
+  {
+    "name": "(0500)米老鼠3",
+    "thumb": "nes/images/cart_front/Mickey Mouse III - Yume Fuusen (Japan).jpg",
+    "rom": "nes/roms/Mickey Mouse III - Yume Fuusen (Japan).nes"
+  },
+  {
+    "name": "(0501)密西西比杀人事件",
+    "thumb": "nes/images/cart_front/Mississippi Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Mississippi Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0502)名侦探福尔摩斯：来自M的挑战书",
+    "thumb": "nes/images/cart_front/Meitantei Holmes - M kara no Chousenjou (Japan).jpg",
+    "rom": "nes/roms/Meitantei Holmes - M kara no Chousenjou (Japan).nes"
+  },
+  {
+    "name": "(0503)名侦探福尔摩斯：雾之伦敦杀人事件",
+    "thumb": "nes/images/cart_front/Meitantei Holmes - Kiri no London Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Meitantei Holmes - Kiri no London Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0504)名侦探秋刀鱼",
+    "thumb": "nes/images/cart_front/Sanma no Meitantei (Japan).jpg",
+    "rom": "nes/roms/Sanma no Meitantei (Japan).nes"
+  },
+  {
+    "name": "(0505)明星棒球87年度版",
+    "thumb": "nes/images/cart_front/Pro Yakyuu - Family Stadium '87 (Japan).jpg",
+    "rom": "nes/roms/Pro Yakyuu - Family Stadium '87 (Japan).nes"
+  },
+  {
+    "name": "(0506)明星棒球赛：目标三冠王",
+    "thumb": "nes/images/cart_front/Baseball Star - Mezase Sankanou!! (Japan).jpg",
+    "rom": "nes/roms/Baseball Star - Mezase Sankanou!! (Japan).nes"
+  },
+  {
+    "name": "(0507)明星街道/明星之路",
+    "thumb": "nes/images/cart_front/Hana no Star Kaidou (Japan).jpg",
+    "rom": "nes/roms/Hana no Star Kaidou (Japan).nes"
+  },
+  {
+    "name": "(0508)明星职棒88年度版",
+    "thumb": "nes/images/cart_front/Pro Yakyuu - Family Stadium '88 (Japan).jpg",
+    "rom": "nes/roms/Pro Yakyuu - Family Stadium '88 (Japan).nes"
+  },
+  {
+    "name": "(0509)明星职棒89开幕版",
+    "thumb": "nes/images/cart_front/Famista '89 - Kaimaku Ban!! (Japan).jpg",
+    "rom": "nes/roms/Famista '89 - Kaimaku Ban!! (Japan).nes"
+  },
+  {
+    "name": "(0510)明星职棒90年度版",
+    "thumb": "nes/images/cart_front/Famista '90 (Japan).jpg",
+    "rom": "nes/roms/Famista '90 (Japan).nes"
+  },
+  {
+    "name": "(0511)明星职棒91年度版",
+    "thumb": "nes/images/cart_front/Famista '91 (Japan).jpg",
+    "rom": "nes/roms/Famista '91 (Japan).nes"
+  },
+  {
+    "name": "(0512)明星职棒92年度版",
+    "thumb": "nes/images/cart_front/Famista '92 (Japan).jpg",
+    "rom": "nes/roms/Famista '92 (Japan).nes"
+  },
+  {
+    "name": "(0513)明星职棒93年度版",
+    "thumb": "nes/images/cart_front/Famista '93 (Japan).jpg",
+    "rom": "nes/roms/Famista '93 (Japan).nes"
+  },
+  {
+    "name": "(0514)明星职棒94年度版",
+    "thumb": "nes/images/cart_front/Famista '94 (Japan).jpg",
+    "rom": "nes/roms/Famista '94 (Japan).nes"
+  },
+  {
+    "name": "(0515)明治维新",
+    "thumb": "nes/images/cart_front/Meiji Ishin (Japan).jpg",
+    "rom": "nes/roms/Meiji Ishin (Japan).nes"
+  },
+  {
+    "name": "(0516)摩艾君",
+    "thumb": "nes/images/cart_front/Moai-kun (Japan).jpg",
+    "rom": "nes/roms/Moai-kun (Japan).nes"
+  },
+  {
+    "name": "(0517)摩登原始人",
+    "thumb": "nes/images/cart_front/Flintstones, The - The Rescue of Dino & Hoppy (Japan).jpg",
+    "rom": "nes/roms/Flintstones, The - The Rescue of Dino & Hoppy (Japan).nes"
+  },
+  {
+    "name": "(0518)摩托车越野赛",
+    "thumb": "nes/images/cart_front/Motocross Champion (Japan).jpg",
+    "rom": "nes/roms/Motocross Champion (Japan).nes"
+  },
+  {
+    "name": "(0519)魔城传说2：大魔司教嘉里乌斯",
+    "thumb": "nes/images/cart_front/Majou Densetsu II - Daimashikyou Galious (Japan).jpg",
+    "rom": "nes/roms/Majou Densetsu II - Daimashikyou Galious (Japan).nes"
+  },
+  {
+    "name": "(0520)魔城奇兵：三次元迷宫的狂兽",
+    "thumb": "nes/images/cart_front/Solstice - Sanjigen Meikyuu no Kyoujuu (Japan).jpg",
+    "rom": "nes/roms/Solstice - Sanjigen Meikyuu no Kyoujuu (Japan).nes"
+  },
+  {
+    "name": "(0521)魔导师阴谋/超魔兽大战",
+    "thumb": "nes/images/cart_front/Little Magic (Japan).jpg",
+    "rom": "nes/roms/Little Magic (Japan).nes"
+  },
+  {
+    "name": "(0522)魔法公主",
+    "thumb": "nes/images/cart_front/Mahou no Princess Minky Momo - Remember Dream (Japan).jpg",
+    "rom": "nes/roms/Mahou no Princess Minky Momo - Remember Dream (Japan).nes"
+  },
+  {
+    "name": "(0523)魔法门I：心灵圣地之谜",
+    "thumb": "nes/images/cart_front/Might and Magic - Book One - Secret of the Inner Sanctum (Japan).jpg",
+    "rom": "nes/roms/Might and Magic - Book One - Secret of the Inner Sanctum (Japan).nes"
+  },
+  {
+    "name": "(0524)魔法气泡",
+    "thumb": "nes/images/cart_front/Puyo Puyo (Japan).jpg",
+    "rom": "nes/roms/Puyo Puyo (Japan).nes"
+  },
+  {
+    "name": "(0525)魔法世界",
+    "thumb": "nes/images/cart_front/Cocoron (Japan).jpg",
+    "rom": "nes/roms/Cocoron (Japan).nes"
+  },
+  {
+    "name": "(0526)魔法台风",
+    "thumb": "nes/images/cart_front/Magical Taruruuto-kun - Fantastic World!! (Japan).jpg",
+    "rom": "nes/roms/Magical Taruruuto-kun - Fantastic World!! (Japan).nes"
+  },
+  {
+    "name": "(0527)魔法台风2",
+    "thumb": "nes/images/cart_front/Magical Taruruuto-kun 2 - Mahou Daibouken (Japan).jpg",
+    "rom": "nes/roms/Magical Taruruuto-kun 2 - Mahou Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0528)魔鬼克星",
+    "thumb": "nes/images/cart_front/Ghostbusters (Japan).jpg",
+    "rom": "nes/roms/Ghostbusters (Japan).nes"
+  },
+  {
+    "name": "(0529)魔鬼终结者2",
+    "thumb": "nes/images/cart_front/Terminator 2 (Japan).jpg",
+    "rom": "nes/roms/Terminator 2 (Japan).nes"
+  },
+  {
+    "name": "(0530)魔界村",
+    "thumb": "nes/images/cart_front/Makaimura (Japan).jpg",
+    "rom": "nes/roms/Makaimura (Japan).nes"
+  },
+  {
+    "name": "(0531)魔界岛：七个岛大冒险",
+    "thumb": "nes/images/cart_front/Higemaru - Makai-jima - Nanatsu no Shima Daibouken (Japan).jpg",
+    "rom": "nes/roms/Higemaru - Makai-jima - Nanatsu no Shima Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0532)魔界佣兵",
+    "thumb": "nes/images/cart_front/Silva Saga (Japan).jpg",
+    "rom": "nes/roms/Silva Saga (Japan).nes"
+  },
+  {
+    "name": "(0533)魔境铁人",
+    "thumb": "nes/images/cart_front/Batsu & Terry - Makyou no Tetsujin Race (Japan).jpg",
+    "rom": "nes/roms/Batsu & Terry - Makyou no Tetsujin Race (Japan).nes"
+  },
+  {
+    "name": "(0534)魔力大马：深渊的大妖",
+    "thumb": "nes/images/cart_front/Ushio to Tora - Shinen no Taiyou (Japan).jpg",
+    "rom": "nes/roms/Ushio to Tora - Shinen no Taiyou (Japan).nes"
+  },
+  {
+    "name": "(0535)魔神英雄传",
+    "thumb": "nes/images/cart_front/Mashin Eiyuuden Wataru Gaiden (Japan).jpg",
+    "rom": "nes/roms/Mashin Eiyuuden Wataru Gaiden (Japan).nes"
+  },
+  {
+    "name": "(0536)魔天童子",
+    "thumb": "nes/images/cart_front/Matendouji (Japan).jpg",
+    "rom": "nes/roms/Matendouji (Japan).nes"
+  },
+  {
+    "name": "(0537)魔王迷宫",
+    "thumb": "nes/images/cart_front/Labyrinth (Japan).jpg",
+    "rom": "nes/roms/Labyrinth (Japan).nes"
+  },
+  {
+    "name": "(0538)魔钟",
+    "thumb": "nes/images/cart_front/Mashou (Japan).jpg",
+    "rom": "nes/roms/Mashou (Japan).nes"
+  },
+  {
+    "name": "(0539)魔烛",
+    "thumb": "nes/images/cart_front/Magic Candle, The (Japan).jpg",
+    "rom": "nes/roms/Magic Candle, The (Japan).nes"
+  },
+  {
+    "name": "(0540)木匠兄弟",
+    "thumb": "nes/images/cart_front/Don Doko Don (Japan).jpg",
+    "rom": "nes/roms/Don Doko Don (Japan).nes"
+  },
+  {
+    "name": "(0541)木匠兄弟2",
+    "thumb": "nes/images/cart_front/Don Doko Don 2 (Japan).jpg",
+    "rom": "nes/roms/Don Doko Don 2 (Japan).nes"
+  },
+  {
+    "name": "(0542)木偶奇遇记",
+    "thumb": "nes/images/cart_front/Woody Poko (Japan).jpg",
+    "rom": "nes/roms/Woody Poko (Japan).nes"
+  },
+  {
+    "name": "(0543)拿破仑",
+    "thumb": "nes/images/cart_front/Empereur, L' (Japan).jpg",
+    "rom": "nes/roms/Empereur, L' (Japan).nes"
+  },
+  {
+    "name": "(0544)拿破仑战记",
+    "thumb": "nes/images/cart_front/Napoleon Senki (Japan).jpg",
+    "rom": "nes/roms/Napoleon Senki (Japan).nes"
+  },
+  {
+    "name": "(0545)男孩与泡泡怪",
+    "thumb": "nes/images/cart_front/Fushigi na Blobby - Blobania no Kiki (Japan).jpg",
+    "rom": "nes/roms/Fushigi na Blobby - Blobania no Kiki (Japan).nes"
+  },
+  {
+    "name": "(0546)南北战争",
+    "thumb": "nes/images/cart_front/North & South - Wakuwaku Nanboku Sensou (Japan).jpg",
+    "rom": "nes/roms/North & South - Wakuwaku Nanboku Sensou (Japan).nes"
+  },
+  {
+    "name": "(0547)南极大冒险",
+    "thumb": "nes/images/cart_front/Kekkyoku Nankyoku Daibouken (Japan).jpg",
+    "rom": "nes/roms/Kekkyoku Nankyoku Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0548)南梦宫高尔夫",
+    "thumb": "nes/images/cart_front/Namco Classic (Japan).jpg",
+    "rom": "nes/roms/Namco Classic (Japan).nes"
+  },
+  {
+    "name": "(0549)南梦宫高尔夫2",
+    "thumb": "nes/images/cart_front/Namco Classic II (Japan).jpg",
+    "rom": "nes/roms/Namco Classic II (Japan).nes"
+  },
+  {
+    "name": "(0550)南梦宫麻将3：麻将天国",
+    "thumb": "nes/images/cart_front/Namcot Mahjong III - Mahjong Tengoku (Japan).jpg",
+    "rom": "nes/roms/Namcot Mahjong III - Mahjong Tengoku (Japan).nes"
+  },
+  {
+    "name": "(0551)南梦宫赛车",
+    "thumb": "nes/images/cart_front/Family Circuit (Japan).jpg",
+    "rom": "nes/roms/Family Circuit (Japan).nes"
+  },
+  {
+    "name": "(0552)南梦宫赛车91",
+    "thumb": "nes/images/cart_front/Family Circuit '91 (Japan) (En).jpg",
+    "rom": "nes/roms/Family Circuit '91 (Japan) (En).nes"
+  },
+  {
+    "name": "(0553)能源战士",
+    "thumb": "nes/images/cart_front/Power Blazer (Japan).jpg",
+    "rom": "nes/roms/Power Blazer (Japan).nes"
+  },
+  {
+    "name": "(0554)鸟的故事",
+    "thumb": "nes/images/cart_front/Bird Week (Japan).jpg",
+    "rom": "nes/roms/Bird Week (Japan).nes"
+  },
+  {
+    "name": "(0555)鸟帕王子",
+    "thumb": "nes/images/cart_front/Bio Miracle Bokutte Upa (Japan).jpg",
+    "rom": "nes/roms/Bio Miracle Bokutte Upa (Japan).nes"
+  },
+  {
+    "name": "(0556)鸟人战队：Jetman",
+    "thumb": "nes/images/cart_front/Choujin Sentai - Jetman (Japan).jpg",
+    "rom": "nes/roms/Choujin Sentai - Jetman (Japan).nes"
+  },
+  {
+    "name": "(0557)牛奶与花生/爱的小屋",
+    "thumb": "nes/images/cart_front/Nuts & Milk (Japan).jpg",
+    "rom": "nes/roms/Nuts & Milk (Japan).nes"
+  },
+  {
+    "name": "(0558)纽约小子",
+    "thumb": "nes/images/cart_front/New York Nyankies (Japan).jpg",
+    "rom": "nes/roms/New York Nyankies (Japan).nes"
+  },
+  {
+    "name": "(0559)农夫忍者/一揆/忍者大挑战",
+    "thumb": "nes/images/cart_front/Ikki (Japan).jpg",
+    "rom": "nes/roms/Ikki (Japan).nes"
+  },
+  {
+    "name": "(0560)怒",
+    "thumb": "nes/images/cart_front/Ikari (Japan).jpg",
+    "rom": "nes/roms/Ikari (Japan).nes"
+  },
+  {
+    "name": "(0561)怒2：怒号层圈",
+    "thumb": "nes/images/cart_front/Ikari II - Dogosoken (Japan).jpg",
+    "rom": "nes/roms/Ikari II - Dogosoken (Japan).nes"
+  },
+  {
+    "name": "(0562)怒3",
+    "thumb": "nes/images/cart_front/Ikari III (Japan).jpg",
+    "rom": "nes/roms/Ikari III (Japan).nes"
+  },
+  {
+    "name": "(0563)女超人蕾拉",
+    "thumb": "nes/images/cart_front/Layla (Japan).jpg",
+    "rom": "nes/roms/Layla (Japan).nes"
+  },
+  {
+    "name": "(0564)女武士大冒险 时之钥传说",
+    "thumb": "nes/images/cart_front/Valkyrie no Bouken - Toki no Kagi Densetsu (Japan).jpg",
+    "rom": "nes/roms/Valkyrie no Bouken - Toki no Kagi Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0565)欧洲战记",
+    "thumb": "nes/images/cart_front/Royal Blood (Japan).jpg",
+    "rom": "nes/roms/Royal Blood (Japan).nes"
+  },
+  {
+    "name": "(0566)偶像八犬传",
+    "thumb": "nes/images/cart_front/Idol Hakkenden (Japan).jpg",
+    "rom": "nes/roms/Idol Hakkenden (Japan).nes"
+  },
+  {
+    "name": "(0567)偶像大冒险",
+    "thumb": "nes/images/cart_front/Lasalle Ishii no Child's Quest (Japan).jpg",
+    "rom": "nes/roms/Lasalle Ishii no Child's Quest (Japan).nes"
+  },
+  {
+    "name": "(0568)帕青夫君2",
+    "thumb": "nes/images/cart_front/Pachio-kun 2 (Japan).jpg",
+    "rom": "nes/roms/Pachio-kun 2 (Japan).nes"
+  },
+  {
+    "name": "(0569)帕青夫君3",
+    "thumb": "nes/images/cart_front/Pachio-kun 3 (Japan).jpg",
+    "rom": "nes/roms/Pachio-kun 3 (Japan).nes"
+  },
+  {
+    "name": "(0570)帕青夫君4",
+    "thumb": "nes/images/cart_front/Pachio-kun 4 (Japan).jpg",
+    "rom": "nes/roms/Pachio-kun 4 (Japan).nes"
+  },
+  {
+    "name": "(0571)帕青夫君5",
+    "thumb": "nes/images/cart_front/Pachio-kun 5 (Japan).jpg",
+    "rom": "nes/roms/Pachio-kun 5 (Japan).nes"
+  },
+  {
+    "name": "(0572)帕青哥君",
+    "thumb": "nes/images/cart_front/Mezase Pachi Pro - Pachio-kun (Japan).jpg",
+    "rom": "nes/roms/Mezase Pachi Pro - Pachio-kun (Japan).nes"
+  },
+  {
+    "name": "(0573)帕青哥冒险2",
+    "thumb": "nes/images/cart_front/Pachi-Slot Adventure 2 - Sorotta-kun no Pachi-Slot Tanteidan (Japan).jpg",
+    "rom": "nes/roms/Pachi-Slot Adventure 2 - Sorotta-kun no Pachi-Slot Tanteidan (Japan).nes"
+  },
+  {
+    "name": "(0574)帕青哥冒险3",
+    "thumb": "nes/images/cart_front/Pachi-Slot Adventure 3 - Bitaoshii 7 Kenzan! (Japan).jpg",
+    "rom": "nes/roms/Pachi-Slot Adventure 3 - Bitaoshii 7 Kenzan! (Japan).nes"
+  },
+  {
+    "name": "(0575)帕青嫂",
+    "thumb": "nes/images/cart_front/Puzslot (Japan).jpg",
+    "rom": "nes/roms/Puzslot (Japan).nes"
+  },
+  {
+    "name": "(0576)泡泡龙2",
+    "thumb": "nes/images/cart_front/Bubble Bobble 2 (Japan).jpg",
+    "rom": "nes/roms/Bubble Bobble 2 (Japan).nes"
+  },
+  {
+    "name": "(0577)培基语音",
+    "thumb": "nes/images/cart_front/Family BASIC (Japan) (v2.1).jpg",
+    "rom": "nes/roms/Family BASIC (Japan) (v2.1).nes"
+  },
+  {
+    "name": "(0578)培基语音第三版",
+    "thumb": "nes/images/cart_front/Family BASIC V3 (Japan).jpg",
+    "rom": "nes/roms/Family BASIC V3 (Japan).nes"
+  },
+  {
+    "name": "(0579)碰碰车",
+    "thumb": "nes/images/cart_front/City Connection (Japan).jpg",
+    "rom": "nes/roms/City Connection (Japan).nes"
+  },
+  {
+    "name": "(0580)批萨大战",
+    "thumb": "nes/images/cart_front/Pizza Pop! (Japan).jpg",
+    "rom": "nes/roms/Pizza Pop! (Japan).nes"
+  },
+  {
+    "name": "(0581)霹雳火",
+    "thumb": "nes/images/cart_front/CrossFire (Japan).jpg",
+    "rom": "nes/roms/CrossFire (Japan).nes"
+  },
+  {
+    "name": "(0582)霹雳机车",
+    "thumb": "nes/images/cart_front/Seicross (Japan).jpg",
+    "rom": "nes/roms/Seicross (Japan).nes"
+  },
+  {
+    "name": "(0583)霹雳娇娃",
+    "thumb": "nes/images/cart_front/Outlanders (Japan).jpg",
+    "rom": "nes/roms/Outlanders (Japan).nes"
+  },
+  {
+    "name": "(0584)霹雳游侠",
+    "thumb": "nes/images/cart_front/Knight Rider (Japan).jpg",
+    "rom": "nes/roms/Knight Rider (Japan).nes"
+  },
+  {
+    "name": "(0585)平成天才：笨蛋波恩",
+    "thumb": "nes/images/cart_front/Heisei Tensai Bakabon (Japan).jpg",
+    "rom": "nes/roms/Heisei Tensai Bakabon (Japan).nes"
+  },
+  {
+    "name": "(0586)平行世界",
+    "thumb": "nes/images/cart_front/Parallel World (Japan).jpg",
+    "rom": "nes/roms/Parallel World (Japan).nes"
+  },
+  {
+    "name": "(0587)菩故须苛战争/王者之剑",
+    "thumb": "nes/images/cart_front/Bokosuka Wars (Japan).jpg",
+    "rom": "nes/roms/Bokosuka Wars (Japan).nes"
+  },
+  {
+    "name": "(0588)七宝奇谋",
+    "thumb": "nes/images/cart_front/Goonies (Japan).jpg",
+    "rom": "nes/roms/Goonies (Japan).nes"
+  },
+  {
+    "name": "(0589)七宝奇谋2 弗雷泰利最后的挑战",
+    "thumb": "nes/images/cart_front/Goonies 2 - Fratelli Saigo no Chousen (Japan).jpg",
+    "rom": "nes/roms/Goonies 2 - Fratelli Saigo no Chousen (Japan).nes"
+  },
+  {
+    "name": "(0590)七龙珠 大魔王复活",
+    "thumb": "nes/images/cart_front/Dragon Ball - Daimaou Fukkatsu (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball - Daimaou Fukkatsu (Japan).nes"
+  },
+  {
+    "name": "(0591)七龙珠 神龙之谜",
+    "thumb": "nes/images/cart_front/Dragon Ball - Shen Long no Nazo (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball - Shen Long no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0592)七龙珠3 悟空传",
+    "thumb": "nes/images/cart_front/Dragon Ball 3 - Gokuu Den (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball 3 - Gokuu Den (Japan).nes"
+  },
+  {
+    "name": "(0593)七龙珠Z 强袭！赛亚人",
+    "thumb": "nes/images/cart_front/Dragon Ball Z - Kyoushuu! Saiya Jin (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball Z - Kyoushuu! Saiya Jin (Japan).nes"
+  },
+  {
+    "name": "(0594)七龙珠Z外传 赛亚人灭绝计划",
+    "thumb": "nes/images/cart_front/Dragon Ball Z Gaiden - Saiya Jin Zetsumetsu Keikaku (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball Z Gaiden - Saiya Jin Zetsumetsu Keikaku (Japan).nes"
+  },
+  {
+    "name": "(0595)七龙珠ZII 激神弗利萨！！",
+    "thumb": "nes/images/cart_front/Dragon Ball Z II - Gekishin Freeza!! (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball Z II - Gekishin Freeza!! (Japan).nes"
+  },
+  {
+    "name": "(0596)七龙珠ZIII 烈战人造人",
+    "thumb": "nes/images/cart_front/Dragon Ball Z III - Ressen Jinzou Ningen (Japan).jpg",
+    "rom": "nes/roms/Dragon Ball Z III - Ressen Jinzou Ningen (Japan).nes"
+  },
+  {
+    "name": "(0597)奇幻大冒险",
+    "thumb": "nes/images/cart_front/Castle Quest (Japan).jpg",
+    "rom": "nes/roms/Castle Quest (Japan).nes"
+  },
+  {
+    "name": "(0598)奇幻射击",
+    "thumb": "nes/images/cart_front/Fuzzical Fighter (Japan).jpg",
+    "rom": "nes/roms/Fuzzical Fighter (Japan).nes"
+  },
+  {
+    "name": "(0599)奇天烈大百科",
+    "thumb": "nes/images/cart_front/Kiteretsu Daihyakka (Japan).jpg",
+    "rom": "nes/roms/Kiteretsu Daihyakka (Japan).nes"
+  },
+  {
+    "name": "(0600)企鹅梦物语",
+    "thumb": "nes/images/cart_front/Yume Penguin Monogatari (Japan).jpg",
+    "rom": "nes/roms/Yume Penguin Monogatari (Japan).nes"
+  },
+  {
+    "name": "(0601)企鹅先生",
+    "thumb": "nes/images/cart_front/Binary Land (Japan).jpg",
+    "rom": "nes/roms/Binary Land (Japan).nes"
+  },
+  {
+    "name": "(0602)气球大战",
+    "thumb": "nes/images/cart_front/Balloon Fight (Japan) (En).jpg",
+    "rom": "nes/roms/Balloon Fight (Japan) (En).nes"
+  },
+  {
+    "name": "(0603)千代大相扑",
+    "thumb": "nes/images/cart_front/Chiyonofuji no Ooichou (Japan).jpg",
+    "rom": "nes/roms/Chiyonofuji no Ooichou (Japan).nes"
+  },
+  {
+    "name": "(0604)前线任务",
+    "thumb": "nes/images/cart_front/Front Line (Japan).jpg",
+    "rom": "nes/roms/Front Line (Japan).nes"
+  },
+  {
+    "name": "(0605)潜水艇大作战",
+    "thumb": "nes/images/cart_front/Sqoon (Japan).jpg",
+    "rom": "nes/roms/Sqoon (Japan).nes"
+  },
+  {
+    "name": "(0606)抢救人质",
+    "thumb": "nes/images/cart_front/Hostages - The Embassy Mission (Japan).jpg",
+    "rom": "nes/roms/Hostages - The Embassy Mission (Japan).nes"
+  },
+  {
+    "name": "(0607)敲冰块",
+    "thumb": "nes/images/cart_front/Ice Climber (Japan) (En).jpg",
+    "rom": "nes/roms/Ice Climber (Japan) (En).nes"
+  },
+  {
+    "name": "(0608)敲竹杠君",
+    "thumb": "nes/images/cart_front/Obocchama-kun (Japan).jpg",
+    "rom": "nes/roms/Obocchama-kun (Japan).nes"
+  },
+  {
+    "name": "(0609)青蛙大冒险",
+    "thumb": "nes/images/cart_front/Kero Kero Keroppi no Daibouken (Japan).jpg",
+    "rom": "nes/roms/Kero Kero Keroppi no Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0610)青蛙大冒险",
+    "thumb": "nes/images/cart_front/Kero Kero Keroppi no Daibouken 2 - Donuts Ike wa Oosawagi!! (Japan).jpg",
+    "rom": "nes/roms/Kero Kero Keroppi no Daibouken 2 - Donuts Ike wa Oosawagi!! (Japan).nes"
+  },
+  {
+    "name": "(0611)青蛙方块",
+    "thumb": "nes/images/cart_front/Keroppi to Keroriinu no Splash Bomb! (Japan).jpg",
+    "rom": "nes/roms/Keroppi to Keroriinu no Splash Bomb! (Japan).nes"
+  },
+  {
+    "name": "(0612)趣味问答",
+    "thumb": "nes/images/cart_front/Family Quiz - 4-nin wa Rival (Japan).jpg",
+    "rom": "nes/roms/Family Quiz - 4-nin wa Rival (Japan).nes"
+  },
+  {
+    "name": "(0613)全垒打王",
+    "thumb": "nes/images/cart_front/Pennant League!! - Home Run Nighter (Japan).jpg",
+    "rom": "nes/roms/Pennant League!! - Home Run Nighter (Japan).nes"
+  },
+  {
+    "name": "(0614)全垒打王90",
+    "thumb": "nes/images/cart_front/Pennant League, The - Home Run Nighter '90 (Japan).jpg",
+    "rom": "nes/roms/Pennant League, The - Home Run Nighter '90 (Japan).nes"
+  },
+  {
+    "name": "(0615)全美职业篮球",
+    "thumb": "nes/images/cart_front/Zenbei Pro Basket (Japan).jpg",
+    "rom": "nes/roms/Zenbei Pro Basket (Japan).nes"
+  },
+  {
+    "name": "(0616)拳王泰森的拳无虚发",
+    "thumb": "nes/images/cart_front/Mike Tyson's Punch-Out!! (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Mike Tyson's Punch-Out!! (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0617)雀棒",
+    "thumb": "nes/images/cart_front/Jongbou (Japan).jpg",
+    "rom": "nes/roms/Jongbou (Japan).nes"
+  },
+  {
+    "name": "(0618)雀豪",
+    "thumb": "nes/images/cart_front/Jangou (Japan).jpg",
+    "rom": "nes/roms/Jangou (Japan).nes"
+  },
+  {
+    "name": "(0619)燃烧棒球",
+    "thumb": "nes/images/cart_front/Moero!! Pro Yakyuu (Japan).jpg",
+    "rom": "nes/roms/Moero!! Pro Yakyuu (Japan).nes"
+  },
+  {
+    "name": "(0620)燃烧棒球88决定版",
+    "thumb": "nes/images/cart_front/Moero!! Pro Yakyuu '88 - Ketteiban (Japan).jpg",
+    "rom": "nes/roms/Moero!! Pro Yakyuu '88 - Ketteiban (Japan).nes"
+  },
+  {
+    "name": "(0621)燃烧棒球90感动篇",
+    "thumb": "nes/images/cart_front/Moe Pro! '90 - Kandou Hen (Japan).jpg",
+    "rom": "nes/roms/Moe Pro! '90 - Kandou Hen (Japan).nes"
+  },
+  {
+    "name": "(0622)燃烧棒球最强篇",
+    "thumb": "nes/images/cart_front/Moe Pro! - Saikyou Hen (Japan).jpg",
+    "rom": "nes/roms/Moe Pro! - Saikyou Hen (Japan).nes"
+  },
+  {
+    "name": "(0623)燃烧篮球",
+    "thumb": "nes/images/cart_front/Moero!! Junior Basket - Two on Two (Japan).jpg",
+    "rom": "nes/roms/Moero!! Junior Basket - Two on Two (Japan).nes"
+  },
+  {
+    "name": "(0624)燃烧柔道",
+    "thumb": "nes/images/cart_front/Moero!! Juudou Warriors (Japan).jpg",
+    "rom": "nes/roms/Moero!! Juudou Warriors (Japan).nes"
+  },
+  {
+    "name": "(0625)燃烧网球",
+    "thumb": "nes/images/cart_front/Moero!! Pro Tennis (Japan).jpg",
+    "rom": "nes/roms/Moero!! Pro Tennis (Japan).nes"
+  },
+  {
+    "name": "(0626)燃烧足球",
+    "thumb": "nes/images/cart_front/Moero!! Pro Soccer (Japan).jpg",
+    "rom": "nes/roms/Moero!! Pro Soccer (Japan).nes"
+  },
+  {
+    "name": "(0627)热门音乐",
+    "thumb": "nes/images/cart_front/Ikinari Musician (Japan).jpg",
+    "rom": "nes/roms/Ikinari Musician (Japan).nes"
+  },
+  {
+    "name": "(0628)热血高校躲避球部",
+    "thumb": "nes/images/cart_front/Nekketsu Koukou Dodgeball-bu (Japan).jpg",
+    "rom": "nes/roms/Nekketsu Koukou Dodgeball-bu (Japan).nes"
+  },
+  {
+    "name": "(0629)热血格斗传说",
+    "thumb": "nes/images/cart_front/Nekketsu Kakutou Densetsu (Japan).jpg",
+    "rom": "nes/roms/Nekketsu Kakutou Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0630)热血篮球",
+    "thumb": "nes/images/cart_front/Nekketsu! Street Basket - Ganbare Dunk Heroes (Japan).jpg",
+    "rom": "nes/roms/Nekketsu! Street Basket - Ganbare Dunk Heroes (Japan).nes"
+  },
+  {
+    "name": "(0631)热血曲棍球",
+    "thumb": "nes/images/cart_front/Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dairantou (Japan).jpg",
+    "rom": "nes/roms/Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dairantou (Japan).nes"
+  },
+  {
+    "name": "(0632)热血时代剧",
+    "thumb": "nes/images/cart_front/Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou! (Japan).jpg",
+    "rom": "nes/roms/Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou! (Japan).nes"
+  },
+  {
+    "name": "(0633)热血物语",
+    "thumb": "nes/images/cart_front/Downtown - Nekketsu Monogatari (Japan).jpg",
+    "rom": "nes/roms/Downtown - Nekketsu Monogatari (Japan).nes"
+  },
+  {
+    "name": "(0634)热血新纪录",
+    "thumb": "nes/images/cart_front/Bikkuri Nekketsu Shin Kiroku! - Harukanaru Kin Medal (Japan).jpg",
+    "rom": "nes/roms/Bikkuri Nekketsu Shin Kiroku! - Harukanaru Kin Medal (Japan).nes"
+  },
+  {
+    "name": "(0635)热血行进曲",
+    "thumb": "nes/images/cart_front/Downtown - Nekketsu Koushinkyoku - Soreyuke Daiundoukai (Japan).jpg",
+    "rom": "nes/roms/Downtown - Nekketsu Koushinkyoku - Soreyuke Daiundoukai (Japan).nes"
+  },
+  {
+    "name": "(0636)热血硬派",
+    "thumb": "nes/images/cart_front/Nekketsu Kouha Kunio-kun (Japan).jpg",
+    "rom": "nes/roms/Nekketsu Kouha Kunio-kun (Japan).nes"
+  },
+  {
+    "name": "(0637)热血足球",
+    "thumb": "nes/images/cart_front/Nekketsu Koukou Dodgeball-bu - Soccer Hen (Japan).jpg",
+    "rom": "nes/roms/Nekketsu Koukou Dodgeball-bu - Soccer Hen (Japan).nes"
+  },
+  {
+    "name": "(0638)热血足球2",
+    "thumb": "nes/images/cart_front/Kunio-kun no Nekketsu Soccer League (Japan).jpg",
+    "rom": "nes/roms/Kunio-kun no Nekketsu Soccer League (Japan).nes"
+  },
+  {
+    "name": "(0639)人间兵器",
+    "thumb": "nes/images/cart_front/Dead Fox (Japan).jpg",
+    "rom": "nes/roms/Dead Fox (Japan).nes"
+  },
+  {
+    "name": "(0640)人生游戏",
+    "thumb": "nes/images/cart_front/RPG Jinsei Game (Japan).jpg",
+    "rom": "nes/roms/RPG Jinsei Game (Japan).nes"
+  },
+  {
+    "name": "(0641)忍者茶茶丸",
+    "thumb": "nes/images/cart_front/Ninja Jajamaru-kun (Japan).jpg",
+    "rom": "nes/roms/Ninja Jajamaru-kun (Japan).nes"
+  },
+  {
+    "name": "(0642)忍者茶茶丸：银河大作战",
+    "thumb": "nes/images/cart_front/Ninja Jajamaru - Ginga Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Ninja Jajamaru - Ginga Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0643)忍者哈特利-忍者训练",
+    "thumb": "nes/images/cart_front/Ninja Hattori-kun - Ninja wa Syugyou de Gozaru no Maki (Japan).jpg",
+    "rom": "nes/roms/Ninja Hattori-kun - Ninja wa Syugyou de Gozaru no Maki (Japan).nes"
+  },
+  {
+    "name": "(0644)忍者剑豪传",
+    "thumb": "nes/images/cart_front/Karakuri Kengou Den Musashi Lord - Karakuribito Hashiru (Japan).jpg",
+    "rom": "nes/roms/Karakuri Kengou Den Musashi Lord - Karakuribito Hashiru (Japan).nes"
+  },
+  {
+    "name": "(0645)忍者警察",
+    "thumb": "nes/images/cart_front/Ninja Cop Saizou (Japan).jpg",
+    "rom": "nes/roms/Ninja Cop Saizou (Japan).nes"
+  },
+  {
+    "name": "(0646)忍者君 魔城的冒险",
+    "thumb": "nes/images/cart_front/Ninja-kun - Majou no Bouken (Japan).jpg",
+    "rom": "nes/roms/Ninja-kun - Majou no Bouken (Japan).nes"
+  },
+  {
+    "name": "(0647)忍者君：阿修罗之章",
+    "thumb": "nes/images/cart_front/Ninja-kun - Ashura no Shou (Japan).jpg",
+    "rom": "nes/roms/Ninja-kun - Ashura no Shou (Japan).nes"
+  },
+  {
+    "name": "(0648)忍者龙剑传",
+    "thumb": "nes/images/cart_front/Ninja Ryuuken Den (Japan).jpg",
+    "rom": "nes/roms/Ninja Ryuuken Den (Japan).nes"
+  },
+  {
+    "name": "(0649)忍者龙剑传II 暗黑的邪神剑",
+    "thumb": "nes/images/cart_front/Ninja Ryuuken Den II - Ankoku no Jashin Ken (Japan).jpg",
+    "rom": "nes/roms/Ninja Ryuuken Den II - Ankoku no Jashin Ken (Japan).nes"
+  },
+  {
+    "name": "(0650)忍者龙剑传III 黄泉的方船",
+    "thumb": "nes/images/cart_front/Ninja Ryuuken Den III - Yomi no Hakobune (Japan).jpg",
+    "rom": "nes/roms/Ninja Ryuuken Den III - Yomi no Hakobune (Japan).nes"
+  },
+  {
+    "name": "(0651)忍者龙牙",
+    "thumb": "nes/images/cart_front/Ninja Crusaders - Ryuuga (Japan).jpg",
+    "rom": "nes/roms/Ninja Crusaders - Ryuuga (Japan).nes"
+  },
+  {
+    "name": "(0652)忍者男孩",
+    "thumb": "nes/images/cart_front/Ninjara Hoi! (Japan).jpg",
+    "rom": "nes/roms/Ninjara Hoi! (Japan).nes"
+  },
+  {
+    "name": "(0653)忍者神龟 街机版",
+    "thumb": "nes/images/cart_front/Teenage Mutant Ninja Turtles (Japan).jpg",
+    "rom": "nes/roms/Teenage Mutant Ninja Turtles (Japan).nes"
+  },
+  {
+    "name": "(0654)忍者神龟 曼哈顿计划",
+    "thumb": "nes/images/cart_front/Teenage Mutant Ninja Turtles 2 - The Manhattan Project (Japan).jpg",
+    "rom": "nes/roms/Teenage Mutant Ninja Turtles 2 - The Manhattan Project (Japan).nes"
+  },
+  {
+    "name": "(0655)忍者蛙",
+    "thumb": "nes/images/cart_front/Battletoads (Japan).jpg",
+    "rom": "nes/roms/Battletoads (Japan).nes"
+  },
+  {
+    "name": "(0656)任天堂顶尖经营者",
+    "thumb": "nes/images/cart_front/Famicom Top Management (Japan).jpg",
+    "rom": "nes/roms/Famicom Top Management (Japan).nes"
+  },
+  {
+    "name": "(0657)任天堂名人战",
+    "thumb": "nes/images/cart_front/Famicom Meijin Sen (Japan).jpg",
+    "rom": "nes/roms/Famicom Meijin Sen (Japan).nes"
+  },
+  {
+    "name": "(0658)任天堂野球盘",
+    "thumb": "nes/images/cart_front/Famicom Yakyuu Ban (Japan).jpg",
+    "rom": "nes/roms/Famicom Yakyuu Ban (Japan).nes"
+  },
+  {
+    "name": "(0659)任天堂战争",
+    "thumb": "nes/images/cart_front/Famicom Wars (Japan).jpg",
+    "rom": "nes/roms/Famicom Wars (Japan).nes"
+  },
+  {
+    "name": "(0660)任天堂JUMP：最强的七人/英雄列传2",
+    "thumb": "nes/images/cart_front/Famicom Jump II - Saikyou no 7 Nin (Japan).jpg",
+    "rom": "nes/roms/Famicom Jump II - Saikyou no 7 Nin (Japan).nes"
+  },
+  {
+    "name": "(0661)日本第一名监督",
+    "thumb": "nes/images/cart_front/Nihonichi no Mei Kantoku (Japan).jpg",
+    "rom": "nes/roms/Nihonichi no Mei Kantoku (Japan).nes"
+  },
+  {
+    "name": "(0662)软垒大赛",
+    "thumb": "nes/images/cart_front/I Love Softball (Japan).jpg",
+    "rom": "nes/roms/I Love Softball (Japan).nes"
+  },
+  {
+    "name": "(0663)塞尔达传说ROM复刻版",
+    "thumb": "nes/images/cart_front/Zelda no Densetsu 1 - The Hyrule Fantasy (Japan).jpg",
+    "rom": "nes/roms/Zelda no Densetsu 1 - The Hyrule Fantasy (Japan).nes"
+  },
+  {
+    "name": "(0664)三国志",
+    "thumb": "nes/images/cart_front/Sangokushi (Japan).jpg",
+    "rom": "nes/roms/Sangokushi (Japan).nes"
+  },
+  {
+    "name": "(0665)三国志 中原之霸者",
+    "thumb": "nes/images/cart_front/Sangokushi - Chuugen no Hasha (Japan).jpg",
+    "rom": "nes/roms/Sangokushi - Chuugen no Hasha (Japan).nes"
+  },
+  {
+    "name": "(0666)三国志II",
+    "thumb": "nes/images/cart_front/Sangokushi II (Japan).jpg",
+    "rom": "nes/roms/Sangokushi II (Japan).nes"
+  },
+  {
+    "name": "(0667)三国志II 霸王的大陆",
+    "thumb": "nes/images/cart_front/Sangokushi II - Haou no Tairiku (Japan).jpg",
+    "rom": "nes/roms/Sangokushi II - Haou no Tairiku (Japan).nes"
+  },
+  {
+    "name": "(0668)三军大作战",
+    "thumb": "nes/images/cart_front/Conflict (Japan).jpg",
+    "rom": "nes/roms/Conflict (Japan).nes"
+  },
+  {
+    "name": "(0669)三目童子",
+    "thumb": "nes/images/cart_front/Mitsume ga Tooru (Japan).jpg",
+    "rom": "nes/roms/Mitsume ga Tooru (Japan).nes"
+  },
+  {
+    "name": "(0670)三只小猪/小猪大作战",
+    "thumb": "nes/images/cart_front/Pooyan (Japan).jpg",
+    "rom": "nes/roms/Pooyan (Japan).nes"
+  },
+  {
+    "name": "(0671)森田将棋",
+    "thumb": "nes/images/cart_front/Morita Shougi (Japan).jpg",
+    "rom": "nes/roms/Morita Shougi (Japan).nes"
+  },
+  {
+    "name": "(0672)杀虫大战：巨大昆虫的反击",
+    "thumb": "nes/images/cart_front/Millipede - Kyodai Konchuu no Gyakushuu (Japan).jpg",
+    "rom": "nes/roms/Millipede - Kyodai Konchuu no Gyakushuu (Japan).nes"
+  },
+  {
+    "name": "(0673)杀戮战场",
+    "thumb": "nes/images/cart_front/Field Combat (Japan).jpg",
+    "rom": "nes/roms/Field Combat (Japan).nes"
+  },
+  {
+    "name": "(0674)杀意的阶层",
+    "thumb": "nes/images/cart_front/Satsui no Kaisou - Soft House Renzoku Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Satsui no Kaisou - Soft House Renzoku Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0675)沙罗曼蛇",
+    "thumb": "nes/images/cart_front/Salamander (Japan).jpg",
+    "rom": "nes/roms/Salamander (Japan).nes"
+  },
+  {
+    "name": "(0676)沙漠之狐：战车战略",
+    "thumb": "nes/images/cart_front/Sensha Senryaku - Sabaku no Kitsune (Japan).jpg",
+    "rom": "nes/roms/Sensha Senryaku - Sabaku no Kitsune (Japan).nes"
+  },
+  {
+    "name": "(0677)沙那多",
+    "thumb": "nes/images/cart_front/Faxanadu (Japan).jpg",
+    "rom": "nes/roms/Faxanadu (Japan).nes"
+  },
+  {
+    "name": "(0678)莎莎机器人",
+    "thumb": "nes/images/cart_front/Astro Robo Sasa (Japan).jpg",
+    "rom": "nes/roms/Astro Robo Sasa (Japan).nes"
+  },
+  {
+    "name": "(0679)山村美纱悬疑系列：京都花之密室杀人事件",
+    "thumb": "nes/images/cart_front/Kyoto Hana no Misshitsu Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Kyoto Hana no Misshitsu Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0680)山村美纱悬疑系列：京都理财杀人事件",
+    "thumb": "nes/images/cart_front/Yamamura Misa Suspense Series - Kyoto Zai-Tech Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Yamamura Misa Suspense Series - Kyoto Zai-Tech Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0681)山村美纱悬疑系列：京都龙之寺杀人事件",
+    "thumb": "nes/images/cart_front/Kyoto Ryuu no Tera Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Kyoto Ryuu no Tera Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0682)闪电小组",
+    "thumb": "nes/images/cart_front/Rolling Thunder (Japan).jpg",
+    "rom": "nes/roms/Rolling Thunder (Japan).nes"
+  },
+  {
+    "name": "(0683)商场战争",
+    "thumb": "nes/images/cart_front/Business Wars (Japan).jpg",
+    "rom": "nes/roms/Business Wars (Japan).nes"
+  },
+  {
+    "name": "(0684)上海",
+    "thumb": "nes/images/cart_front/Shanghai (Japan) (En).jpg",
+    "rom": "nes/roms/Shanghai (Japan) (En).nes"
+  },
+  {
+    "name": "(0685)上海2",
+    "thumb": "nes/images/cart_front/Shanghai II (Japan).jpg",
+    "rom": "nes/roms/Shanghai II (Japan).nes"
+  },
+  {
+    "name": "(0686)少年梦冒险",
+    "thumb": "nes/images/cart_front/Erika to Satoru no Yume Bouken (Japan).jpg",
+    "rom": "nes/roms/Erika to Satoru no Yume Bouken (Japan).nes"
+  },
+  {
+    "name": "(0687)少年亚吉具：尼泊尔大冒险之卷",
+    "thumb": "nes/images/cart_front/Shounen Ashibe - Nepal Daibouken no Maki (Japan).jpg",
+    "rom": "nes/roms/Shounen Ashibe - Nepal Daibouken no Maki (Japan).nes"
+  },
+  {
+    "name": "(0688)射击方块",
+    "thumb": "nes/images/cart_front/Quarth (Japan).jpg",
+    "rom": "nes/roms/Quarth (Japan).nes"
+  },
+  {
+    "name": "(0689)深入地下城3：成为勇士的旅行",
+    "thumb": "nes/images/cart_front/Deep Dungeon III - Yuushi e no Tabi (Japan).jpg",
+    "rom": "nes/roms/Deep Dungeon III - Yuushi e no Tabi (Japan).nes"
+  },
+  {
+    "name": "(0690)深入地下城4：黑色妖术师",
+    "thumb": "nes/images/cart_front/Deep Dungeon IV - Kuro no Youjutsushi (Japan).jpg",
+    "rom": "nes/roms/Deep Dungeon IV - Kuro no Youjutsushi (Japan).nes"
+  },
+  {
+    "name": "(0691)神宫寺三郎侦探-横滨港连续杀人事件",
+    "thumb": "nes/images/cart_front/Tantei Jinguuji Saburou - Yokohamakou Renzoku Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Tantei Jinguuji Saburou - Yokohamakou Renzoku Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0692)神龙卷轴：复活的魔龙",
+    "thumb": "nes/images/cart_front/Dragon Scroll - Yomigaerishi Maryuu (Japan).jpg",
+    "rom": "nes/roms/Dragon Scroll - Yomigaerishi Maryuu (Japan).nes"
+  },
+  {
+    "name": "(0693)神奇方块",
+    "thumb": "nes/images/cart_front/Puzznic (Japan).jpg",
+    "rom": "nes/roms/Puzznic (Japan).nes"
+  },
+  {
+    "name": "(0694)神奇王子",
+    "thumb": "nes/images/cart_front/Magic John (Japan).jpg",
+    "rom": "nes/roms/Magic John (Japan).nes"
+  },
+  {
+    "name": "(0695)神圣战记",
+    "thumb": "nes/images/cart_front/Holy Diver (Japan).jpg",
+    "rom": "nes/roms/Holy Diver (Japan).nes"
+  },
+  {
+    "name": "(0696)神仙传",
+    "thumb": "nes/images/cart_front/Shinsenden (Japan).jpg",
+    "rom": "nes/roms/Shinsenden (Japan).nes"
+  },
+  {
+    "name": "(0697)神鹰一号",
+    "thumb": "nes/images/cart_front/Terra Cresta (Japan).jpg",
+    "rom": "nes/roms/Terra Cresta (Japan).nes"
+  },
+  {
+    "name": "(0698)生化战士DAN",
+    "thumb": "nes/images/cart_front/Bio Senshi Dan - Increaser Tono Tatakai (Japan).jpg",
+    "rom": "nes/roms/Bio Senshi Dan - Increaser Tono Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0699)圣斗士星矢：黄金传说",
+    "thumb": "nes/images/cart_front/Saint Seiya - Ougon Densetsu (Japan).jpg",
+    "rom": "nes/roms/Saint Seiya - Ougon Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0700)圣斗士星矢：黄金传说完结篇",
+    "thumb": "nes/images/cart_front/Saint Seiya - Ougon Densetsu Kanketsu Hen (Japan).jpg",
+    "rom": "nes/roms/Saint Seiya - Ougon Densetsu Kanketsu Hen (Japan).nes"
+  },
+  {
+    "name": "(0701)圣饥魔II 恶魔的逆袭",
+    "thumb": "nes/images/cart_front/Seikima II - Akuma no Gyakushuu! (Japan).jpg",
+    "rom": "nes/roms/Seikima II - Akuma no Gyakushuu! (Japan).nes"
+  },
+  {
+    "name": "(0702)圣铃传说",
+    "thumb": "nes/images/cart_front/Seirei Densetsu Lickle (Japan).jpg",
+    "rom": "nes/roms/Seirei Densetsu Lickle (Japan).nes"
+  },
+  {
+    "name": "(0703)胜马传说",
+    "thumb": "nes/images/cart_front/Kurogane Hiroshi no Yosou Daisuki! - Kachiuma Densetsu (Japan).jpg",
+    "rom": "nes/roms/Kurogane Hiroshi no Yosou Daisuki! - Kachiuma Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0704)十码大战",
+    "thumb": "nes/images/cart_front/10-Yard Fight (Japan).jpg",
+    "rom": "nes/roms/10-Yard Fight (Japan).nes"
+  },
+  {
+    "name": "(0705)十王剑之谜",
+    "thumb": "nes/images/cart_front/Pocket Zaurus - Juu Ouken no Nazo (Japan).jpg",
+    "rom": "nes/roms/Pocket Zaurus - Juu Ouken no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0706)时空地带",
+    "thumb": "nes/images/cart_front/Time Zone (Japan).jpg",
+    "rom": "nes/roms/Time Zone (Japan).nes"
+  },
+  {
+    "name": "(0707)时空旅人",
+    "thumb": "nes/images/cart_front/Toki no Tabibito - Time Stranger (Japan).jpg",
+    "rom": "nes/roms/Toki no Tabibito - Time Stranger (Japan).nes"
+  },
+  {
+    "name": "(0708)时空门",
+    "thumb": "nes/images/cart_front/Star Gate (Japan).jpg",
+    "rom": "nes/roms/Star Gate (Japan).nes"
+  },
+  {
+    "name": "(0709)时空线索：恶魔真的来临",
+    "thumb": "nes/images/cart_front/Deja Vu - A Nightmare Comes True!! (Japan).jpg",
+    "rom": "nes/roms/Deja Vu - A Nightmare Comes True!! (Japan).nes"
+  },
+  {
+    "name": "(0710)时空小子",
+    "thumb": "nes/images/cart_front/Booby Kids (Japan).jpg",
+    "rom": "nes/roms/Booby Kids (Japan).nes"
+  },
+  {
+    "name": "(0711)时空勇传",
+    "thumb": "nes/images/cart_front/Jikuu Yuuden - Debias (Japan).jpg",
+    "rom": "nes/roms/Jikuu Yuuden - Debias (Japan).nes"
+  },
+  {
+    "name": "(0712)时空勇士",
+    "thumb": "nes/images/cart_front/Times of Lore (Japan).jpg",
+    "rom": "nes/roms/Times of Lore (Japan).nes"
+  },
+  {
+    "name": "(0713)时空战士/太空哈利",
+    "thumb": "nes/images/cart_front/Space Harrier (Japan).jpg",
+    "rom": "nes/roms/Space Harrier (Japan).nes"
+  },
+  {
+    "name": "(0714)识字软体：面包超人的喜欢平假名",
+    "thumb": "nes/images/cart_front/Oeka Kids - Anpanman no Hiragana Daisuki (Japan).jpg",
+    "rom": "nes/roms/Oeka Kids - Anpanman no Hiragana Daisuki (Japan).nes"
+  },
+  {
+    "name": "(0715)史克威尔的汤姆·索亚",
+    "thumb": "nes/images/cart_front/Square no Tom Sawyer (Japan).jpg",
+    "rom": "nes/roms/Square no Tom Sawyer (Japan).nes"
+  },
+  {
+    "name": "(0716)史上最强问题王",
+    "thumb": "nes/images/cart_front/Gimmi a Break - Shijou Saikyou no Quiz Ou Ketteisen (Japan).jpg",
+    "rom": "nes/roms/Gimmi a Break - Shijou Saikyou no Quiz Ou Ketteisen (Japan).nes"
+  },
+  {
+    "name": "(0717)史上最强问题王2",
+    "thumb": "nes/images/cart_front/Gimmi a Break - Shijou Saikyou no Quiz Ou Ketteisen 2 (Japan).jpg",
+    "rom": "nes/roms/Gimmi a Break - Shijou Saikyou no Quiz Ou Ketteisen 2 (Japan).nes"
+  },
+  {
+    "name": "(0718)世界杯网球赛",
+    "thumb": "nes/images/cart_front/World Super Tennis (Japan).jpg",
+    "rom": "nes/roms/World Super Tennis (Japan).nes"
+  },
+  {
+    "name": "(0719)世界拳击",
+    "thumb": "nes/images/cart_front/Great Boxing - Rush Up (Japan).jpg",
+    "rom": "nes/roms/Great Boxing - Rush Up (Japan).nes"
+  },
+  {
+    "name": "(0720)世界拳击赛",
+    "thumb": "nes/images/cart_front/World Boxing (Japan).jpg",
+    "rom": "nes/roms/World Boxing (Japan).nes"
+  },
+  {
+    "name": "(0721)守护剑士",
+    "thumb": "nes/images/cart_front/Grand Master (Japan).jpg",
+    "rom": "nes/roms/Grand Master (Japan).nes"
+  },
+  {
+    "name": "(0722)兽王记",
+    "thumb": "nes/images/cart_front/Juuouki (Japan).jpg",
+    "rom": "nes/roms/Juuouki (Japan).nes"
+  },
+  {
+    "name": "(0723)数字恶魔物语 女神转生",
+    "thumb": "nes/images/cart_front/Digital Devil Story - Megami Tensei (Japan).jpg",
+    "rom": "nes/roms/Digital Devil Story - Megami Tensei (Japan).nes"
+  },
+  {
+    "name": "(0724)数字恶魔物语 女神转生II",
+    "thumb": "nes/images/cart_front/Digital Devil Story - Megami Tensei II (Japan).jpg",
+    "rom": "nes/roms/Digital Devil Story - Megami Tensei II (Japan).nes"
+  },
+  {
+    "name": "(0725)双截龙",
+    "thumb": "nes/images/cart_front/Double Dragon (Japan).jpg",
+    "rom": "nes/roms/Double Dragon (Japan).nes"
+  },
+  {
+    "name": "(0726)双截龙II 复仇",
+    "thumb": "nes/images/cart_front/Double Dragon II - The Revenge (Japan).jpg",
+    "rom": "nes/roms/Double Dragon II - The Revenge (Japan).nes"
+  },
+  {
+    "name": "(0727)双截龙III 罗塞塔之石",
+    "thumb": "nes/images/cart_front/Double Dragon III - The Rosetta Stone (Japan).jpg",
+    "rom": "nes/roms/Double Dragon III - The Rosetta Stone (Japan).nes"
+  },
+  {
+    "name": "(0728)双鹰",
+    "thumb": "nes/images/cart_front/Twin Eagle (Japan).jpg",
+    "rom": "nes/roms/Twin Eagle (Japan).nes"
+  },
+  {
+    "name": "(0729)水岛新司大甲子园",
+    "thumb": "nes/images/cart_front/Mizushima Shinji no Daikoushien (Japan).jpg",
+    "rom": "nes/roms/Mizushima Shinji no Daikoushien (Japan).nes"
+  },
+  {
+    "name": "(0730)水管大作战",
+    "thumb": "nes/images/cart_front/Gorby no Pipeline Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Gorby no Pipeline Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0731)水浒传·天命之誓",
+    "thumb": "nes/images/cart_front/Suikoden - Tenmei no Chikai (Japan).jpg",
+    "rom": "nes/roms/Suikoden - Tenmei no Chikai (Japan).nes"
+  },
+  {
+    "name": "(0732)水户黄门",
+    "thumb": "nes/images/cart_front/Tenka no Goikenban - Mito Koumon (Japan).jpg",
+    "rom": "nes/roms/Tenka no Goikenban - Mito Koumon (Japan).nes"
+  },
+  {
+    "name": "(0733)水户黄门II 世界漫游记",
+    "thumb": "nes/images/cart_front/Mito Koumon - Sekai Manyuu Ki (Japan).jpg",
+    "rom": "nes/roms/Mito Koumon - Sekai Manyuu Ki (Japan).nes"
+  },
+  {
+    "name": "(0734)四驱车",
+    "thumb": "nes/images/cart_front/Racer Mini Yonku - Japan Cup (Japan).jpg",
+    "rom": "nes/roms/Racer Mini Yonku - Japan Cup (Japan).nes"
+  },
+  {
+    "name": "(0735)四人麻将",
+    "thumb": "nes/images/cart_front/4 Nin Uchi Mahjong (Japan).jpg",
+    "rom": "nes/roms/4 Nin Uchi Mahjong (Japan).nes"
+  },
+  {
+    "name": "(0736)寺尾大相扑",
+    "thumb": "nes/images/cart_front/Terao no Dosukoi Oozumou (Japan).jpg",
+    "rom": "nes/roms/Terao no Dosukoi Oozumou (Japan).nes"
+  },
+  {
+    "name": "(0737)松本亨股票必胜学",
+    "thumb": "nes/images/cart_front/Matsumoto Tooru no Kabushiki Hisshou Gaku (Japan).jpg",
+    "rom": "nes/roms/Matsumoto Tooru no Kabushiki Hisshou Gaku (Japan).nes"
+  },
+  {
+    "name": "(0738)松本亨股票必胜学2",
+    "thumb": "nes/images/cart_front/Matsumoto Tooru no Kabushiki Hisshou Gaku - Part II (Japan).jpg",
+    "rom": "nes/roms/Matsumoto Tooru no Kabushiki Hisshou Gaku - Part II (Japan).nes"
+  },
+  {
+    "name": "(0739)松鼠大作战",
+    "thumb": "nes/images/cart_front/Chip to Dale no Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Chip to Dale no Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0740)松鼠大作战2",
+    "thumb": "nes/images/cart_front/Chip to Dale no Daisakusen 2 (Japan).jpg",
+    "rom": "nes/roms/Chip to Dale no Daisakusen 2 (Japan).nes"
+  },
+  {
+    "name": "(0741)送报男孩",
+    "thumb": "nes/images/cart_front/Paperboy (Japan).jpg",
+    "rom": "nes/roms/Paperboy (Japan).nes"
+  },
+  {
+    "name": "(0742)算术二年级",
+    "thumb": "nes/images/cart_front/Sansuu 2 Nen - Keisan Game (Japan).jpg",
+    "rom": "nes/roms/Sansuu 2 Nen - Keisan Game (Japan).nes"
+  },
+  {
+    "name": "(0743)算术三年级",
+    "thumb": "nes/images/cart_front/Sansuu 3 Nen - Keisan Game (Japan).jpg",
+    "rom": "nes/roms/Sansuu 3 Nen - Keisan Game (Japan).nes"
+  },
+  {
+    "name": "(0744)算术四年级",
+    "thumb": "nes/images/cart_front/Sansuu 4 Nen - Keisan Game (Japan).jpg",
+    "rom": "nes/roms/Sansuu 4 Nen - Keisan Game (Japan).nes"
+  },
+  {
+    "name": "(0745)算术五六年级",
+    "thumb": "nes/images/cart_front/Sansuu 5 & 6 Nen - Keisan Game (Japan).jpg",
+    "rom": "nes/roms/Sansuu 5 & 6 Nen - Keisan Game (Japan).nes"
+  },
+  {
+    "name": "(0746)算术一年级",
+    "thumb": "nes/images/cart_front/Sansuu 1 Nen - Keisan Game (Japan).jpg",
+    "rom": "nes/roms/Sansuu 1 Nen - Keisan Game (Japan).nes"
+  },
+  {
+    "name": "(0747)所罗门之轮2：库尔敏岛救出作战",
+    "thumb": "nes/images/cart_front/Solomon no Kagi 2 - Coolmintou Kyuushutsu Sakusen (Japan).jpg",
+    "rom": "nes/roms/Solomon no Kagi 2 - Coolmintou Kyuushutsu Sakusen (Japan).nes"
+  },
+  {
+    "name": "(0748)所罗门之匙",
+    "thumb": "nes/images/cart_front/Solomon no Kagi (Japan).jpg",
+    "rom": "nes/roms/Solomon no Kagi (Japan).nes"
+  },
+  {
+    "name": "(0749)太空猎人",
+    "thumb": "nes/images/cart_front/Space Hunter (Japan).jpg",
+    "rom": "nes/roms/Space Hunter (Japan).nes"
+  },
+  {
+    "name": "(0750)太空侵略者",
+    "thumb": "nes/images/cart_front/Space Invaders (Japan).jpg",
+    "rom": "nes/roms/Space Invaders (Japan).nes"
+  },
+  {
+    "name": "(0751)太空青蛙/弯曲超人",
+    "thumb": "nes/images/cart_front/Warpman (Japan).jpg",
+    "rom": "nes/roms/Warpman (Japan).nes"
+  },
+  {
+    "name": "(0752)太阳电子棒球",
+    "thumb": "nes/images/cart_front/Nantettatte!! Baseball (Japan).jpg",
+    "rom": "nes/roms/Nantettatte!! Baseball (Japan).nes"
+  },
+  {
+    "name": "(0753)太阳电子棒球子卡91开幕编",
+    "thumb": "nes/images/cart_front/Nantettatte!! Baseball + Nantettatte!! Baseball - Ko-Game Cassette - '91 Kaimaku Hen (Japan).jpg",
+    "rom": "nes/roms/Nantettatte!! Baseball + Nantettatte!! Baseball - Ko-Game Cassette - '91 Kaimaku Hen (Japan).nes"
+  },
+  {
+    "name": "(0754)太阳电子棒球子卡OB全明星赛编",
+    "thumb": "nes/images/cart_front/Nantettatte!! Baseball + Nantettatte!! Baseball - Ko-Game Cassette - OB All Star Hen (Japan).jpg",
+    "rom": "nes/roms/Nantettatte!! Baseball + Nantettatte!! Baseball - Ko-Game Cassette - OB All Star Hen (Japan).nes"
+  },
+  {
+    "name": "(0755)太阳神殿",
+    "thumb": "nes/images/cart_front/Taiyou no Shinden (Japan).jpg",
+    "rom": "nes/roms/Taiyou no Shinden (Japan).nes"
+  },
+  {
+    "name": "(0756)太阳勇者",
+    "thumb": "nes/images/cart_front/Taiyou no Yuusha - Fighbird (Japan).jpg",
+    "rom": "nes/roms/Taiyou no Yuusha - Fighbird (Japan).nes"
+  },
+  {
+    "name": "(0757)泰德篮球",
+    "thumb": "nes/images/cart_front/Taito Basketball (Japan).jpg",
+    "rom": "nes/roms/Taito Basketball (Japan).nes"
+  },
+  {
+    "name": "(0758)泰坦",
+    "thumb": "nes/images/cart_front/Titan (Japan).jpg",
+    "rom": "nes/roms/Titan (Japan).nes"
+  },
+  {
+    "name": "(0759)坦克大战",
+    "thumb": "nes/images/cart_front/BattleCity (Japan).jpg",
+    "rom": "nes/roms/BattleCity (Japan).nes"
+  },
+  {
+    "name": "(0760)汤姆的冒险",
+    "thumb": "nes/images/cart_front/Tom Sawyer no Bouken (Japan).jpg",
+    "rom": "nes/roms/Tom Sawyer no Bouken (Japan).nes"
+  },
+  {
+    "name": "(0761)汤姆和杰瑞",
+    "thumb": "nes/images/cart_front/Tom & Jerry (Japan).jpg",
+    "rom": "nes/roms/Tom & Jerry (Japan).nes"
+  },
+  {
+    "name": "(0762)唐老鸭",
+    "thumb": "nes/images/cart_front/Donald Duck (Japan).jpg",
+    "rom": "nes/roms/Donald Duck (Japan).nes"
+  },
+  {
+    "name": "(0763)唐老鸭梦冒险",
+    "thumb": "nes/images/cart_front/Wanpaku Duck Yume Bouken (Japan).jpg",
+    "rom": "nes/roms/Wanpaku Duck Yume Bouken (Japan).nes"
+  },
+  {
+    "name": "(0764)唐老鸭梦冒险2",
+    "thumb": "nes/images/cart_front/DuckTales 2 (Japan).jpg",
+    "rom": "nes/roms/DuckTales 2 (Japan).nes"
+  },
+  {
+    "name": "(0765)桃太郎传说",
+    "thumb": "nes/images/cart_front/Momotarou Densetsu (Japan).jpg",
+    "rom": "nes/roms/Momotarou Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0766)桃太郎传说外传",
+    "thumb": "nes/images/cart_front/Momotarou Densetsu Gaiden (Japan).jpg",
+    "rom": "nes/roms/Momotarou Densetsu Gaiden (Japan).nes"
+  },
+  {
+    "name": "(0767)桃太郎电铁",
+    "thumb": "nes/images/cart_front/Momotarou Dentetsu (Japan).jpg",
+    "rom": "nes/roms/Momotarou Dentetsu (Japan).nes"
+  },
+  {
+    "name": "(0768)淘金者",
+    "thumb": "nes/images/cart_front/Lode Runner (Japan).jpg",
+    "rom": "nes/roms/Lode Runner (Japan).nes"
+  },
+  {
+    "name": "(0769)特救指令",
+    "thumb": "nes/images/cart_front/Tokkyuu Shirei Solbrain (Japan).jpg",
+    "rom": "nes/roms/Tokkyuu Shirei Solbrain (Japan).nes"
+  },
+  {
+    "name": "(0770)特库摩超级美式橄榄球",
+    "thumb": "nes/images/cart_front/Tecmo Super Bowl (Japan).jpg",
+    "rom": "nes/roms/Tecmo Super Bowl (Japan).nes"
+  },
+  {
+    "name": "(0771)特库摩橄榄球",
+    "thumb": "nes/images/cart_front/Tecmo Bowl (Japan).jpg",
+    "rom": "nes/roms/Tecmo Bowl (Japan).nes"
+  },
+  {
+    "name": "(0772)特库摩世界杯足球赛",
+    "thumb": "nes/images/cart_front/Tecmo World Cup Soccer (Japan).jpg",
+    "rom": "nes/roms/Tecmo World Cup Soccer (Japan).nes"
+  },
+  {
+    "name": "(0773)特种部队",
+    "thumb": "nes/images/cart_front/SWAT - Special Weapons and Tactics (Japan).jpg",
+    "rom": "nes/roms/SWAT - Special Weapons and Tactics (Japan).nes"
+  },
+  {
+    "name": "(0774)天才小钓手",
+    "thumb": "nes/images/cart_front/Tsuri Kichi Sanpei - Blue Marlin Hen (Japan).jpg",
+    "rom": "nes/roms/Tsuri Kichi Sanpei - Blue Marlin Hen (Japan).nes"
+  },
+  {
+    "name": "(0775)天神之剑：遥远地天空奏鸣曲",
+    "thumb": "nes/images/cart_front/God Slayer - Haruka Tenkuu no Sonata (Japan).jpg",
+    "rom": "nes/roms/God Slayer - Haruka Tenkuu no Sonata (Japan).nes"
+  },
+  {
+    "name": "(0776)天使之翼/足球小将",
+    "thumb": "nes/images/cart_front/Captain Tsubasa (Japan).jpg",
+    "rom": "nes/roms/Captain Tsubasa (Japan).nes"
+  },
+  {
+    "name": "(0777)天使之翼2：超级射门员/足球小将2",
+    "thumb": "nes/images/cart_front/Captain Tsubasa II - Super Striker (Japan).jpg",
+    "rom": "nes/roms/Captain Tsubasa II - Super Striker (Japan).nes"
+  },
+  {
+    "name": "(0778)天堂和地狱",
+    "thumb": "nes/images/cart_front/Kakefu-kun no Jump Tengoku - Speed Jigoku (Japan).jpg",
+    "rom": "nes/roms/Kakefu-kun no Jump Tengoku - Speed Jigoku (Japan).nes"
+  },
+  {
+    "name": "(0779)天堂鸟",
+    "thumb": "nes/images/cart_front/Sky Kid (Japan) (En).jpg",
+    "rom": "nes/roms/Sky Kid (Japan) (En).nes"
+  },
+  {
+    "name": "(0780)天下第一武士",
+    "thumb": "nes/images/cart_front/Tenkaichi Bushi - Keru Naguuru (Japan).jpg",
+    "rom": "nes/roms/Tenkaichi Bushi - Keru Naguuru (Japan).nes"
+  },
+  {
+    "name": "(0781)田村光昭麻雀研究会",
+    "thumb": "nes/images/cart_front/Tamura Koushou Mahjong Seminar (Japan).jpg",
+    "rom": "nes/roms/Tamura Koushou Mahjong Seminar (Japan).nes"
+  },
+  {
+    "name": "(0782)田代君",
+    "thumb": "nes/images/cart_front/Tashiro Masashi no Princess ga Ippai (Japan).jpg",
+    "rom": "nes/roms/Tashiro Masashi no Princess ga Ippai (Japan).nes"
+  },
+  {
+    "name": "(0783)甜蜜之家",
+    "thumb": "nes/images/cart_front/Sweet Home (Japan).jpg",
+    "rom": "nes/roms/Sweet Home (Japan).nes"
+  },
+  {
+    "name": "(0784)条码世界",
+    "thumb": "nes/images/cart_front/Barcode World (Japan).jpg",
+    "rom": "nes/roms/Barcode World (Japan).nes"
+  },
+  {
+    "name": "(0785)跳跳板系列01：运动世界",
+    "thumb": "nes/images/cart_front/Family Trainer 1 - Athletic World (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 1 - Athletic World (Japan).nes"
+  },
+  {
+    "name": "(0786)跳跳板系列02：田径竞技场",
+    "thumb": "nes/images/cart_front/Family Trainer 2 - Running Stadium (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 2 - Running Stadium (Japan).nes"
+  },
+  {
+    "name": "(0787)跳跳板系列03：韵律体操中心",
+    "thumb": "nes/images/cart_front/Family Trainer 3 - Aerobics Studio (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 3 - Aerobics Studio (Japan).nes"
+  },
+  {
+    "name": "(0788)跳跳板系列04 慢跑锦标赛",
+    "thumb": "nes/images/cart_front/Family Trainer 4 - Jogging Race (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 4 - Jogging Race (Japan).nes"
+  },
+  {
+    "name": "(0789)跳跳板系列05：迷路大挑战",
+    "thumb": "nes/images/cart_front/Family Trainer 5 - Meiro Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 5 - Meiro Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0790)跳跳板系列06：曼哈顿警察",
+    "thumb": "nes/images/cart_front/Family Trainer 6 - Manhattan Police (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 6 - Manhattan Police (Japan).nes"
+  },
+  {
+    "name": "(0791)跳跳板系列07：大运动会",
+    "thumb": "nes/images/cart_front/Family Trainer 7 - Daiundoukai (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 7 - Daiundoukai (Japan).nes"
+  },
+  {
+    "name": "(0792)跳跳板系列08：突击！风云武城",
+    "thumb": "nes/images/cart_front/Family Trainer 8 - Totsugeki! Fuuun Takeshi-jou (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 8 - Totsugeki! Fuuun Takeshi-jou (Japan).nes"
+  },
+  {
+    "name": "(0793)跳跳板系列09：风云武城",
+    "thumb": "nes/images/cart_front/Family Trainer 9 - Fuuun Takeshi-jou 2 (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 9 - Fuuun Takeshi-jou 2 (Japan).nes"
+  },
+  {
+    "name": "(0794)跳跳板系列10：来来小子僵尸大冒险",
+    "thumb": "nes/images/cart_front/Family Trainer 10 - Rairai Kyonsees (Japan).jpg",
+    "rom": "nes/roms/Family Trainer 10 - Rairai Kyonsees (Japan).nes"
+  },
+  {
+    "name": "(0795)跳跳虫",
+    "thumb": "nes/images/cart_front/Chack'n Pop (Japan).jpg",
+    "rom": "nes/roms/Chack'n Pop (Japan).nes"
+  },
+  {
+    "name": "(0796)铁板阵",
+    "thumb": "nes/images/cart_front/Xevious (Japan) (En).jpg",
+    "rom": "nes/roms/Xevious (Japan) (En).nes"
+  },
+  {
+    "name": "(0797)铁道王",
+    "thumb": "nes/images/cart_front/Tetsudou Ou - Famicom Boardgame (Japan).jpg",
+    "rom": "nes/roms/Tetsudou Ou - Famicom Boardgame (Japan).nes"
+  },
+  {
+    "name": "(0798)铁面无私",
+    "thumb": "nes/images/cart_front/Untouchables, The (Japan).jpg",
+    "rom": "nes/roms/Untouchables, The (Japan).nes"
+  },
+  {
+    "name": "(0799)铁拳对钢拳",
+    "thumb": "nes/images/cart_front/Rokudenashi Blues (Japan).jpg",
+    "rom": "nes/roms/Rokudenashi Blues (Japan).nes"
+  },
+  {
+    "name": "(0800)铁人竞技",
+    "thumb": "nes/images/cart_front/Triathron, The (Japan).jpg",
+    "rom": "nes/roms/Triathron, The (Japan).nes"
+  },
+  {
+    "name": "(0801)铁鹰战士",
+    "thumb": "nes/images/cart_front/Aces - Iron Eagle III (Japan).jpg",
+    "rom": "nes/roms/Aces - Iron Eagle III (Japan).nes"
+  },
+  {
+    "name": "(0802)头脑战舰",
+    "thumb": "nes/images/cart_front/Zunou Senkan Galg (Japan) (En).jpg",
+    "rom": "nes/roms/Zunou Senkan Galg (Japan) (En).nes"
+  },
+  {
+    "name": "(0803)投球大赛/企鹅大战",
+    "thumb": "nes/images/cart_front/Penguin-kun Wars (Japan).jpg",
+    "rom": "nes/roms/Penguin-kun Wars (Japan).nes"
+  },
+  {
+    "name": "(0804)骰子方块",
+    "thumb": "nes/images/cart_front/Palamedes (Japan).jpg",
+    "rom": "nes/roms/Palamedes (Japan).nes"
+  },
+  {
+    "name": "(0805)骰子方块2",
+    "thumb": "nes/images/cart_front/Palamedes II - Star Twinkle, Hoshi no Mabataki (Japan).jpg",
+    "rom": "nes/roms/Palamedes II - Star Twinkle, Hoshi no Mabataki (Japan).nes"
+  },
+  {
+    "name": "(0806)突然君",
+    "thumb": "nes/images/cart_front/Totsuzen! Macchoman (Japan).jpg",
+    "rom": "nes/roms/Totsuzen! Macchoman (Japan).nes"
+  },
+  {
+    "name": "(0807)徒步旅行游戏：面包超人",
+    "thumb": "nes/images/cart_front/Soreike! Anpanman - Minna de Hiking Game! (Japan).jpg",
+    "rom": "nes/roms/Soreike! Anpanman - Minna de Hiking Game! (Japan).nes"
+  },
+  {
+    "name": "(0808)屠龙记2：暗黑的封印",
+    "thumb": "nes/images/cart_front/Dragon Buster II - Yami no Fuuin (Japan).jpg",
+    "rom": "nes/roms/Dragon Buster II - Yami no Fuuin (Japan).nes"
+  },
+  {
+    "name": "(0809)屠龙剑VI 屠龙家族",
+    "thumb": "nes/images/cart_front/Dragon Slayer IV - Drasle Family (Japan).jpg",
+    "rom": "nes/roms/Dragon Slayer IV - Drasle Family (Japan).nes"
+  },
+  {
+    "name": "(0810)屠龙战记",
+    "thumb": "nes/images/cart_front/Dragon Buster (Japan).jpg",
+    "rom": "nes/roms/Dragon Buster (Japan).nes"
+  },
+  {
+    "name": "(0811)兔宝宝",
+    "thumb": "nes/images/cart_front/Happy Birthday Bugs (Japan).jpg",
+    "rom": "nes/roms/Happy Birthday Bugs (Japan).nes"
+  },
+  {
+    "name": "(0812)兔宝宝历险记",
+    "thumb": "nes/images/cart_front/Tiny Toon Adventures (Japan).jpg",
+    "rom": "nes/roms/Tiny Toon Adventures (Japan).nes"
+  },
+  {
+    "name": "(0813)兔宝宝历险记2",
+    "thumb": "nes/images/cart_front/Tiny Toon Adventures 2 - Montana Land e Youkoso (Japan).jpg",
+    "rom": "nes/roms/Tiny Toon Adventures 2 - Montana Land e Youkoso (Japan).nes"
+  },
+  {
+    "name": "(0814)推推乐",
+    "thumb": "nes/images/cart_front/Flappy (Japan).jpg",
+    "rom": "nes/roms/Flappy (Japan).nes"
+  },
+  {
+    "name": "(0815)吞食天地",
+    "thumb": "nes/images/cart_front/Tenchi o Kurau (Japan).jpg",
+    "rom": "nes/roms/Tenchi o Kurau (Japan).nes"
+  },
+  {
+    "name": "(0816)吞食天地II 诸葛孔明传",
+    "thumb": "nes/images/cart_front/Tenchi o Kurau II - Shokatsu Koumei Den (Japan).jpg",
+    "rom": "nes/roms/Tenchi o Kurau II - Shokatsu Koumei Den (Japan).nes"
+  },
+  {
+    "name": "(0817)脱狱 -囚犯的战争-",
+    "thumb": "nes/images/cart_front/Datsugoku (Japan).jpg",
+    "rom": "nes/roms/Datsugoku (Japan).nes"
+  },
+  {
+    "name": "(0818)鸵鸟骑士",
+    "thumb": "nes/images/cart_front/Joust (Japan).jpg",
+    "rom": "nes/roms/Joust (Japan).nes"
+  },
+  {
+    "name": "(0819)瓦力欧之森",
+    "thumb": "nes/images/cart_front/Wario no Mori (Japan) (En).jpg",
+    "rom": "nes/roms/Wario no Mori (Japan) (En).nes"
+  },
+  {
+    "name": "(0820)瓦强世界",
+    "thumb": "nes/images/cart_front/Wagyan Land (Japan).jpg",
+    "rom": "nes/roms/Wagyan Land (Japan).nes"
+  },
+  {
+    "name": "(0821)瓦强世界2",
+    "thumb": "nes/images/cart_front/Wagyan Land 2 (Japan).jpg",
+    "rom": "nes/roms/Wagyan Land 2 (Japan).nes"
+  },
+  {
+    "name": "(0822)瓦强世界3",
+    "thumb": "nes/images/cart_front/Wagyan Land 3 (Japan).jpg",
+    "rom": "nes/roms/Wagyan Land 3 (Japan).nes"
+  },
+  {
+    "name": "(0823)外星战将",
+    "thumb": "nes/images/cart_front/Bucky O'Hare (Japan).jpg",
+    "rom": "nes/roms/Bucky O'Hare (Japan).nes"
+  },
+  {
+    "name": "(0824)完美保龄球",
+    "thumb": "nes/images/cart_front/Perfect Bowling (Japan).jpg",
+    "rom": "nes/roms/Perfect Bowling (Japan).nes"
+  },
+  {
+    "name": "(0825)万王之王",
+    "thumb": "nes/images/cart_front/King of Kings (Japan).jpg",
+    "rom": "nes/roms/King of Kings (Japan).nes"
+  },
+  {
+    "name": "(0826)王者密令",
+    "thumb": "nes/images/cart_front/Sugoro Quest - Dice no Senshitachi (Japan).jpg",
+    "rom": "nes/roms/Sugoro Quest - Dice no Senshitachi (Japan).nes"
+  },
+  {
+    "name": "(0827)王子复国记",
+    "thumb": "nes/images/cart_front/Minelvaton Saga - Ragon no Fukkatsu (Japan).jpg",
+    "rom": "nes/roms/Minelvaton Saga - Ragon no Fukkatsu (Japan).nes"
+  },
+  {
+    "name": "(0828)网球",
+    "thumb": "nes/images/cart_front/Tennis (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Tennis (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0829)魍魉战记：魔陀罗",
+    "thumb": "nes/images/cart_front/Mouryou Senki Madara (Japan).jpg",
+    "rom": "nes/roms/Mouryou Senki Madara (Japan).nes"
+  },
+  {
+    "name": "(0830)危机一发/拯救人质",
+    "thumb": "nes/images/cart_front/Magnum Kikiippatsu - Empire City - 1931 (Japan).jpg",
+    "rom": "nes/roms/Magnum Kikiippatsu - Empire City - 1931 (Japan).nes"
+  },
+  {
+    "name": "(0831)危险刑警",
+    "thumb": "nes/images/cart_front/Mottomo Abunai Deka (Japan).jpg",
+    "rom": "nes/roms/Mottomo Abunai Deka (Japan).nes"
+  },
+  {
+    "name": "(0832)威洛之旅",
+    "thumb": "nes/images/cart_front/Willow (Japan).jpg",
+    "rom": "nes/roms/Willow (Japan).nes"
+  },
+  {
+    "name": "(0833)围棋名鉴",
+    "thumb": "nes/images/cart_front/Igo Meikan (Japan).jpg",
+    "rom": "nes/roms/Igo Meikan (Japan).nes"
+  },
+  {
+    "name": "(0834)围棋入门",
+    "thumb": "nes/images/cart_front/Famicom Igo Nyuumon (Japan).jpg",
+    "rom": "nes/roms/Famicom Igo Nyuumon (Japan).nes"
+  },
+  {
+    "name": "(0835)围棋指南",
+    "thumb": "nes/images/cart_front/Igo Shinan (Japan).jpg",
+    "rom": "nes/roms/Igo Shinan (Japan).nes"
+  },
+  {
+    "name": "(0836)围棋指南91",
+    "thumb": "nes/images/cart_front/Igo Shinan '91 (Japan).jpg",
+    "rom": "nes/roms/Igo Shinan '91 (Japan).nes"
+  },
+  {
+    "name": "(0837)围棋指南92",
+    "thumb": "nes/images/cart_front/Igo Shinan '92 (Japan).jpg",
+    "rom": "nes/roms/Igo Shinan '92 (Japan).nes"
+  },
+  {
+    "name": "(0838)围棋指南93",
+    "thumb": "nes/images/cart_front/Igo Shinan '93 (Japan).jpg",
+    "rom": "nes/roms/Igo Shinan '93 (Japan).nes"
+  },
+  {
+    "name": "(0839)围棋指南94",
+    "thumb": "nes/images/cart_front/Igo Shinan '94 (Japan).jpg",
+    "rom": "nes/roms/Igo Shinan '94 (Japan).nes"
+  },
+  {
+    "name": "(0840)维纳斯足球赛",
+    "thumb": "nes/images/cart_front/Soccer League - Winner's Cup (Japan).jpg",
+    "rom": "nes/roms/Soccer League - Winner's Cup (Japan).nes"
+  },
+  {
+    "name": "(0841)维新之岚",
+    "thumb": "nes/images/cart_front/Ishin no Arashi (Japan).jpg",
+    "rom": "nes/roms/Ishin no Arashi (Japan).nes"
+  },
+  {
+    "name": "(0842)维兹超人",
+    "thumb": "nes/images/cart_front/Wit's (Japan).jpg",
+    "rom": "nes/roms/Wit's (Japan).nes"
+  },
+  {
+    "name": "(0843)尾琦高尔夫",
+    "thumb": "nes/images/cart_front/Jumbo Ozaki no Hole in One Professional (Japan).jpg",
+    "rom": "nes/roms/Jumbo Ozaki no Hole in One Professional (Japan).nes"
+  },
+  {
+    "name": "(0844)卫刺野郎",
+    "thumb": "nes/images/cart_front/Dash Yarou (Japan).jpg",
+    "rom": "nes/roms/Dash Yarou (Japan).nes"
+  },
+  {
+    "name": "(0845)未来神话",
+    "thumb": "nes/images/cart_front/Mirai Shinwa Jarvas (Japan).jpg",
+    "rom": "nes/roms/Mirai Shinwa Jarvas (Japan).nes"
+  },
+  {
+    "name": "(0846)未来战史",
+    "thumb": "nes/images/cart_front/Future Wars - Mirai Senshi Lios (Japan).jpg",
+    "rom": "nes/roms/Future Wars - Mirai Senshi Lios (Japan).nes"
+  },
+  {
+    "name": "(0847)未来战士/阿格斯战士",
+    "thumb": "nes/images/cart_front/Argos no Senshi - Hachamecha Daishingeki (Japan).jpg",
+    "rom": "nes/roms/Argos no Senshi - Hachamecha Daishingeki (Japan).nes"
+  },
+  {
+    "name": "(0848)我的志愿",
+    "thumb": "nes/images/cart_front/My Life My Love - Boku no Yume - Watashi no Negai (Japan).jpg",
+    "rom": "nes/roms/My Life My Love - Boku no Yume - Watashi no Negai (Japan).nes"
+  },
+  {
+    "name": "(0849)乌龟报恩",
+    "thumb": "nes/images/cart_front/Kame no Ongaeshi - Urashima Densetsu (Japan).jpg",
+    "rom": "nes/roms/Kame no Ongaeshi - Urashima Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0850)巫术：疯狂领主的试验场",
+    "thumb": "nes/images/cart_front/Wizardry - Proving Grounds of the Mad Overlord (Japan).jpg",
+    "rom": "nes/roms/Wizardry - Proving Grounds of the Mad Overlord (Japan).nes"
+  },
+  {
+    "name": "(0851)巫术魔洞：魔剑的元素",
+    "thumb": "nes/images/cart_front/Dungeon & Magic - Swords of Element (Japan).jpg",
+    "rom": "nes/roms/Dungeon & Magic - Swords of Element (Japan).nes"
+  },
+  {
+    "name": "(0852)巫术II：利加敏的遗产",
+    "thumb": "nes/images/cart_front/Wizardry II - Llylgamyn no Isan (Japan).jpg",
+    "rom": "nes/roms/Wizardry II - Llylgamyn no Isan (Japan).nes"
+  },
+  {
+    "name": "(0853)巫术III：钻石骑士",
+    "thumb": "nes/images/cart_front/Wizardry III - Diamond no Kishi (Japan).jpg",
+    "rom": "nes/roms/Wizardry III - Diamond no Kishi (Japan).nes"
+  },
+  {
+    "name": "(0854)无赖战士",
+    "thumb": "nes/images/cart_front/Burai Fighter (Japan).jpg",
+    "rom": "nes/roms/Burai Fighter (Japan).nes"
+  },
+  {
+    "name": "(0855)五子连珠",
+    "thumb": "nes/images/cart_front/Gomoku Narabe (Japan).jpg",
+    "rom": "nes/roms/Gomoku Narabe (Japan).nes"
+  },
+  {
+    "name": "(0856)午夜攻击/重装战士",
+    "thumb": "nes/images/cart_front/Heavy Barrel (Japan).jpg",
+    "rom": "nes/roms/Heavy Barrel (Japan).nes"
+  },
+  {
+    "name": "(0857)武藏冒险",
+    "thumb": "nes/images/cart_front/Musashi no Bouken (Japan).jpg",
+    "rom": "nes/roms/Musashi no Bouken (Japan).nes"
+  },
+  {
+    "name": "(0858)武田信玄",
+    "thumb": "nes/images/cart_front/Takeda Shingen (Japan).jpg",
+    "rom": "nes/roms/Takeda Shingen (Japan).nes"
+  },
+  {
+    "name": "(0859)武田信玄2",
+    "thumb": "nes/images/cart_front/Takeda Shingen 2 (Japan).jpg",
+    "rom": "nes/roms/Takeda Shingen 2 (Japan).nes"
+  },
+  {
+    "name": "(0860)物产麻将",
+    "thumb": "nes/images/cart_front/Nichibutsu Mahjong III - Mahjong G Men (Japan).jpg",
+    "rom": "nes/roms/Nichibutsu Mahjong III - Mahjong G Men (Japan).nes"
+  },
+  {
+    "name": "(0861)西部法律",
+    "thumb": "nes/images/cart_front/Law of the West (Japan).jpg",
+    "rom": "nes/roms/Law of the West (Japan).nes"
+  },
+  {
+    "name": "(0862)西部小子",
+    "thumb": "nes/images/cart_front/Western Kids (Japan).jpg",
+    "rom": "nes/roms/Western Kids (Japan).nes"
+  },
+  {
+    "name": "(0863)西村京太郎神秘系列：超级特快车杀人事件",
+    "thumb": "nes/images/cart_front/Nishimura Kyoutarou Mystery - Super Express Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Nishimura Kyoutarou Mystery - Super Express Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0864)西村京太郎神秘系列：蓝色列车杀人事件",
+    "thumb": "nes/images/cart_front/Nishimura Kyoutarou Mystery - Blue Train Satsujin Jiken (Japan).jpg",
+    "rom": "nes/roms/Nishimura Kyoutarou Mystery - Blue Train Satsujin Jiken (Japan).nes"
+  },
+  {
+    "name": "(0865)西游记",
+    "thumb": "nes/images/cart_front/Son Son (Japan) (En).jpg",
+    "rom": "nes/roms/Son Son (Japan) (En).nes"
+  },
+  {
+    "name": "(0866)西游记世界",
+    "thumb": "nes/images/cart_front/Saiyuuki World (Japan).jpg",
+    "rom": "nes/roms/Saiyuuki World (Japan).nes"
+  },
+  {
+    "name": "(0867)西游记世界2：天上界的魔神",
+    "thumb": "nes/images/cart_front/Saiyuuki World 2 - Tenjoukai no Majin (Japan).jpg",
+    "rom": "nes/roms/Saiyuuki World 2 - Tenjoukai no Majin (Japan).nes"
+  },
+  {
+    "name": "(0868)希特勒复活",
+    "thumb": "nes/images/cart_front/Hitler no Fukkatsu - Top Secret (Japan).jpg",
+    "rom": "nes/roms/Hitler no Fukkatsu - Top Secret (Japan).nes"
+  },
+  {
+    "name": "(0869)锡鲁巴船长",
+    "thumb": "nes/images/cart_front/Captain Silver (Japan).jpg",
+    "rom": "nes/roms/Captain Silver (Japan).nes"
+  },
+  {
+    "name": "(0870)夏日嘉年华'92 烈火",
+    "thumb": "nes/images/cart_front/Summer Carnival '92 - Recca (Japan) (En).jpg",
+    "rom": "nes/roms/Summer Carnival '92 - Recca (Japan) (En).nes"
+  },
+  {
+    "name": "(0871)相聚一刻",
+    "thumb": "nes/images/cart_front/Maison Ikkoku (Japan).jpg",
+    "rom": "nes/roms/Maison Ikkoku (Japan).nes"
+  },
+  {
+    "name": "(0872)香蕉",
+    "thumb": "nes/images/cart_front/Banana (Japan).jpg",
+    "rom": "nes/roms/Banana (Japan).nes"
+  },
+  {
+    "name": "(0873)香蕉王子大冒险",
+    "thumb": "nes/images/cart_front/Bananan Ouji no Daibouken (Japan).jpg",
+    "rom": "nes/roms/Bananan Ouji no Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0874)小超人2：新的战斗",
+    "thumb": "nes/images/cart_front/Esper Dream 2 - Aratanaru Tatakai (Japan).jpg",
+    "rom": "nes/roms/Esper Dream 2 - Aratanaru Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0875)小厨师",
+    "thumb": "nes/images/cart_front/Wanpaku Kokkun no Gourmet World (Japan).jpg",
+    "rom": "nes/roms/Wanpaku Kokkun no Gourmet World (Japan).nes"
+  },
+  {
+    "name": "(0876)小叮当RPG：大僵尸的反击",
+    "thumb": "nes/images/cart_front/Doraemon - Giga Zombie no Gyakushuu (Japan).jpg",
+    "rom": "nes/roms/Doraemon - Giga Zombie no Gyakushuu (Japan).nes"
+  },
+  {
+    "name": "(0877)小公子",
+    "thumb": "nes/images/cart_front/Shoukoushi Ceddie (Japan).jpg",
+    "rom": "nes/roms/Shoukoushi Ceddie (Japan).nes"
+  },
+  {
+    "name": "(0878)小金刚算数",
+    "thumb": "nes/images/cart_front/Donkey Kong Jr. no Sansuu Asobi (Japan).jpg",
+    "rom": "nes/roms/Donkey Kong Jr. no Sansuu Asobi (Japan).nes"
+  },
+  {
+    "name": "(0879)小精灵2：新种诞生",
+    "thumb": "nes/images/cart_front/Gremlin 2 - Shinshu Tanjou (Japan).jpg",
+    "rom": "nes/roms/Gremlin 2 - Shinshu Tanjou (Japan).nes"
+  },
+  {
+    "name": "(0880)小美人鱼",
+    "thumb": "nes/images/cart_front/Little Mermaid - Ningyo Hime (Japan).jpg",
+    "rom": "nes/roms/Little Mermaid - Ningyo Hime (Japan).nes"
+  },
+  {
+    "name": "(0881)小蜜蜂",
+    "thumb": "nes/images/cart_front/Galaxian (Japan).jpg",
+    "rom": "nes/roms/Galaxian (Japan).nes"
+  },
+  {
+    "name": "(0882)小魔女皮皮",
+    "thumb": "nes/images/cart_front/Magical Kid's Doropie (Japan).jpg",
+    "rom": "nes/roms/Magical Kid's Doropie (Japan).nes"
+  },
+  {
+    "name": "(0883)小松先生",
+    "thumb": "nes/images/cart_front/Osomatsu-kun - Back to the Me no Deppa no Maki (Japan).jpg",
+    "rom": "nes/roms/Osomatsu-kun - Back to the Me no Deppa no Maki (Japan).nes"
+  },
+  {
+    "name": "(0884)小小妖怪阿奇、柯奇、索奇",
+    "thumb": "nes/images/cart_front/Chiisana Obake - Acchi Socchi Kocchi (Japan).jpg",
+    "rom": "nes/roms/Chiisana Obake - Acchi Socchi Kocchi (Japan).nes"
+  },
+  {
+    "name": "(0885)新里见八犬传：光明与黑暗的战争",
+    "thumb": "nes/images/cart_front/Shin Satomi Hakken-Den - Hikari to Yami no Tatakai (Japan).jpg",
+    "rom": "nes/roms/Shin Satomi Hakken-Den - Hikari to Yami no Tatakai (Japan).nes"
+  },
+  {
+    "name": "(0886)新魔鬼克星2",
+    "thumb": "nes/images/cart_front/New Ghostbusters II (Japan).jpg",
+    "rom": "nes/roms/New Ghostbusters II (Japan).nes"
+  },
+  {
+    "name": "(0887)新燃烧棒球",
+    "thumb": "nes/images/cart_front/Shin Moero!! Pro Yakyuu (Japan).jpg",
+    "rom": "nes/roms/Shin Moero!! Pro Yakyuu (Japan).nes"
+  },
+  {
+    "name": "(0888)新人类",
+    "thumb": "nes/images/cart_front/Shin Jinrui - The New Type (Japan).jpg",
+    "rom": "nes/roms/Shin Jinrui - The New Type (Japan).nes"
+  },
+  {
+    "name": "(0889)信长之野望·全国版",
+    "thumb": "nes/images/cart_front/Nobunaga no Yabou - Zenkoku Ban (Japan).jpg",
+    "rom": "nes/roms/Nobunaga no Yabou - Zenkoku Ban (Japan).nes"
+  },
+  {
+    "name": "(0890)信长之野望·武将风云录",
+    "thumb": "nes/images/cart_front/Nobunaga no Yabou - Bushou Fuuun Roku (Japan).jpg",
+    "rom": "nes/roms/Nobunaga no Yabou - Bushou Fuuun Roku (Japan).nes"
+  },
+  {
+    "name": "(0891)信长之野望·战国群雄传",
+    "thumb": "nes/images/cart_front/Nobunaga no Yabou - Sengoku Gunyuuden (Japan).jpg",
+    "rom": "nes/roms/Nobunaga no Yabou - Sengoku Gunyuuden (Japan).nes"
+  },
+  {
+    "name": "(0892)星际斗士",
+    "thumb": "nes/images/cart_front/Tetrastar - The Fighter (Japan).jpg",
+    "rom": "nes/roms/Tetrastar - The Fighter (Japan).nes"
+  },
+  {
+    "name": "(0893)星际魂斗罗/最终殖民地",
+    "thumb": "nes/images/cart_front/Rough World (Japan).jpg",
+    "rom": "nes/roms/Rough World (Japan).nes"
+  },
+  {
+    "name": "(0894)星际力量/雷鸟号",
+    "thumb": "nes/images/cart_front/Star Force (Japan).jpg",
+    "rom": "nes/roms/Star Force (Japan).nes"
+  },
+  {
+    "name": "(0895)星际搜索：恐怖的生化怪物",
+    "thumb": "nes/images/cart_front/Jesus - Kyoufu no Bio Monster (Japan).jpg",
+    "rom": "nes/roms/Jesus - Kyoufu no Bio Monster (Japan).nes"
+  },
+  {
+    "name": "(0896)星际战士",
+    "thumb": "nes/images/cart_front/Star Soldier (Japan).jpg",
+    "rom": "nes/roms/Star Soldier (Japan).nes"
+  },
+  {
+    "name": "(0897)星空战机",
+    "thumb": "nes/images/cart_front/Star Luster (Japan).jpg",
+    "rom": "nes/roms/Star Luster (Japan).nes"
+  },
+  {
+    "name": "(0898)星球大战：帝国大反击",
+    "thumb": "nes/images/cart_front/Star Wars - The Empire Strikes Back (Japan).jpg",
+    "rom": "nes/roms/Star Wars - The Empire Strikes Back (Japan).nes"
+  },
+  {
+    "name": "(0899)星球大战（Namco版）",
+    "thumb": "nes/images/cart_front/Star Wars (Japan) (Namco).jpg",
+    "rom": "nes/roms/Star Wars (Japan) (Namco).nes"
+  },
+  {
+    "name": "(0900)星球大战（Vector版）",
+    "thumb": "nes/images/cart_front/Star Wars (Japan) (Victor).jpg",
+    "rom": "nes/roms/Star Wars (Japan) (Victor).nes"
+  },
+  {
+    "name": "(0901)星云狩猎",
+    "thumb": "nes/images/cart_front/Seirei Gari (Japan).jpg",
+    "rom": "nes/roms/Seirei Gari (Japan).nes"
+  },
+  {
+    "name": "(0902)星之卡比 梦之泉物语",
+    "thumb": "nes/images/cart_front/Hoshi no Kirby - Yume no Izumi no Monogatari (Japan).jpg",
+    "rom": "nes/roms/Hoshi no Kirby - Yume no Izumi no Monogatari (Japan).nes"
+  },
+  {
+    "name": "(0903)星座之旅",
+    "thumb": "nes/images/cart_front/Otaku no Seiza - An Adventure in the Otaku Galaxy (Japan).jpg",
+    "rom": "nes/roms/Otaku no Seiza - An Adventure in the Otaku Galaxy (Japan).nes"
+  },
+  {
+    "name": "(0904)猩猩男",
+    "thumb": "nes/images/cart_front/Gorilla Man, The (Japan).jpg",
+    "rom": "nes/roms/Gorilla Man, The (Japan).nes"
+  },
+  {
+    "name": "(0905)刑事三姐妹",
+    "thumb": "nes/images/cart_front/Sukeban Deka III (Japan).jpg",
+    "rom": "nes/roms/Sukeban Deka III (Japan).nes"
+  },
+  {
+    "name": "(0906)行星戒严令",
+    "thumb": "nes/images/cart_front/Max Warrior - Wakusei Kaigenrei (Japan).jpg",
+    "rom": "nes/roms/Max Warrior - Wakusei Kaigenrei (Japan).nes"
+  },
+  {
+    "name": "(0907)雪人兄弟",
+    "thumb": "nes/images/cart_front/Snow Bros. (Japan).jpg",
+    "rom": "nes/roms/Snow Bros. (Japan).nes"
+  },
+  {
+    "name": "(0908)血魔的反击",
+    "thumb": "nes/images/cart_front/Bloody Warriors - Shan-Go no Gyakushuu (Japan).jpg",
+    "rom": "nes/roms/Bloody Warriors - Shan-Go no Gyakushuu (Japan).nes"
+  },
+  {
+    "name": "(0909)寻宝大进击",
+    "thumb": "nes/images/cart_front/Boulder Dash (Japan).jpg",
+    "rom": "nes/roms/Boulder Dash (Japan).nes"
+  },
+  {
+    "name": "(0910)雅典娜",
+    "thumb": "nes/images/cart_front/Athena (Japan).jpg",
+    "rom": "nes/roms/Athena (Japan).nes"
+  },
+  {
+    "name": "(0911)亚尔迪里欧斯",
+    "thumb": "nes/images/cart_front/Artelius (Japan).jpg",
+    "rom": "nes/roms/Artelius (Japan).nes"
+  },
+  {
+    "name": "(0912)亚斯基础职业棒球90",
+    "thumb": "nes/images/cart_front/Best Play Pro Yakyuu '90 (Japan).jpg",
+    "rom": "nes/roms/Best Play Pro Yakyuu '90 (Japan).nes"
+  },
+  {
+    "name": "(0913)亚斯基德贝赛马",
+    "thumb": "nes/images/cart_front/Best Keiba - Derby Stallion (Japan).jpg",
+    "rom": "nes/roms/Best Keiba - Derby Stallion (Japan).nes"
+  },
+  {
+    "name": "(0914)亚斯基职业棒球",
+    "thumb": "nes/images/cart_front/Best Play Pro Yakyuu (Japan).jpg",
+    "rom": "nes/roms/Best Play Pro Yakyuu (Japan).nes"
+  },
+  {
+    "name": "(0915)亚斯基职业棒球",
+    "thumb": "nes/images/cart_front/Best Play Pro Yakyuu II (Japan).jpg",
+    "rom": "nes/roms/Best Play Pro Yakyuu II (Japan).nes"
+  },
+  {
+    "name": "(0916)亚斯基职业棒球特别版",
+    "thumb": "nes/images/cart_front/Best Play Pro Yakyuu Special (Japan).jpg",
+    "rom": "nes/roms/Best Play Pro Yakyuu Special (Japan).nes"
+  },
+  {
+    "name": "(0917)亚斯基职业野球 新资料版",
+    "thumb": "nes/images/cart_front/Best Play Pro Yakyuu (Japan) (Rev 1).jpg",
+    "rom": "nes/roms/Best Play Pro Yakyuu (Japan) (Rev 1).nes"
+  },
+  {
+    "name": "(0918)亚特兰蒂斯之谜",
+    "thumb": "nes/images/cart_front/Atlantis no Nazo (Japan).jpg",
+    "rom": "nes/roms/Atlantis no Nazo (Japan).nes"
+  },
+  {
+    "name": "(0919)眼镜蛇指挥官",
+    "thumb": "nes/images/cart_front/Cobra Command (Japan).jpg",
+    "rom": "nes/roms/Cobra Command (Japan).nes"
+  },
+  {
+    "name": "(0920)妖怪道中记",
+    "thumb": "nes/images/cart_front/Youkai Douchuuki (Japan).jpg",
+    "rom": "nes/roms/Youkai Douchuuki (Japan).nes"
+  },
+  {
+    "name": "(0921)妖怪俱乐部",
+    "thumb": "nes/images/cart_front/Youkai Club (Japan).jpg",
+    "rom": "nes/roms/Youkai Club (Japan).nes"
+  },
+  {
+    "name": "(0922)妖精物语",
+    "thumb": "nes/images/cart_front/Yousei Monogatari - Rod Land (Japan).jpg",
+    "rom": "nes/roms/Yousei Monogatari - Rod Land (Japan).nes"
+  },
+  {
+    "name": "(0923)耀西的饼干",
+    "thumb": "nes/images/cart_front/Yoshi no Cookie (Japan).jpg",
+    "rom": "nes/roms/Yoshi no Cookie (Japan).nes"
+  },
+  {
+    "name": "(0924)耀西的蛋",
+    "thumb": "nes/images/cart_front/Yoshi no Tamago (Japan).jpg",
+    "rom": "nes/roms/Yoshi no Tamago (Japan).nes"
+  },
+  {
+    "name": "(0925)野狼计划",
+    "thumb": "nes/images/cart_front/Operation Wolf (Japan).jpg",
+    "rom": "nes/roms/Operation Wolf (Japan).nes"
+  },
+  {
+    "name": "(0926)野球人生",
+    "thumb": "nes/images/cart_front/Aa Yakyuu Jinsei Icchokusen (Japan).jpg",
+    "rom": "nes/roms/Aa Yakyuu Jinsei Icchokusen (Japan).nes"
+  },
+  {
+    "name": "(0927)伊苏 失落的伊苏古国 序章",
+    "thumb": "nes/images/cart_front/Ys (Japan).jpg",
+    "rom": "nes/roms/Ys (Japan).nes"
+  },
+  {
+    "name": "(0928)伊苏II 失落的伊苏古国 终章",
+    "thumb": "nes/images/cart_front/Ys II - Ancient Ys Vanished - The Final Chapter (Japan).jpg",
+    "rom": "nes/roms/Ys II - Ancient Ys Vanished - The Final Chapter (Japan).nes"
+  },
+  {
+    "name": "(0929)伊苏III 来自伊苏的冒险者",
+    "thumb": "nes/images/cart_front/Ys III - Wanderers from Ys (Japan).jpg",
+    "rom": "nes/roms/Ys III - Wanderers from Ys (Japan).nes"
+  },
+  {
+    "name": "(0930)遗迹行星的野望",
+    "thumb": "nes/images/cart_front/STED - Iseki Wakusei no Yabou (Japan).jpg",
+    "rom": "nes/roms/STED - Iseki Wakusei no Yabou (Japan).nes"
+  },
+  {
+    "name": "(0931)异形风暴",
+    "thumb": "nes/images/cart_front/Alien Syndrome (Japan).jpg",
+    "rom": "nes/roms/Alien Syndrome (Japan).nes"
+  },
+  {
+    "name": "(0932)役满天国",
+    "thumb": "nes/images/cart_front/Shin 4 Nin Uchi Mahjong - Yakuman Tengoku (Japan).jpg",
+    "rom": "nes/roms/Shin 4 Nin Uchi Mahjong - Yakuman Tengoku (Japan).nes"
+  },
+  {
+    "name": "(0933)阴谋惑星",
+    "thumb": "nes/images/cart_front/Seiryaku Simulation - Inbou no Wakusei - Shancara (Japan).jpg",
+    "rom": "nes/roms/Seiryaku Simulation - Inbou no Wakusei - Shancara (Japan).nes"
+  },
+  {
+    "name": "(0934)银河三人行",
+    "thumb": "nes/images/cart_front/Ginga no Sannin (Japan).jpg",
+    "rom": "nes/roms/Ginga no Sannin (Japan).nes"
+  },
+  {
+    "name": "(0935)银河英雄传说",
+    "thumb": "nes/images/cart_front/Ginga Eiyuu Densetsu (Japan).jpg",
+    "rom": "nes/roms/Ginga Eiyuu Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0936)印度战记",
+    "thumb": "nes/images/cart_front/Maharaja (Japan).jpg",
+    "rom": "nes/roms/Maharaja (Japan).nes"
+  },
+  {
+    "name": "(0937)英雄大战",
+    "thumb": "nes/images/cart_front/Shuffle Fight (Japan).jpg",
+    "rom": "nes/roms/Shuffle Fight (Japan).nes"
+  },
+  {
+    "name": "(0938)英雄挑战",
+    "thumb": "nes/images/cart_front/Great Battle Cyber (Japan).jpg",
+    "rom": "nes/roms/Great Battle Cyber (Japan).nes"
+  },
+  {
+    "name": "(0939)樱桃小丸子",
+    "thumb": "nes/images/cart_front/Chibi Maruko-chan - Uki Uki Shopping (Japan).jpg",
+    "rom": "nes/roms/Chibi Maruko-chan - Uki Uki Shopping (Japan).nes"
+  },
+  {
+    "name": "(0940)影狼传说",
+    "thumb": "nes/images/cart_front/Kagerou Densetsu (Japan).jpg",
+    "rom": "nes/roms/Kagerou Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0941)影之传说",
+    "thumb": "nes/images/cart_front/Kage no Densetsu (Japan).jpg",
+    "rom": "nes/roms/Kage no Densetsu (Japan).nes"
+  },
+  {
+    "name": "(0942)影之空间",
+    "thumb": "nes/images/cart_front/Space Shadow (Japan).jpg",
+    "rom": "nes/roms/Space Shadow (Japan).nes"
+  },
+  {
+    "name": "(0943)勇士屠龙",
+    "thumb": "nes/images/cart_front/Elysion (Japan).jpg",
+    "rom": "nes/roms/Elysion (Japan).nes"
+  },
+  {
+    "name": "(0944)勇者斗恶龙",
+    "thumb": "nes/images/cart_front/Dragon Quest (Japan).jpg",
+    "rom": "nes/roms/Dragon Quest (Japan).nes"
+  },
+  {
+    "name": "(0945)勇者斗恶龙II 恶灵的众神",
+    "thumb": "nes/images/cart_front/Dragon Quest II - Akuryou no Kamigami (Japan).jpg",
+    "rom": "nes/roms/Dragon Quest II - Akuryou no Kamigami (Japan).nes"
+  },
+  {
+    "name": "(0946)勇者斗恶龙III 接着迈向传说",
+    "thumb": "nes/images/cart_front/Dragon Quest III - Soshite Densetsu e... (Japan).jpg",
+    "rom": "nes/roms/Dragon Quest III - Soshite Densetsu e... (Japan).nes"
+  },
+  {
+    "name": "(0947)勇者斗恶龙IV 被引导的人们",
+    "thumb": "nes/images/cart_front/Dragon Quest IV - Michibikareshi Monotachi (Japan).jpg",
+    "rom": "nes/roms/Dragon Quest IV - Michibikareshi Monotachi (Japan).nes"
+  },
+  {
+    "name": "(0948)勇者之城/精致之城",
+    "thumb": "nes/images/cart_front/Castle Excellent (Japan).jpg",
+    "rom": "nes/roms/Castle Excellent (Japan).nes"
+  },
+  {
+    "name": "(0949)幽灵列车",
+    "thumb": "nes/images/cart_front/Akagawa Jirou no Yuurei Ressha (Japan).jpg",
+    "rom": "nes/roms/Akagawa Jirou no Yuurei Ressha (Japan).nes"
+  },
+  {
+    "name": "(0950)游戏大会",
+    "thumb": "nes/images/cart_front/Game Party (Japan).jpg",
+    "rom": "nes/roms/Game Party (Japan).nes"
+  },
+  {
+    "name": "(0951)游戏空间/小猪仓库番",
+    "thumb": "nes/images/cart_front/Okkotoshi Puzzle - Tonjan! (Japan).jpg",
+    "rom": "nes/roms/Okkotoshi Puzzle - Tonjan! (Japan).nes"
+  },
+  {
+    "name": "(0952)游园地",
+    "thumb": "nes/images/cart_front/Doki! Doki! Yuuenchi - Crazy Land Daisakusen (Japan).jpg",
+    "rom": "nes/roms/Doki! Doki! Yuuenchi - Crazy Land Daisakusen (Japan).nes"
+  },
+  {
+    "name": "(0953)幼儿教育软体：打开吧！朋基基",
+    "thumb": "nes/images/cart_front/Hirake! Ponkikki (Japan).jpg",
+    "rom": "nes/roms/Hirake! Ponkikki (Japan).nes"
+  },
+  {
+    "name": "(0954)宇宙船",
+    "thumb": "nes/images/cart_front/Uchuusen Cosmo Carrier (Japan).jpg",
+    "rom": "nes/roms/Uchuusen Cosmo Carrier (Japan).nes"
+  },
+  {
+    "name": "(0955)宇宙创世纪",
+    "thumb": "nes/images/cart_front/Cosmo Genesis (Japan).jpg",
+    "rom": "nes/roms/Cosmo Genesis (Japan).nes"
+  },
+  {
+    "name": "(0956)宇宙大射击",
+    "thumb": "nes/images/cart_front/Geimos (Japan).jpg",
+    "rom": "nes/roms/Geimos (Japan).nes"
+  },
+  {
+    "name": "(0957)宇宙警备队SDF",
+    "thumb": "nes/images/cart_front/Uchuu Keibitai SDF (Japan).jpg",
+    "rom": "nes/roms/Uchuu Keibitai SDF (Japan).nes"
+  },
+  {
+    "name": "(0958)宇宙模拟战",
+    "thumb": "nes/images/cart_front/Cosmic Wars (Japan).jpg",
+    "rom": "nes/roms/Cosmic Wars (Japan).nes"
+  },
+  {
+    "name": "(0959)宇宙神鹰/危机武力",
+    "thumb": "nes/images/cart_front/Crisis Force (Japan).jpg",
+    "rom": "nes/roms/Crisis Force (Japan).nes"
+  },
+  {
+    "name": "(0960)宇宙刑警",
+    "thumb": "nes/images/cart_front/Cosmo Police Galivan (Japan).jpg",
+    "rom": "nes/roms/Cosmo Police Galivan (Japan).nes"
+  },
+  {
+    "name": "(0961)宇宙巡航舰",
+    "thumb": "nes/images/cart_front/Gradius (Japan).jpg",
+    "rom": "nes/roms/Gradius (Japan).nes"
+  },
+  {
+    "name": "(0962)宇宙巡航舰II 高弗的野望",
+    "thumb": "nes/images/cart_front/Gradius II (Japan) (En).jpg",
+    "rom": "nes/roms/Gradius II (Japan) (En).nes"
+  },
+  {
+    "name": "(0963)宇宙战机",
+    "thumb": "nes/images/cart_front/Cosmic Epsilon (Japan) (Famicom 3D System).jpg",
+    "rom": "nes/roms/Cosmic Epsilon (Japan) (Famicom 3D System).nes"
+  },
+  {
+    "name": "(0964)育龙战记",
+    "thumb": "nes/images/cart_front/Samsara Naga (Japan).jpg",
+    "rom": "nes/roms/Samsara Naga (Japan).nes"
+  },
+  {
+    "name": "(0965)元祖西游记 超级猴子大冒险",
+    "thumb": "nes/images/cart_front/Ganso Saiyuuki - Super Monkey Daibouken (Japan).jpg",
+    "rom": "nes/roms/Ganso Saiyuuki - Super Monkey Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0966)原子小金刚",
+    "thumb": "nes/images/cart_front/Tetsuwan Atom (Japan).jpg",
+    "rom": "nes/roms/Tetsuwan Atom (Japan).nes"
+  },
+  {
+    "name": "(0967)源平讨魔传",
+    "thumb": "nes/images/cart_front/Genpei Touma Den - Computer Boardgame (Japan).jpg",
+    "rom": "nes/roms/Genpei Touma Den - Computer Boardgame (Japan).nes"
+  },
+  {
+    "name": "(0968)月风魔传",
+    "thumb": "nes/images/cart_front/Getsu Fuuma Den (Japan).jpg",
+    "rom": "nes/roms/Getsu Fuuma Den (Japan).nes"
+  },
+  {
+    "name": "(0969)月宫桌球/花式台球",
+    "thumb": "nes/images/cart_front/Lunar Ball (Japan).jpg",
+    "rom": "nes/roms/Lunar Ball (Japan).nes"
+  },
+  {
+    "name": "(0970)月水晶",
+    "thumb": "nes/images/cart_front/Moon Crystal (Japan).jpg",
+    "rom": "nes/roms/Moon Crystal (Japan).nes"
+  },
+  {
+    "name": "(0971)越野机车/火爆机车赛",
+    "thumb": "nes/images/cart_front/Excitebike (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Excitebike (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(0972)炸弹人",
+    "thumb": "nes/images/cart_front/Bomberman (Japan).jpg",
+    "rom": "nes/roms/Bomberman (Japan).nes"
+  },
+  {
+    "name": "(0973)炸弹人杰克/小飞侠",
+    "thumb": "nes/images/cart_front/Mighty Bomb Jack (Japan).jpg",
+    "rom": "nes/roms/Mighty Bomb Jack (Japan).nes"
+  },
+  {
+    "name": "(0974)炸弹人II",
+    "thumb": "nes/images/cart_front/Bomberman II (Japan).jpg",
+    "rom": "nes/roms/Bomberman II (Japan).nes"
+  },
+  {
+    "name": "(0975)炸药蝙蝠侠",
+    "thumb": "nes/images/cart_front/Dynamite Batman (Japan).jpg",
+    "rom": "nes/roms/Dynamite Batman (Japan).nes"
+  },
+  {
+    "name": "(0976)战场之狼",
+    "thumb": "nes/images/cart_front/Senjou no Ookami (Japan).jpg",
+    "rom": "nes/roms/Senjou no Ookami (Japan).nes"
+  },
+  {
+    "name": "(0977)战斗棒球",
+    "thumb": "nes/images/cart_front/Battle Baseball (Japan).jpg",
+    "rom": "nes/roms/Battle Baseball (Japan).nes"
+  },
+  {
+    "name": "(0978)战斗风暴",
+    "thumb": "nes/images/cart_front/Battle Storm (Japan).jpg",
+    "rom": "nes/roms/Battle Storm (Japan).nes"
+  },
+  {
+    "name": "(0979)战斗高尔夫",
+    "thumb": "nes/images/cart_front/Fighting Golf (Japan).jpg",
+    "rom": "nes/roms/Fighting Golf (Japan).nes"
+  },
+  {
+    "name": "(0980)战斗龙单位",
+    "thumb": "nes/images/cart_front/Dragon Unit (Japan).jpg",
+    "rom": "nes/roms/Dragon Unit (Japan).nes"
+  },
+  {
+    "name": "(0981)战斗野球",
+    "thumb": "nes/images/cart_front/Battle Stadium - Senbatsu Pro Yakyuu (Japan).jpg",
+    "rom": "nes/roms/Battle Stadium - Senbatsu Pro Yakyuu (Japan).nes"
+  },
+  {
+    "name": "(0982)战斗之路",
+    "thumb": "nes/images/cart_front/Fighting Road (Japan).jpg",
+    "rom": "nes/roms/Fighting Road (Japan).nes"
+  },
+  {
+    "name": "(0983)战斗直升机",
+    "thumb": "nes/images/cart_front/Gyrodine (Japan).jpg",
+    "rom": "nes/roms/Gyrodine (Japan).nes"
+  },
+  {
+    "name": "(0984)战王之王",
+    "thumb": "nes/images/cart_front/Lord of King, The (Japan).jpg",
+    "rom": "nes/roms/Lord of King, The (Japan).nes"
+  },
+  {
+    "name": "(0985)长靴猫环游世界80天",
+    "thumb": "nes/images/cart_front/Nagagutsu o Haita Neko - Sekai Isshuu 80 Nichi Daibouken (Japan).jpg",
+    "rom": "nes/roms/Nagagutsu o Haita Neko - Sekai Isshuu 80 Nichi Daibouken (Japan).nes"
+  },
+  {
+    "name": "(0986)侦探神宫原三郎：过了那时",
+    "thumb": "nes/images/cart_front/Tantei Jinguuji Saburou - Toki no Sugiyuku Mama ni (Japan).jpg",
+    "rom": "nes/roms/Tantei Jinguuji Saburou - Toki no Sugiyuku Mama ni (Japan).nes"
+  },
+  {
+    "name": "(0987)珍妮",
+    "thumb": "nes/images/cart_front/Lost Word of Jenny - Ushinawareta Message (Japan).jpg",
+    "rom": "nes/roms/Lost Word of Jenny - Ushinawareta Message (Japan).nes"
+  },
+  {
+    "name": "(0988)真田十勇士",
+    "thumb": "nes/images/cart_front/Sanada Juu Yuushi (Japan).jpg",
+    "rom": "nes/roms/Sanada Juu Yuushi (Japan).nes"
+  },
+  {
+    "name": "(0989)职棒大联盟",
+    "thumb": "nes/images/cart_front/Major League (Japan).jpg",
+    "rom": "nes/roms/Major League (Japan).nes"
+  },
+  {
+    "name": "(0990)职业棒球 家庭竞技场",
+    "thumb": "nes/images/cart_front/Pro Yakyuu - Family Stadium (Japan).jpg",
+    "rom": "nes/roms/Pro Yakyuu - Family Stadium (Japan).nes"
+  },
+  {
+    "name": "(0991)职业棒球杀人事件",
+    "thumb": "nes/images/cart_front/Pro Yakyuu Satsujin Jiken! (Japan).jpg",
+    "rom": "nes/roms/Pro Yakyuu Satsujin Jiken! (Japan).nes"
+  },
+  {
+    "name": "(0992)职业高尔夫",
+    "thumb": "nes/images/cart_front/Mezase! Top Pro - Green ni Kakeru Yume (Japan).jpg",
+    "rom": "nes/roms/Mezase! Top Pro - Green ni Kakeru Yume (Japan).nes"
+  },
+  {
+    "name": "(0993)纸牌游戏",
+    "thumb": "nes/images/cart_front/Great Deal (Japan) (En).jpg",
+    "rom": "nes/roms/Great Deal (Japan) (En).nes"
+  },
+  {
+    "name": "(0994)智慧方块",
+    "thumb": "nes/images/cart_front/Flipull - An Exciting Cube Game (Japan) (En).jpg",
+    "rom": "nes/roms/Flipull - An Exciting Cube Game (Japan) (En).nes"
+  },
+  {
+    "name": "(0995)中国雀士故事：东风",
+    "thumb": "nes/images/cart_front/Chuugoku Janshi Story - Tonfuu (Japan).jpg",
+    "rom": "nes/roms/Chuugoku Janshi Story - Tonfuu (Japan).nes"
+  },
+  {
+    "name": "(0996)中国占星术",
+    "thumb": "nes/images/cart_front/Chuugoku Senseijutsu (Japan).jpg",
+    "rom": "nes/roms/Chuugoku Senseijutsu (Japan).nes"
+  },
+  {
+    "name": "(0997)中华大仙",
+    "thumb": "nes/images/cart_front/Chuuka Taisen (Japan).jpg",
+    "rom": "nes/roms/Chuuka Taisen (Japan).nes"
+  },
+  {
+    "name": "(0998)中屿悟F1英雄",
+    "thumb": "nes/images/cart_front/Nakajima Satoru - F-1 Hero (Japan).jpg",
+    "rom": "nes/roms/Nakajima Satoru - F-1 Hero (Japan).nes"
+  },
+  {
+    "name": "(0999)中屿悟F1英雄2",
+    "thumb": "nes/images/cart_front/Nakajima Satoru Kanshuu - F-1 Hero 2 (Japan).jpg",
+    "rom": "nes/roms/Nakajima Satoru Kanshuu - F-1 Hero 2 (Japan).nes"
+  },
+  {
+    "name": "(1000)终极警探",
+    "thumb": "nes/images/cart_front/Die Hard (Japan).jpg",
+    "rom": "nes/roms/Die Hard (Japan).nes"
+  },
+  {
+    "name": "(1001)终极战士",
+    "thumb": "nes/images/cart_front/Predator (Japan).jpg",
+    "rom": "nes/roms/Predator (Japan).nes"
+  },
+  {
+    "name": "(1002)重力装甲：金属风暴",
+    "thumb": "nes/images/cart_front/Juuryoku Soukou Metal Storm (Japan).jpg",
+    "rom": "nes/roms/Juuryoku Soukou Metal Storm (Japan).nes"
+  },
+  {
+    "name": "(1003)重装机兵",
+    "thumb": "nes/images/cart_front/Metal Max (Japan).jpg",
+    "rom": "nes/roms/Metal Max (Japan).nes"
+  },
+  {
+    "name": "(1004)株式道场：实践篇",
+    "thumb": "nes/images/cart_front/Kabushiki Doujou (Japan).jpg",
+    "rom": "nes/roms/Kabushiki Doujou (Japan).nes"
+  },
+  {
+    "name": "(1005)竹取公主传说",
+    "thumb": "nes/images/cart_front/Kaguya Hime Densetsu (Japan).jpg",
+    "rom": "nes/roms/Kaguya Hime Densetsu (Japan).nes"
+  },
+  {
+    "name": "(1006)转转乐园",
+    "thumb": "nes/images/cart_front/Clu Clu Land (World).jpg",
+    "rom": "nes/roms/Clu Clu Land (World).nes"
+  },
+  {
+    "name": "(1007)追赶跑跳蹦",
+    "thumb": "nes/images/cart_front/Metro-Cross (Japan).jpg",
+    "rom": "nes/roms/Metro-Cross (Japan).nes"
+  },
+  {
+    "name": "(1008)追踪HQ",
+    "thumb": "nes/images/cart_front/Taito Chase H.Q. (Japan).jpg",
+    "rom": "nes/roms/Taito Chase H.Q. (Japan).nes"
+  },
+  {
+    "name": "(1009)紫禁城",
+    "thumb": "nes/images/cart_front/Shikinjou (Japan).jpg",
+    "rom": "nes/roms/Shikinjou (Japan).nes"
+  },
+  {
+    "name": "(1010)自我中心派",
+    "thumb": "nes/images/cart_front/Gambler Jiko Chuushinha (Japan).jpg",
+    "rom": "nes/roms/Gambler Jiko Chuushinha (Japan).nes"
+  },
+  {
+    "name": "(1011)自我中心派2",
+    "thumb": "nes/images/cart_front/Gambler Jiko Chuushinha 2 (Japan).jpg",
+    "rom": "nes/roms/Gambler Jiko Chuushinha 2 (Japan).nes"
+  },
+  {
+    "name": "(1012)足球",
+    "thumb": "nes/images/cart_front/Soccer (Japan, USA) (En).jpg",
+    "rom": "nes/roms/Soccer (Japan, USA) (En).nes"
+  },
+  {
+    "name": "(1013)足球GOAL！",
+    "thumb": "nes/images/cart_front/Goal!! (Japan).jpg",
+    "rom": "nes/roms/Goal!! (Japan).nes"
+  },
+  {
+    "name": "(1014)组合金刚",
+    "thumb": "nes/images/cart_front/Magmax (Japan).jpg",
+    "rom": "nes/roms/Magmax (Japan).nes"
+  },
+  {
+    "name": "(1015)组合摔跤",
+    "thumb": "nes/images/cart_front/Tag Team Pro-Wrestling (Japan).jpg",
+    "rom": "nes/roms/Tag Team Pro-Wrestling (Japan).nes"
+  },
+  {
+    "name": "(1016)最后冲刺",
+    "thumb": "nes/images/cart_front/Final Lap (Japan).jpg",
+    "rom": "nes/roms/Final Lap (Japan).nes"
+  },
+  {
+    "name": "(1017)最后的哈米吉多顿",
+    "thumb": "nes/images/cart_front/Last Armageddon (Japan).jpg",
+    "rom": "nes/roms/Last Armageddon (Japan).nes"
+  },
+  {
+    "name": "(1018)最后任务/飞天魂斗罗",
+    "thumb": "nes/images/cart_front/Final Mission (Japan).jpg",
+    "rom": "nes/roms/Final Mission (Japan).nes"
+  },
+  {
+    "name": "(1019)最佳反击",
+    "thumb": "nes/images/cart_front/Tsuppari Wars (Japan).jpg",
+    "rom": "nes/roms/Tsuppari Wars (Japan).nes"
+  },
+  {
+    "name": "(1020)最终幻想",
+    "thumb": "nes/images/cart_front/Final Fantasy (Japan).jpg",
+    "rom": "nes/roms/Final Fantasy (Japan).nes"
+  },
+  {
+    "name": "(1021)最终幻想I·II合辑",
+    "thumb": "nes/images/cart_front/Final Fantasy I, II (Japan).jpg",
+    "rom": "nes/roms/Final Fantasy I, II (Japan).nes"
+  },
+  {
+    "name": "(1022)最终幻想II",
+    "thumb": "nes/images/cart_front/Final Fantasy II (Japan).jpg",
+    "rom": "nes/roms/Final Fantasy II (Japan).nes"
+  },
+  {
+    "name": "(1023)最终幻想III",
+    "thumb": "nes/images/cart_front/Final Fantasy III (Japan).jpg",
+    "rom": "nes/roms/Final Fantasy III (Japan).nes"
+  },
+  {
+    "name": "(1024)A列车",
+    "thumb": "nes/images/cart_front/A Ressha de Ikou (Japan).jpg",
+    "rom": "nes/roms/A Ressha de Ikou (Japan).nes"
+  },
+  {
+    "name": "(1025)ASO战机",
+    "thumb": "nes/images/cart_front/ASO - Armored Scrum Object (Japan) (En).jpg",
+    "rom": "nes/roms/ASO - Armored Scrum Object (Japan) (En).nes"
+  },
+  {
+    "name": "(1026)B计划",
+    "thumb": "nes/images/cart_front/B-Wings (Japan).jpg",
+    "rom": "nes/roms/B-Wings (Japan).nes"
+  },
+  {
+    "name": "(1027)DORA麻将",
+    "thumb": "nes/images/cart_front/Mahjong RPG Dora Dora Dora (Japan).jpg",
+    "rom": "nes/roms/Mahjong RPG Dora Dora Dora (Japan).nes"
+  },
+  {
+    "name": "(1028)ED队长",
+    "thumb": "nes/images/cart_front/Captain ED (Japan).jpg",
+    "rom": "nes/roms/Captain ED (Japan).nes"
+  },
+  {
+    "name": "(1029)F1竞赛场",
+    "thumb": "nes/images/cart_front/F1 Circus (Japan).jpg",
+    "rom": "nes/roms/F1 Circus (Japan).nes"
+  },
+  {
+    "name": "(1030)F1赛车",
+    "thumb": "nes/images/cart_front/F1 Race (Japan).jpg",
+    "rom": "nes/roms/F1 Race (Japan).nes"
+  },
+  {
+    "name": "(1031)F1赛车",
+    "thumb": "nes/images/cart_front/F-1 Sensation (Japan) (En).jpg",
+    "rom": "nes/roms/F-1 Sensation (Japan) (En).nes"
+  },
+  {
+    "name": "(1032)F1世界冠军杯赛车",
+    "thumb": "nes/images/cart_front/World Grand-Prix - Pole to Finish (Japan).jpg",
+    "rom": "nes/roms/World Grand-Prix - Pole to Finish (Japan).nes"
+  },
+  {
+    "name": "(1033)Famicom Jump 英雄列传",
+    "thumb": "nes/images/cart_front/Famicom Jump - Eiyuu Retsuden (Japan).jpg",
+    "rom": "nes/roms/Famicom Jump - Eiyuu Retsuden (Japan).nes"
+  },
+  {
+    "name": "(1034)FC原人",
+    "thumb": "nes/images/cart_front/FC Genjin - Freakthoropus Computerus (Japan).jpg",
+    "rom": "nes/roms/FC Genjin - Freakthoropus Computerus (Japan).nes"
+  },
+  {
+    "name": "(1035)J联盟战斗足球",
+    "thumb": "nes/images/cart_front/J.League Fighting Soccer - The King of Ace Strikers (Japan).jpg",
+    "rom": "nes/roms/J.League Fighting Soccer - The King of Ace Strikers (Japan).nes"
+  },
+  {
+    "name": "(1036)J联盟足球",
+    "thumb": "nes/images/cart_front/J.League Winning Goal (Japan).jpg",
+    "rom": "nes/roms/J.League Winning Goal (Japan).nes"
+  },
+  {
+    "name": "(1037)JuJu传说",
+    "thumb": "nes/images/cart_front/JuJu Densetsu (Japan).jpg",
+    "rom": "nes/roms/JuJu Densetsu (Japan).nes"
+  },
+  {
+    "name": "(1038)Mighty 快打旋风",
+    "thumb": "nes/images/cart_front/Mighty Final Fight (Japan).jpg",
+    "rom": "nes/roms/Mighty Final Fight (Japan).nes"
+  },
+  {
+    "name": "(1039)Q太郎",
+    "thumb": "nes/images/cart_front/Obake no Q Tarou - Wanwan Panic (Japan).jpg",
+    "rom": "nes/roms/Obake no Q Tarou - Wanwan Panic (Japan).nes"
+  },
+  {
+    "name": "(1040)SD大相扑：平成英雄场所",
+    "thumb": "nes/images/cart_front/SD Battle Oozumou - Heisei Hero Basho (Japan).jpg",
+    "rom": "nes/roms/SD Battle Oozumou - Heisei Hero Basho (Japan).nes"
+  },
+  {
+    "name": "(1041)SD钢弹扭蛋战士4：新类型故事",
+    "thumb": "nes/images/cart_front/SD Gundam - Gachapon Senshi 4 - NewType Story (Japan).jpg",
+    "rom": "nes/roms/SD Gundam - Gachapon Senshi 4 - NewType Story (Japan).nes"
+  },
+  {
+    "name": "(1042)SD钢弹扭蛋战士5：宇宙世纪的战斗",
+    "thumb": "nes/images/cart_front/SD Gundam - Gachapon Senshi 5 - Battle of Universal Century (Japan).jpg",
+    "rom": "nes/roms/SD Gundam - Gachapon Senshi 5 - Battle of Universal Century (Japan).nes"
+  },
+  {
+    "name": "(1043)SD钢弹外传：骑士钢弹物语",
+    "thumb": "nes/images/cart_front/SD Gundam Gaiden - Knight Gundam Monogatari (Japan).jpg",
+    "rom": "nes/roms/SD Gundam Gaiden - Knight Gundam Monogatari (Japan).nes"
+  },
+  {
+    "name": "(1044)SD钢弹外传2：光之骑士",
+    "thumb": "nes/images/cart_front/SD Gundam Gaiden - Knight Gundam Monogatari 2 - Hikari no Knight (Japan).jpg",
+    "rom": "nes/roms/SD Gundam Gaiden - Knight Gundam Monogatari 2 - Hikari no Knight (Japan).nes"
+  },
+  {
+    "name": "(1045)SD钢弹外传3：骑士钢弹物语",
+    "thumb": "nes/images/cart_front/SD Gundam Gaiden - Knight Gundam Monogatari 3 - Densetsu no Kishi Dan (Japan).jpg",
+    "rom": "nes/roms/SD Gundam Gaiden - Knight Gundam Monogatari 3 - Densetsu no Kishi Dan (Japan).nes"
+  },
+  {
+    "name": "(1046)SD假面骑士",
+    "thumb": "nes/images/cart_front/Kamen Rider SD - Granshocker no Yabou (Japan).jpg",
+    "rom": "nes/roms/Kamen Rider SD - Granshocker no Yabou (Japan).nes"
+  },
+  {
+    "name": "(1047)SD铜弹扭蛋战士2：胶囊战记",
+    "thumb": "nes/images/cart_front/SD Gundam - Gachapon Senshi 2 - Capsule Senki (Japan).jpg",
+    "rom": "nes/roms/SD Gundam - Gachapon Senshi 2 - Capsule Senki (Japan).nes"
+  },
+  {
+    "name": "(1048)SD铜弹扭蛋战士3：英雄战记",
+    "thumb": "nes/images/cart_front/SD Gundam - Gachapon Senshi 3 - Eiyuu Senki (Japan).jpg",
+    "rom": "nes/roms/SD Gundam - Gachapon Senshi 3 - Eiyuu Senki (Japan).nes"
+  },
+  {
+    "name": "(1049)SD刑事",
+    "thumb": "nes/images/cart_front/SD Keiji - Blader (Japan).jpg",
+    "rom": "nes/roms/SD Keiji - Blader (Japan).nes"
+  },
+  {
+    "name": "(1050)SD英雄总决战-打倒邪恶的军团",
+    "thumb": "nes/images/cart_front/SD Hero Soukessen - Taose! Aku no Gundan (Japan).jpg",
+    "rom": "nes/roms/SD Hero Soukessen - Taose! Aku no Gundan (Japan).nes"
+  },
+  {
+    "name": "(1051)SD战国武将传",
+    "thumb": "nes/images/cart_front/SD Sengoku Bushou Retsuden (Japan).jpg",
+    "rom": "nes/roms/SD Sengoku Bushou Retsuden (Japan).nes"
+  },
+  {
+    "name": "(1052)TM Network现场演奏会",
+    "thumb": "nes/images/cart_front/TM Network - Live in Power Bowl (Japan).jpg",
+    "rom": "nes/roms/TM Network - Live in Power Bowl (Japan).nes"
+  },
+  {
+    "name": "(1053)WWF摔角",
+    "thumb": "nes/images/cart_front/WWF WrestleMania - Challenge (Japan).jpg",
+    "rom": "nes/roms/WWF WrestleMania - Challenge (Japan).nes"
+  }
+]
